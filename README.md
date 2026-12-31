@@ -78,7 +78,7 @@ O projeto aberto no Power BI Desktop, com as medidas organizadas em pastas:
 
 ```mermaid
 flowchart LR
-    G[Gerador Python<br>semente fixa] --> R[(data/raw<br>CSV do "ERP")]
+    G[Gerador Python<br>semente fixa] --> R[(data/raw<br>CSV do ERP)]
     R --> T[Transformação<br>pandas] --> GD[(data/gold<br>modelo estrela em CSV)]
     GD --> PQ[Power Query<br>parâmetro PastaDados]
     PQ --> SM[Modelo semântico<br>TMDL + 51 medidas DAX]
