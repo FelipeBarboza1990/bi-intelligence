@@ -1,0 +1,774 @@
+id_cliente,cliente,segmento,porte,id_municipio,id_vendedor,prazo_pagamento_dias,data_cadastro,data_primeira_compra,data_ultima_compra,dias_sem_comprar,data_churn,status_cliente,safra
+1,Padaria Esperança & Filhos,Padaria,Médio,3303500,6,21,2015-01-04,2015-01-04,2026-12-10,21,,Ativo,Antes de 2024
+2,Bar São Jorge,Bar e Lanchonete,Médio,3303500,6,21,2015-01-04,2015-01-04,2025-12-16,380,2026-03-16,Perdido,Antes de 2024
+3,Mercearia Central,Mercadinho,Pequeno,3305109,7,14,2015-01-12,2015-01-12,2026-12-24,7,,Ativo,Antes de 2024
+4,Lanchonete Bela Vista do Português,Bar e Lanchonete,Pequeno,3300456,7,14,2015-01-28,2015-01-28,2024-12-20,741,2025-03-20,Perdido,Antes de 2024
+6,Padaria União,Padaria,Pequeno,3304904,9,14,2015-02-05,2015-02-05,2026-12-09,22,,Ativo,Antes de 2024
+7,Distribuidora de Bebidas Dois Irmãos do Zé,Depósito de Bebidas,Pequeno,3304557,1,14,2015-02-27,2015-02-27,2026-12-23,8,,Ativo,Antes de 2024
+9,Panificadora Dois Irmãos Pereira,Padaria,Médio,3304557,4,21,2015-04-04,2015-04-04,2026-12-31,0,,Ativo,Antes de 2024
+10,Mercearia Praça do Zé,Mercadinho,Grande,3304557,4,28,2015-04-05,2015-04-05,2026-07-15,169,2026-10-13,Perdido,Antes de 2024
+11,Bar São Jorge Point,Bar e Lanchonete,Médio,3304557,4,21,2015-04-21,2015-04-21,2025-04-25,615,2025-07-24,Perdido,Antes de 2024
+12,Depósito de Bebidas Caminho Oliveira,Depósito de Bebidas,Pequeno,3301702,5,14,2015-04-23,2015-04-23,2024-08-12,871,2024-11-10,Perdido,Antes de 2024
+14,Quiosque Jardim Oliveira,Bar e Lanchonete,Médio,3305109,7,21,2015-06-02,2015-06-02,2026-12-30,1,,Ativo,Antes de 2024
+15,Padaria Popular da Tia Rosa,Padaria,Médio,3303500,6,21,2015-06-03,2015-06-03,2026-12-24,7,,Ativo,Antes de 2024
+16,Bar e Petiscaria Litoral,Bar e Lanchonete,Médio,3304904,9,21,2015-06-06,2015-06-06,2025-10-10,447,2026-01-08,Perdido,Antes de 2024
+17,Bar Morro Alto,Bar e Lanchonete,Grande,3304557,1,28,2015-06-23,2015-06-23,2026-12-22,9,,Ativo,Antes de 2024
+18,Panificadora Primavera Center,Padaria,Grande,3304144,6,28,2015-06-26,2015-06-26,2026-12-22,9,,Ativo,Antes de 2024
+19,Padaria Primavera do Carlinhos,Padaria,Pequeno,3303500,6,14,2015-07-02,2015-07-02,2026-12-29,2,,Ativo,Antes de 2024
+20,Mercadinho Vitória da Tia Rosa,Mercadinho,Médio,3301702,5,21,2015-07-03,2015-07-03,2026-11-13,48,,Ativo,Antes de 2024
+21,Mercearia da Família da Tia Rosa,Mercadinho,Pequeno,3304557,1,14,2015-07-08,2015-07-08,2024-06-21,923,2024-09-19,Perdido,Antes de 2024
+22,Quiosque Litoral & Filhos,Bar e Lanchonete,Médio,3302007,6,21,2015-07-10,2015-07-10,2026-12-23,8,,Ativo,Antes de 2024
+23,Supermercado da Família do Português,Mercadinho,Médio,3303302,8,21,2015-07-26,2015-07-26,2026-12-15,16,,Ativo,Antes de 2024
+24,Padaria Popular Center,Padaria,Médio,3304557,2,21,2015-07-30,2015-07-30,2026-12-26,5,,Ativo,Antes de 2024
+25,Bar e Petiscaria Esperança do Carlinhos,Bar e Lanchonete,Médio,3303302,8,21,2015-08-03,2015-08-03,2025-11-13,413,2026-02-11,Perdido,Antes de 2024
+26,Mercearia Morro Alto,Mercadinho,Grande,3301702,5,28,2015-08-14,2015-08-14,2026-12-14,17,,Ativo,Antes de 2024
+27,Padaria Encontro Irmãos Silva,Padaria,Médio,3300456,7,21,2015-08-15,2015-08-15,2025-03-05,666,2025-06-03,Perdido,Antes de 2024
+29,Adega Praça Irmãos Silva,Depósito de Bebidas,Pequeno,3304557,2,14,2015-08-22,2015-08-22,2026-12-19,12,,Ativo,Antes de 2024
+30,Bar e Petiscaria Recanto Oliveira,Bar e Lanchonete,Pequeno,3304904,9,14,2015-09-03,2015-09-03,2025-03-14,657,2025-06-12,Perdido,Antes de 2024
+33,Padaria Litoral & Filhos,Padaria,Pequeno,3302502,5,14,2015-09-18,2015-09-18,2026-12-21,10,,Ativo,Antes de 2024
+34,Padaria Ponto Certo Express,Padaria,Pequeno,3304904,9,14,2015-09-24,2015-09-24,2024-04-01,1004,2024-06-30,Perdido,Antes de 2024
+35,Cantina Recanto do Carlinhos,Restaurante,Pequeno,3304557,1,14,2015-09-29,2015-09-29,2026-10-07,85,,Em risco,Antes de 2024
+36,Depósito de Bebidas Cantinho do Zé,Depósito de Bebidas,Grande,3304557,3,28,2015-10-14,2015-10-14,2025-01-15,715,2025-04-15,Perdido,Antes de 2024
+37,Distribuidora de Bebidas Real do Português,Depósito de Bebidas,Grande,3304557,2,28,2015-10-20,2015-10-20,2026-12-29,2,,Ativo,Antes de 2024
+38,Padaria e Confeitaria Tradição,Padaria,Grande,3304557,1,28,2015-10-22,2015-10-22,2026-12-16,15,,Ativo,Antes de 2024
+39,Mercearia Morro Alto do Zé,Mercadinho,Pequeno,3304904,9,14,2015-10-27,2015-10-27,2026-12-16,15,,Ativo,Antes de 2024
+40,Bar Bom Preço do Português,Bar e Lanchonete,Pequeno,3304557,4,14,2015-11-04,2015-11-04,2025-07-21,528,2025-10-19,Perdido,Antes de 2024
+41,Minimercado Tradição do Zé,Mercadinho,Pequeno,3304557,1,14,2015-11-10,2015-11-10,2024-07-02,912,2024-09-30,Perdido,Antes de 2024
+42,Panificadora Aliança do Português,Padaria,Pequeno,3302502,5,14,2015-11-10,2015-11-10,2026-12-09,22,,Ativo,Antes de 2024
+43,Panificadora Real Santos,Padaria,Pequeno,3304557,1,14,2015-11-11,2015-11-11,2023-12-27,1100,2024-03-26,Perdido,Antes de 2024
+44,Distribuidora de Bebidas Aliança do Português,Depósito de Bebidas,Pequeno,3304557,4,14,2015-11-24,2015-11-24,2026-11-27,34,,Ativo,Antes de 2024
+45,Minimercado União & Filhos,Mercadinho,Pequeno,3303302,8,14,2015-11-30,2015-11-30,2026-12-28,3,,Ativo,Antes de 2024
+46,Mercadinho Dois Irmãos,Mercadinho,Grande,3304557,4,28,2015-12-13,2015-12-13,2024-10-09,813,2025-01-07,Perdido,Antes de 2024
+47,Distribuidora de Bebidas Nossa Senhora Express,Depósito de Bebidas,Pequeno,3300456,7,14,2015-12-15,2015-12-15,2025-12-13,383,2026-03-13,Perdido,Antes de 2024
+49,Panificadora Encontro Irmãos Silva,Padaria,Pequeno,3303302,8,14,2015-12-20,2015-12-20,2026-12-30,1,,Ativo,Antes de 2024
+50,Padaria da Família Pereira,Padaria,Médio,3304557,4,21,2015-12-27,2015-12-27,2026-12-23,8,,Ativo,Antes de 2024
+51,Padaria e Confeitaria Morro Alto Santos,Padaria,Grande,3305109,7,28,2015-12-28,2015-12-28,2024-11-06,785,2025-02-04,Perdido,Antes de 2024
+54,Padaria Santa Luzia,Padaria,Pequeno,3304557,1,14,2016-01-12,2016-01-12,2024-09-04,848,2024-12-03,Perdido,Antes de 2024
+55,Panificadora do Bairro Center,Padaria,Grande,3304557,2,28,2016-01-13,2016-01-13,2026-12-26,5,,Ativo,Antes de 2024
+56,Quiosque Bom Preço,Bar e Lanchonete,Médio,3301702,5,21,2016-01-13,2016-01-13,2023-11-25,1132,2024-02-23,Perdido,Antes de 2024
+57,Bar e Petiscaria União Santos,Bar e Lanchonete,Pequeno,3303302,8,14,2016-01-17,2016-01-17,2023-10-17,1171,2024-01-15,Perdido,Antes de 2024
+58,Distribuidora de Bebidas Tradição do Português,Depósito de Bebidas,Pequeno,3301702,5,14,2016-02-12,2016-02-12,2023-12-15,1112,2024-03-14,Perdido,Antes de 2024
+59,Restaurante Bom Preço Pereira,Restaurante,Pequeno,3301702,5,14,2016-02-20,2016-02-20,2023-11-16,1141,2024-02-14,Perdido,Antes de 2024
+61,Minimercado Ponto Certo Santos,Mercadinho,Médio,3303302,8,21,2016-02-26,2016-02-26,2026-12-24,7,,Ativo,Antes de 2024
+62,Bar Vitória Express,Bar e Lanchonete,Pequeno,3304557,2,14,2016-03-22,2016-03-22,2026-12-14,17,,Ativo,Antes de 2024
+63,Mercearia Dois Irmãos,Mercadinho,Pequeno,3304557,3,14,2016-03-30,2016-03-30,2025-09-16,471,2025-12-15,Perdido,Antes de 2024
+64,Distribuidora de Bebidas Serra Center,Depósito de Bebidas,Pequeno,3304557,3,14,2016-04-02,2016-04-02,2024-11-12,779,2025-02-10,Perdido,Antes de 2024
+65,Cantina Recanto Irmãos Silva,Restaurante,Pequeno,3304904,9,14,2016-04-16,2016-04-16,2024-07-04,910,2024-10-02,Perdido,Antes de 2024
+66,Minimercado Encontro do Carlinhos,Mercadinho,Médio,3304557,3,21,2016-04-19,2016-04-19,2026-12-11,20,,Ativo,Antes de 2024
+67,Self-Service Avenida Point,Restaurante,Médio,3304557,3,21,2016-04-20,2016-04-20,2024-06-21,923,2024-09-19,Perdido,Antes de 2024
+68,Supermercado Ponto Certo Point,Mercadinho,Pequeno,3301702,5,14,2016-05-05,2016-05-05,2024-12-17,744,2025-03-17,Perdido,Antes de 2024
+69,Panificadora Jardim Pereira,Padaria,Médio,3304904,9,21,2016-05-06,2016-05-06,2026-12-23,8,,Ativo,Antes de 2024
+70,Cantina Morro Alto,Restaurante,Pequeno,3303302,8,14,2016-05-11,2016-05-11,2026-12-29,2,,Ativo,Antes de 2024
+71,Mercearia Bom Jesus da Dona Maria,Mercadinho,Médio,3304557,3,21,2016-05-15,2016-05-15,2026-12-02,29,,Ativo,Antes de 2024
+72,Panificadora Feliz do Português,Padaria,Pequeno,3303500,6,14,2016-05-17,2016-05-17,2026-12-11,20,,Ativo,Antes de 2024
+73,Bar e Petiscaria Paraíso Center,Bar e Lanchonete,Pequeno,3304557,1,14,2016-05-25,2016-05-25,2024-04-15,990,2024-07-14,Perdido,Antes de 2024
+74,Padaria e Confeitaria Morro Alto da Tia Rosa,Padaria,Grande,3301900,9,28,2016-05-28,2016-05-28,2026-12-31,0,,Ativo,Antes de 2024
+75,Adega Aliança Oliveira,Depósito de Bebidas,Pequeno,3303302,8,14,2016-05-29,2016-05-29,2025-02-17,682,2025-05-18,Perdido,Antes de 2024
+76,Adega do Bairro,Depósito de Bebidas,Pequeno,3304557,1,14,2016-06-15,2016-06-15,2025-07-05,544,2025-10-03,Perdido,Antes de 2024
+77,Bar Serra Point,Bar e Lanchonete,Pequeno,3303500,6,14,2016-06-21,2016-06-21,2025-03-17,654,2025-06-15,Perdido,Antes de 2024
+78,Distribuidora de Bebidas Avenida do Português,Depósito de Bebidas,Pequeno,3304904,9,14,2016-07-01,2016-07-01,2025-03-27,644,2025-06-25,Perdido,Antes de 2024
+79,Bar e Petiscaria Praça do Carlinhos,Bar e Lanchonete,Grande,3301702,5,28,2016-07-05,2016-07-05,2026-12-17,14,,Ativo,Antes de 2024
+80,Quiosque Popular Irmãos Silva,Bar e Lanchonete,Pequeno,3300456,7,14,2016-07-08,2016-07-08,2025-03-01,670,2025-05-30,Perdido,Antes de 2024
+81,Bar Morro Alto do Carlinhos,Bar e Lanchonete,Médio,3304557,4,21,2016-07-09,2016-07-09,2024-03-12,1024,2024-06-10,Perdido,Antes de 2024
+82,Padaria Bela Vista Express,Padaria,Pequeno,3305109,7,14,2016-07-16,2016-07-16,2026-12-08,23,,Ativo,Antes de 2024
+83,Supermercado Amigos Oliveira,Mercadinho,Médio,3303302,8,21,2016-07-19,2016-07-19,2026-12-15,16,,Ativo,Antes de 2024
+84,Panificadora Estrela Point,Padaria,Pequeno,3300456,7,14,2016-07-20,2016-07-20,2024-09-17,835,2024-12-16,Perdido,Antes de 2024
+85,Quiosque Boa Vista,Bar e Lanchonete,Grande,3304904,9,28,2016-07-20,2016-07-20,2025-02-05,694,2025-05-06,Perdido,Antes de 2024
+86,Mercadinho Nova Era Oliveira,Mercadinho,Grande,3304557,1,28,2016-07-22,2016-07-22,2026-12-19,12,,Ativo,Antes de 2024
+87,Quiosque Morro Alto Oliveira,Bar e Lanchonete,Médio,3302858,6,21,2016-08-13,2016-08-13,2026-11-11,50,,Ativo,Antes de 2024
+88,Cantina Encontro Pereira,Restaurante,Pequeno,3303302,8,14,2016-08-17,2016-08-17,2026-04-07,268,2026-07-06,Perdido,Antes de 2024
+89,Depósito de Bebidas Popular Pereira,Depósito de Bebidas,Grande,3300456,7,28,2016-08-28,2016-08-28,2026-12-31,0,,Ativo,Antes de 2024
+90,Distribuidora de Bebidas Amigos,Depósito de Bebidas,Pequeno,3304557,3,14,2016-09-13,2016-09-13,2026-12-09,22,,Ativo,Antes de 2024
+92,Restaurante e Pizzaria Universal Point,Restaurante,Médio,3303500,6,21,2016-09-24,2016-09-24,2025-02-12,687,2025-05-13,Perdido,Antes de 2024
+93,Restaurante Serra Irmãos Silva,Restaurante,Pequeno,3304557,4,14,2016-10-01,2016-10-01,2025-09-05,482,2025-12-04,Perdido,Antes de 2024
+94,Minimercado Praça Oliveira,Mercadinho,Médio,3304557,3,21,2016-10-09,2016-10-09,2024-05-08,967,2024-08-06,Perdido,Antes de 2024
+95,Bar Boa Vista,Bar e Lanchonete,Pequeno,3304557,2,14,2016-10-13,2016-10-13,2026-10-08,84,,Em risco,Antes de 2024
+96,Supermercado Esperança Point,Mercadinho,Pequeno,3304557,4,14,2016-10-21,2016-10-21,2026-12-22,9,,Ativo,Antes de 2024
+97,Quiosque Nova Era,Bar e Lanchonete,Grande,3302007,6,28,2016-11-07,2016-11-07,2026-12-31,0,,Ativo,Antes de 2024
+98,Distribuidora de Bebidas Dois Irmãos & Filhos,Depósito de Bebidas,Médio,3304557,4,21,2016-11-08,2016-11-08,2025-02-17,682,2025-05-18,Perdido,Antes de 2024
+99,Depósito de Bebidas Santa Luzia Center,Depósito de Bebidas,Pequeno,3304557,3,14,2016-11-24,2016-11-24,2026-03-06,300,2026-06-04,Perdido,Antes de 2024
+100,Supermercado Bom Preço,Mercadinho,Pequeno,3304557,3,14,2016-12-19,2016-12-19,2026-12-26,5,,Ativo,Antes de 2024
+101,Adega Bom Jesus do Português,Depósito de Bebidas,Médio,3304557,2,21,2017-01-01,2017-01-01,2026-12-21,10,,Ativo,Antes de 2024
+102,Depósito de Bebidas União,Depósito de Bebidas,Médio,3304904,9,21,2017-01-02,2017-01-02,2025-10-08,449,2026-01-06,Perdido,Antes de 2024
+103,Mercadinho Bela Vista,Mercadinho,Grande,3304557,3,28,2017-01-16,2017-01-16,2026-12-30,1,,Ativo,Antes de 2024
+104,Bar e Petiscaria Avenida,Bar e Lanchonete,Médio,3302858,6,21,2017-01-18,2017-01-18,2026-12-29,2,,Ativo,Antes de 2024
+105,Minimercado Real Express,Mercadinho,Pequeno,3300456,7,14,2017-01-21,2017-01-21,2026-12-08,23,,Ativo,Antes de 2024
+107,Supermercado Real Santos,Mercadinho,Pequeno,3300456,7,14,2017-01-28,2017-01-28,2026-12-11,20,,Ativo,Antes de 2024
+108,Mercearia Santa Luzia Oliveira,Mercadinho,Médio,3304557,3,21,2017-01-31,2017-01-31,2026-12-15,16,,Ativo,Antes de 2024
+110,Depósito de Bebidas Recanto,Depósito de Bebidas,Pequeno,3305109,7,14,2017-02-14,2017-02-14,2026-12-18,13,,Ativo,Antes de 2024
+111,Mercearia da Família do Zé,Mercadinho,Pequeno,3303500,6,14,2017-02-24,2017-02-24,2026-08-31,122,2026-11-29,Perdido,Antes de 2024
+112,Restaurante Estação,Restaurante,Grande,3301702,5,28,2017-03-02,2017-03-02,2026-11-30,31,,Ativo,Antes de 2024
+113,Supermercado Bela Vista Irmãos Silva,Mercadinho,Médio,3301702,5,21,2017-03-03,2017-03-03,2026-12-07,24,,Ativo,Antes de 2024
+114,Adega Avenida Center,Depósito de Bebidas,Médio,3304557,3,21,2017-03-14,2017-03-14,2026-12-28,3,,Ativo,Antes de 2024
+115,Bar e Petiscaria Vitória,Bar e Lanchonete,Pequeno,3304557,4,14,2017-03-20,2017-03-20,2025-10-15,442,2026-01-13,Perdido,Antes de 2024
+116,Panificadora Jardim Express,Padaria,Pequeno,3301702,5,14,2017-03-23,2017-03-23,2024-08-09,874,2024-11-07,Perdido,Antes de 2024
+117,Bar Boa Vista Oliveira,Bar e Lanchonete,Pequeno,3303302,8,14,2017-03-30,2017-03-30,2025-12-18,378,2026-03-18,Perdido,Antes de 2024
+118,Mercearia Popular Pereira,Mercadinho,Médio,3304904,9,21,2017-04-01,2017-04-01,2026-12-24,7,,Ativo,Antes de 2024
+119,Restaurante e Pizzaria Dois Irmãos Irmãos Silva,Restaurante,Pequeno,3304557,3,14,2017-04-05,2017-04-05,2026-12-28,3,,Ativo,Antes de 2024
+120,Bar Vitória,Bar e Lanchonete,Grande,3304557,2,28,2017-04-27,2017-04-27,2026-12-31,0,,Ativo,Antes de 2024
+121,Padaria e Confeitaria Litoral Point,Padaria,Médio,3304904,9,21,2017-04-27,2017-04-27,2026-12-22,9,,Ativo,Antes de 2024
+122,Padaria Dois Irmãos do Carlinhos,Padaria,Pequeno,3304557,4,14,2017-05-04,2017-05-04,2026-12-31,0,,Ativo,Antes de 2024
+124,Supermercado Caminho do Zé,Mercadinho,Grande,3305109,7,28,2017-05-16,2017-05-16,2026-12-30,1,,Ativo,Antes de 2024
+126,Bar e Petiscaria União Pereira,Bar e Lanchonete,Pequeno,3301702,5,14,2017-06-02,2017-06-02,2024-04-10,995,2024-07-09,Perdido,Antes de 2024
+127,Mercadinho do Bairro da Tia Rosa,Mercadinho,Pequeno,3304557,1,14,2017-06-04,2017-06-04,2025-04-24,616,2025-07-23,Perdido,Antes de 2024
+129,Minimercado Estação Point,Mercadinho,Médio,3300456,7,21,2017-06-15,2017-06-15,2026-12-05,26,,Ativo,Antes de 2024
+130,Panificadora União Oliveira,Padaria,Pequeno,3304904,9,14,2017-06-22,2017-06-22,2026-12-18,13,,Ativo,Antes de 2024
+131,Bar e Petiscaria Sol Nascente Santos,Bar e Lanchonete,Pequeno,3304557,2,14,2017-06-26,2017-06-26,2026-03-09,297,2026-06-07,Perdido,Antes de 2024
+132,Bar e Petiscaria Bom Preço Express,Bar e Lanchonete,Pequeno,3303500,6,14,2017-07-01,2017-07-01,2026-05-09,236,2026-08-07,Perdido,Antes de 2024
+133,Depósito de Bebidas Universal da Tia Rosa,Depósito de Bebidas,Pequeno,3304904,9,14,2017-07-10,2017-07-10,2026-12-07,24,,Ativo,Antes de 2024
+134,Lanchonete Recanto Oliveira,Bar e Lanchonete,Grande,3302502,5,28,2017-07-12,2017-07-12,2026-12-17,14,,Ativo,Antes de 2024
+135,Self-Service Recanto do Carlinhos,Restaurante,Grande,3303609,6,28,2017-08-10,2017-08-10,2026-12-26,5,,Ativo,Antes de 2024
+136,Supermercado Ponto Certo da Dona Maria,Mercadinho,Grande,3301850,5,28,2017-08-14,2017-08-14,2026-12-31,0,,Ativo,Antes de 2024
+137,Padaria da Família Center,Padaria,Médio,3304557,1,21,2017-08-16,2017-08-16,2025-03-20,651,2025-06-18,Perdido,Antes de 2024
+138,Bar Jardim Point,Bar e Lanchonete,Grande,3304557,3,28,2017-08-26,2017-08-26,2026-12-15,16,,Ativo,Antes de 2024
+139,Supermercado Progresso Irmãos Silva,Mercadinho,Médio,3302270,6,21,2017-09-02,2017-09-02,2026-09-09,113,2026-12-08,Perdido,Antes de 2024
+140,Panificadora Recanto Oliveira,Padaria,Pequeno,3302502,5,14,2017-09-03,2017-09-03,2026-12-28,3,,Ativo,Antes de 2024
+141,Quiosque Caminho Center,Bar e Lanchonete,Grande,3304557,2,28,2017-09-12,2017-09-12,2026-12-30,1,,Ativo,Antes de 2024
+142,Padaria e Confeitaria do Bairro,Padaria,Médio,3304557,3,21,2017-09-16,2017-09-16,2024-03-13,1023,2024-06-11,Perdido,Antes de 2024
+143,Restaurante e Pizzaria Feliz Irmãos Silva,Restaurante,Médio,3304557,1,21,2017-09-28,2017-09-28,2025-08-23,495,2025-11-21,Perdido,Antes de 2024
+144,Restaurante e Pizzaria Ponto Certo da Dona Maria,Restaurante,Grande,3304557,1,28,2017-10-04,2017-10-04,2026-12-15,16,,Ativo,Antes de 2024
+145,Mercearia Tradição & Filhos,Mercadinho,Médio,3303500,6,21,2017-10-06,2017-10-06,2024-08-22,861,2024-11-20,Perdido,Antes de 2024
+146,Quiosque Primavera Irmãos Silva,Bar e Lanchonete,Médio,3300456,7,21,2017-10-11,2017-10-11,2026-12-31,0,,Ativo,Antes de 2024
+147,Quiosque Paraíso do Zé,Bar e Lanchonete,Pequeno,3304557,4,14,2017-10-25,2017-10-25,2025-08-26,492,2025-11-24,Perdido,Antes de 2024
+148,Mercearia Feliz & Filhos,Mercadinho,Médio,3301900,9,21,2017-10-25,2017-10-25,2026-12-26,5,,Ativo,Antes de 2024
+149,Lanchonete Bela Vista & Filhos,Bar e Lanchonete,Pequeno,3302502,5,14,2017-10-26,2017-10-26,2026-11-24,37,,Ativo,Antes de 2024
+151,Padaria Litoral,Padaria,Grande,3304557,2,28,2017-11-09,2017-11-09,2026-12-16,15,,Ativo,Antes de 2024
+152,Lanchonete Nova Era Irmãos Silva,Bar e Lanchonete,Pequeno,3304557,3,14,2017-11-23,2017-11-23,2026-12-08,23,,Ativo,Antes de 2024
+153,Padaria e Confeitaria Progresso do Português,Padaria,Pequeno,3304557,4,14,2017-12-05,2017-12-05,2026-12-15,16,,Ativo,Antes de 2024
+154,Mercadinho Caminho do Carlinhos,Mercadinho,Pequeno,3304557,1,14,2017-12-21,2017-12-21,2026-08-21,132,2026-11-19,Perdido,Antes de 2024
+155,Supermercado Progresso,Mercadinho,Médio,3304557,1,21,2017-12-22,2017-12-22,2026-01-09,356,2026-04-09,Perdido,Antes de 2024
+156,Padaria Central Santos,Padaria,Pequeno,3304557,2,14,2017-12-24,2017-12-24,2026-12-24,7,,Ativo,Antes de 2024
+157,Restaurante e Pizzaria Paraíso,Restaurante,Pequeno,3302700,8,14,2017-12-24,2017-12-24,2025-10-24,433,2026-01-22,Perdido,Antes de 2024
+158,Restaurante Sabor Santos,Restaurante,Pequeno,3304557,3,14,2017-12-31,2017-12-31,2025-11-07,419,2026-02-05,Perdido,Antes de 2024
+159,Bar Primavera do Zé,Bar e Lanchonete,Pequeno,3301702,5,14,2018-01-02,2018-01-02,2024-04-10,995,2024-07-09,Perdido,Antes de 2024
+161,Padaria União Irmãos Silva,Padaria,Médio,3305554,6,21,2018-02-01,2018-02-01,2026-12-21,10,,Ativo,Antes de 2024
+162,Mercadinho São Jorge,Mercadinho,Pequeno,3304557,2,14,2018-02-17,2018-02-17,2026-12-28,3,,Ativo,Antes de 2024
+163,Supermercado Aliança do Zé,Mercadinho,Médio,3304557,2,21,2018-02-18,2018-02-18,2026-12-16,15,,Ativo,Antes de 2024
+164,Mercearia Central Express,Mercadinho,Pequeno,3303500,6,14,2018-03-26,2018-03-26,2026-11-30,31,,Ativo,Antes de 2024
+165,Restaurante e Pizzaria Progresso & Filhos,Restaurante,Pequeno,3305109,7,14,2018-03-26,2018-03-26,2025-09-23,464,2025-12-22,Perdido,Antes de 2024
+166,Padaria Praça do Zé,Padaria,Médio,3303203,7,21,2018-03-26,2018-03-26,2024-11-04,787,2025-02-02,Perdido,Antes de 2024
+168,Supermercado Tradição Center,Mercadinho,Pequeno,3304557,1,14,2018-06-01,2018-06-01,2026-11-18,43,,Ativo,Antes de 2024
+169,Padaria e Confeitaria Dois Irmãos Irmãos Silva,Padaria,Grande,3302270,6,28,2018-06-10,2018-06-10,2026-12-24,7,,Ativo,Antes de 2024
+170,Supermercado Encontro,Mercadinho,Pequeno,3304557,2,14,2018-06-12,2018-06-12,2026-11-09,52,,Ativo,Antes de 2024
+171,Bar e Petiscaria do Bairro Point,Bar e Lanchonete,Grande,3304557,3,28,2018-06-18,2018-06-18,2026-02-19,315,2026-05-20,Perdido,Antes de 2024
+173,Minimercado Praça,Mercadinho,Médio,3303500,6,21,2018-07-06,2018-07-06,2026-11-16,45,,Ativo,Antes de 2024
+174,Padaria e Confeitaria Popular do Zé,Padaria,Pequeno,3301702,5,14,2018-07-11,2018-07-11,2026-12-14,17,,Ativo,Antes de 2024
+175,Lanchonete Amigos,Bar e Lanchonete,Grande,3300456,7,28,2018-08-09,2018-08-09,2026-12-21,10,,Ativo,Antes de 2024
+176,Mercearia Nossa Senhora,Mercadinho,Médio,3300456,7,21,2018-08-10,2018-08-10,2023-12-23,1104,2024-03-22,Perdido,Antes de 2024
+177,Quiosque Paraíso da Tia Rosa,Bar e Lanchonete,Médio,3304904,9,21,2018-08-10,2018-08-10,2025-12-30,366,2026-03-30,Perdido,Antes de 2024
+178,Bar e Petiscaria Praça Express,Bar e Lanchonete,Pequeno,3304557,4,14,2018-08-15,2018-08-15,2026-12-17,14,,Ativo,Antes de 2024
+179,Mercadinho da Família,Mercadinho,Pequeno,3302502,5,14,2018-08-19,2018-08-19,2026-12-21,10,,Ativo,Antes de 2024
+182,Padaria Encontro do Zé,Padaria,Pequeno,3303500,6,14,2018-09-02,2018-09-02,2026-11-10,51,,Ativo,Antes de 2024
+183,Distribuidora de Bebidas União Santos,Depósito de Bebidas,Médio,3304557,4,21,2018-09-13,2018-09-13,2026-12-28,3,,Ativo,Antes de 2024
+184,Padaria Jardim Irmãos Silva,Padaria,Grande,3304144,6,28,2018-09-20,2018-09-20,2026-12-26,5,,Ativo,Antes de 2024
+185,Quiosque Feliz & Filhos,Bar e Lanchonete,Pequeno,3304557,3,14,2018-09-22,2018-09-22,2026-12-30,1,,Ativo,Antes de 2024
+186,Depósito de Bebidas da Família Oliveira,Depósito de Bebidas,Pequeno,3303500,6,14,2018-09-22,2018-09-22,2024-07-20,894,2024-10-18,Perdido,Antes de 2024
+187,Quiosque Serra Irmãos Silva,Bar e Lanchonete,Pequeno,3304904,9,14,2018-09-26,2018-09-26,2026-12-30,1,,Ativo,Antes de 2024
+188,Padaria Santa Luzia & Filhos,Padaria,Grande,3301900,9,28,2018-09-28,2018-09-28,2026-12-19,12,,Ativo,Antes de 2024
+189,Minimercado Progresso Oliveira,Mercadinho,Pequeno,3304557,1,14,2018-10-19,2018-10-19,2026-10-17,75,,Em risco,Antes de 2024
+190,Lanchonete Sabor da Tia Rosa,Bar e Lanchonete,Médio,3302700,8,21,2018-10-19,2018-10-19,2024-06-10,934,2024-09-08,Perdido,Antes de 2024
+191,Panificadora Tradição Oliveira,Padaria,Grande,3301702,5,28,2018-11-23,2018-11-23,2026-12-29,2,,Ativo,Antes de 2024
+192,Depósito de Bebidas União da Tia Rosa,Depósito de Bebidas,Pequeno,3304144,6,14,2018-11-24,2018-11-24,2026-04-24,251,2026-07-23,Perdido,Antes de 2024
+193,Padaria Esperança Pereira,Padaria,Médio,3303500,6,21,2018-12-01,2018-12-01,2026-12-30,1,,Ativo,Antes de 2024
+194,Panificadora Vitória Express,Padaria,Grande,3302007,6,28,2018-12-10,2018-12-10,2023-10-23,1165,2024-01-21,Perdido,Antes de 2024
+195,Distribuidora de Bebidas Progresso do Carlinhos,Depósito de Bebidas,Médio,3305109,7,21,2019-01-17,2019-01-17,2025-08-08,510,2025-11-06,Perdido,Antes de 2024
+196,Restaurante Central Point,Restaurante,Pequeno,3303500,6,14,2019-01-22,2019-01-22,2024-10-01,821,2024-12-30,Perdido,Antes de 2024
+197,Padaria e Confeitaria Nova Era do Zé,Padaria,Médio,3301702,5,21,2019-02-08,2019-02-08,2026-12-15,16,,Ativo,Antes de 2024
+198,Panificadora Santa Luzia,Padaria,Pequeno,3304557,3,14,2019-03-02,2019-03-02,2025-12-17,379,2026-03-17,Perdido,Antes de 2024
+199,Minimercado Progresso do Carlinhos,Mercadinho,Médio,3304557,2,21,2019-03-07,2019-03-07,2026-12-30,1,,Ativo,Antes de 2024
+200,Minimercado Real Pereira,Mercadinho,Pequeno,3304904,9,14,2019-03-07,2019-03-07,2026-11-28,33,,Ativo,Antes de 2024
+201,Padaria e Confeitaria Jardim do Carlinhos,Padaria,Médio,3304557,3,21,2019-03-22,2019-03-22,2026-03-03,303,2026-06-01,Perdido,Antes de 2024
+202,Distribuidora de Bebidas Praça do Carlinhos,Depósito de Bebidas,Pequeno,3302858,6,14,2019-03-28,2019-03-28,2025-05-03,607,2025-08-01,Perdido,Antes de 2024
+203,Padaria e Confeitaria Litoral Santos,Padaria,Médio,3302270,6,21,2019-03-28,2019-03-28,2025-10-15,442,2026-01-13,Perdido,Antes de 2024
+204,Mercadinho Avenida,Mercadinho,Pequeno,3302700,8,14,2019-03-31,2019-03-31,2026-12-23,8,,Ativo,Antes de 2024
+205,Supermercado Progresso da Dona Maria,Mercadinho,Grande,3303302,8,28,2019-04-03,2019-04-03,2026-12-29,2,,Ativo,Antes de 2024
+206,Bar Bom Jesus,Bar e Lanchonete,Pequeno,3302700,8,14,2019-04-20,2019-04-20,2026-12-31,0,,Ativo,Antes de 2024
+207,Mercadinho Encontro Center,Mercadinho,Médio,3301702,5,21,2019-04-25,2019-04-25,2025-07-03,546,2025-10-01,Perdido,Antes de 2024
+208,Minimercado Esperança Irmãos Silva,Mercadinho,Médio,3304557,3,21,2019-04-26,2019-04-26,2026-12-31,0,,Ativo,Antes de 2024
+209,Adega da Família,Depósito de Bebidas,Médio,3302858,6,21,2019-04-30,2019-04-30,2026-12-01,30,,Ativo,Antes de 2024
+210,Padaria Recanto Center,Padaria,Pequeno,3303203,7,14,2019-05-13,2019-05-13,2026-12-26,5,,Ativo,Antes de 2024
+211,Bar Paraíso da Tia Rosa,Bar e Lanchonete,Médio,3304557,3,21,2019-05-21,2019-05-21,2024-04-10,995,2024-07-09,Perdido,Antes de 2024
+212,Bar Caminho Irmãos Silva,Bar e Lanchonete,Médio,3304557,3,21,2019-05-26,2019-05-26,2025-09-25,462,2025-12-24,Perdido,Antes de 2024
+213,Padaria e Confeitaria Recanto Irmãos Silva,Padaria,Pequeno,3304557,3,14,2019-06-01,2019-06-01,2024-11-14,777,2025-02-12,Perdido,Antes de 2024
+214,Adega do Bairro Irmãos Silva,Depósito de Bebidas,Médio,3304557,3,21,2019-06-01,2019-06-01,2025-07-31,518,2025-10-29,Perdido,Antes de 2024
+215,Mercadinho Estação do Português,Mercadinho,Pequeno,3302858,6,14,2019-06-02,2019-06-02,2026-12-15,16,,Ativo,Antes de 2024
+216,Adega Popular,Depósito de Bebidas,Grande,3304557,2,28,2019-06-03,2019-06-03,2026-12-26,5,,Ativo,Antes de 2024
+217,Mercadinho da Família Irmãos Silva,Mercadinho,Grande,3301702,5,28,2019-06-22,2019-06-22,2026-12-10,21,,Ativo,Antes de 2024
+218,Restaurante Cantinho Center,Restaurante,Pequeno,3300456,7,14,2019-06-24,2019-06-24,2024-11-26,765,2025-02-24,Perdido,Antes de 2024
+219,Restaurante e Pizzaria Sabor Irmãos Silva,Restaurante,Médio,3301702,5,21,2019-06-28,2019-06-28,2025-04-16,624,2025-07-15,Perdido,Antes de 2024
+220,Quiosque Boa Vista da Tia Rosa,Bar e Lanchonete,Pequeno,3303500,6,14,2019-06-28,2019-06-28,2024-03-08,1028,2024-06-06,Perdido,Antes de 2024
+221,Adega Encontro do Carlinhos,Depósito de Bebidas,Grande,3304557,2,28,2019-07-09,2019-07-09,2026-12-18,13,,Ativo,Antes de 2024
+224,Bar Universal Irmãos Silva,Bar e Lanchonete,Pequeno,3302270,6,14,2019-07-26,2019-07-26,2025-07-21,528,2025-10-19,Perdido,Antes de 2024
+225,Distribuidora de Bebidas Sabor Pereira,Depósito de Bebidas,Médio,3304904,9,21,2019-07-29,2019-07-29,2026-10-05,87,,Em risco,Antes de 2024
+226,Mercearia Vitória Pereira,Mercadinho,Pequeno,3303302,8,14,2019-08-01,2019-08-01,2025-01-27,703,2025-04-27,Perdido,Antes de 2024
+227,Minimercado Bom Jesus Point,Mercadinho,Pequeno,3304557,1,14,2019-08-20,2019-08-20,2025-05-06,604,2025-08-04,Perdido,Antes de 2024
+229,Mercadinho Sol Nascente Pereira,Mercadinho,Grande,3304144,6,28,2019-08-29,2019-08-29,2026-12-29,2,,Ativo,Antes de 2024
+230,Self-Service Progresso Pereira,Restaurante,Médio,3303203,7,21,2019-09-10,2019-09-10,2024-04-13,992,2024-07-12,Perdido,Antes de 2024
+231,Lanchonete União do Português,Bar e Lanchonete,Médio,3301850,5,21,2019-09-10,2019-09-10,2026-12-03,28,,Ativo,Antes de 2024
+232,Distribuidora de Bebidas Serra Express,Depósito de Bebidas,Grande,3302270,6,28,2019-09-22,2019-09-22,2026-12-31,0,,Ativo,Antes de 2024
+235,Mercadinho do Bairro Irmãos Silva,Mercadinho,Pequeno,3304557,4,14,2019-10-02,2019-10-02,2026-05-28,217,2026-08-26,Perdido,Antes de 2024
+236,Lanchonete do Bairro do Zé,Bar e Lanchonete,Pequeno,3303500,6,14,2019-10-19,2019-10-19,2026-12-29,2,,Ativo,Antes de 2024
+237,Mercadinho Bom Jesus,Mercadinho,Médio,3301702,5,21,2019-10-21,2019-10-21,2023-10-13,1175,2024-01-11,Perdido,Antes de 2024
+238,Lanchonete Sol Nascente da Tia Rosa,Bar e Lanchonete,Grande,3301702,5,28,2019-10-22,2019-10-22,2024-12-03,758,2025-03-03,Perdido,Antes de 2024
+239,Cantina Praça Irmãos Silva,Restaurante,Pequeno,3303302,8,14,2019-11-06,2019-11-06,2023-12-13,1114,2024-03-12,Perdido,Antes de 2024
+240,Padaria e Confeitaria Amigos Point,Padaria,Médio,3301702,5,21,2019-11-26,2019-11-26,2026-12-29,2,,Ativo,Antes de 2024
+241,Padaria e Confeitaria Caminho Point,Padaria,Grande,3304144,6,28,2019-11-27,2019-11-27,2026-12-10,21,,Ativo,Antes de 2024
+242,Distribuidora de Bebidas Primavera,Depósito de Bebidas,Pequeno,3303302,8,14,2019-11-29,2019-11-29,2025-01-28,702,2025-04-28,Perdido,Antes de 2024
+243,Lanchonete Amigos Pereira,Bar e Lanchonete,Pequeno,3304557,2,14,2019-12-07,2019-12-07,2024-12-26,735,2025-03-26,Perdido,Antes de 2024
+245,Cantina Caminho Point,Restaurante,Pequeno,3304557,3,14,2020-01-02,2020-01-02,2025-12-19,377,2026-03-19,Perdido,Antes de 2024
+247,Panificadora Santa Luzia do Português,Padaria,Pequeno,3304904,9,14,2020-01-09,2020-01-09,2026-01-13,352,2026-04-13,Perdido,Antes de 2024
+248,Minimercado Universal Point,Mercadinho,Pequeno,3305554,6,14,2020-01-12,2020-01-12,2026-12-07,24,,Ativo,Antes de 2024
+249,Padaria e Confeitaria Esperança da Tia Rosa,Padaria,Médio,3303500,6,21,2020-01-17,2020-01-17,2026-10-08,84,,Em risco,Antes de 2024
+250,Panificadora Amigos,Padaria,Grande,3300456,7,28,2020-01-20,2020-01-20,2026-12-28,3,,Ativo,Antes de 2024
+251,Quiosque Bom Preço Pereira,Bar e Lanchonete,Pequeno,3303302,8,14,2020-01-29,2020-01-29,2026-12-24,7,,Ativo,Antes de 2024
+252,Supermercado Real Pereira,Mercadinho,Médio,3304557,4,21,2020-02-03,2020-02-03,2024-05-06,969,2024-08-04,Perdido,Antes de 2024
+253,Padaria Bom Preço Center,Padaria,Grande,3300456,7,28,2020-02-19,2020-02-19,2026-12-26,5,,Ativo,Antes de 2024
+254,Cantina Ponto Certo Oliveira,Restaurante,Grande,3304557,1,28,2020-02-20,2020-02-20,2026-12-30,1,,Ativo,Antes de 2024
+255,Supermercado Bom Jesus Irmãos Silva,Mercadinho,Pequeno,3304557,3,14,2020-02-25,2020-02-25,2025-08-22,496,2025-11-20,Perdido,Antes de 2024
+256,Padaria Amigos do Zé,Padaria,Pequeno,3304557,1,14,2020-03-04,2020-03-04,2024-06-10,934,2024-09-08,Perdido,Antes de 2024
+257,Panificadora Cantinho Pereira,Padaria,Grande,3304557,2,28,2020-03-07,2020-03-07,2023-10-09,1179,2024-01-07,Perdido,Antes de 2024
+258,Mercearia Ponto Certo do Carlinhos,Mercadinho,Médio,3304557,3,21,2020-03-14,2020-03-14,2024-03-22,1014,2024-06-20,Perdido,Antes de 2024
+259,Supermercado Recanto da Tia Rosa,Mercadinho,Pequeno,3303500,6,14,2020-03-18,2020-03-18,2026-12-23,8,,Ativo,Antes de 2024
+260,Bar Aliança,Bar e Lanchonete,Pequeno,3302502,5,14,2020-03-23,2020-03-23,2025-07-10,539,2025-10-08,Perdido,Antes de 2024
+261,Minimercado Sol Nascente da Dona Maria,Mercadinho,Médio,3301850,5,21,2020-03-31,2020-03-31,2024-05-28,947,2024-08-26,Perdido,Antes de 2024
+262,Self-Service Jardim Express,Restaurante,Pequeno,3304557,1,14,2020-04-01,2020-04-01,2026-06-09,205,2026-09-07,Perdido,Antes de 2024
+263,Bar e Petiscaria Progresso do Carlinhos,Bar e Lanchonete,Pequeno,3302502,5,14,2020-04-01,2020-04-01,2023-12-14,1113,2024-03-13,Perdido,Antes de 2024
+264,Padaria e Confeitaria Ponto Certo Express,Padaria,Médio,3301702,5,21,2020-04-09,2020-04-09,2024-04-12,993,2024-07-11,Perdido,Antes de 2024
+265,Supermercado Cantinho Pereira,Mercadinho,Médio,3303609,6,21,2020-04-15,2020-04-15,2026-12-22,9,,Ativo,Antes de 2024
+266,Mercearia Bom Jesus,Mercadinho,Grande,3304557,4,28,2020-04-23,2020-04-23,2026-01-19,346,2026-04-19,Perdido,Antes de 2024
+267,Quiosque Popular do Português,Bar e Lanchonete,Pequeno,3305109,7,14,2020-04-27,2020-04-27,2023-10-20,1168,2024-01-18,Perdido,Antes de 2024
+268,Lanchonete Central Irmãos Silva,Bar e Lanchonete,Pequeno,3304557,2,14,2020-04-28,2020-04-28,2026-11-17,44,,Ativo,Antes de 2024
+269,Minimercado Bela Vista Express,Mercadinho,Pequeno,3304557,1,14,2020-05-08,2020-05-08,2024-12-20,741,2025-03-20,Perdido,Antes de 2024
+270,Restaurante e Pizzaria Paraíso do Zé,Restaurante,Pequeno,3304557,2,14,2020-05-18,2020-05-18,2026-10-27,65,,Em risco,Antes de 2024
+271,Mercadinho da Família Center,Mercadinho,Médio,3304557,1,21,2020-05-23,2020-05-23,2026-05-13,232,2026-08-11,Perdido,Antes de 2024
+275,Mercadinho Universal Center,Mercadinho,Grande,3303500,6,28,2020-06-10,2020-06-10,2026-12-30,1,,Ativo,Antes de 2024
+276,Mercearia Aliança da Dona Maria,Mercadinho,Pequeno,3302270,6,14,2020-06-16,2020-06-16,2026-12-11,20,,Ativo,Antes de 2024
+278,Padaria Recanto Pereira,Padaria,Pequeno,3300456,7,14,2020-07-16,2020-07-16,2026-12-31,0,,Ativo,Antes de 2024
+279,Minimercado Nossa Senhora do Português,Mercadinho,Pequeno,3303302,8,14,2020-07-22,2020-07-22,2026-12-22,9,,Ativo,Antes de 2024
+280,Restaurante e Pizzaria Nova Era,Restaurante,Pequeno,3304557,4,14,2020-07-23,2020-07-23,2026-12-07,24,,Ativo,Antes de 2024
+281,Minimercado Progresso,Mercadinho,Pequeno,3300456,7,14,2020-07-26,2020-07-26,2024-12-27,734,2025-03-27,Perdido,Antes de 2024
+282,Supermercado Bom Preço Center,Mercadinho,Pequeno,3302502,5,14,2020-08-08,2020-08-08,2025-09-17,470,2025-12-16,Perdido,Antes de 2024
+283,Supermercado Vitória & Filhos,Mercadinho,Médio,3304557,3,21,2020-08-09,2020-08-09,2026-12-24,7,,Ativo,Antes de 2024
+284,Mercearia Cantinho Irmãos Silva,Mercadinho,Pequeno,3304557,3,14,2020-08-10,2020-08-10,2024-09-26,826,2024-12-25,Perdido,Antes de 2024
+285,Mercearia da Família & Filhos,Mercadinho,Grande,3303302,8,28,2020-08-15,2020-08-15,2025-05-06,604,2025-08-04,Perdido,Antes de 2024
+286,Mercadinho Tradição Oliveira,Mercadinho,Pequeno,3301702,5,14,2020-08-21,2020-08-21,2025-07-05,544,2025-10-03,Perdido,Antes de 2024
+287,Bar e Petiscaria Jardim Express,Bar e Lanchonete,Pequeno,3303302,8,14,2020-10-03,2020-10-03,2026-11-28,33,,Ativo,Antes de 2024
+288,Panificadora Progresso Center,Padaria,Médio,3302858,6,21,2020-10-07,2020-10-07,2025-08-16,502,2025-11-14,Perdido,Antes de 2024
+289,Panificadora Estrela Pereira,Padaria,Pequeno,3302502,5,14,2020-11-10,2020-11-10,2026-12-29,2,,Ativo,Antes de 2024
+290,Padaria e Confeitaria Sabor da Tia Rosa,Padaria,Grande,3304557,2,28,2020-11-19,2020-11-19,2025-11-21,405,2026-02-19,Perdido,Antes de 2024
+291,Depósito de Bebidas Real do Carlinhos,Depósito de Bebidas,Grande,3304557,1,28,2020-12-02,2020-12-02,2026-12-11,20,,Ativo,Antes de 2024
+292,Restaurante e Pizzaria Estrela Irmãos Silva,Restaurante,Pequeno,3304557,4,14,2020-12-08,2020-12-08,2024-02-14,1051,2024-05-14,Perdido,Antes de 2024
+293,Panificadora Avenida Irmãos Silva,Padaria,Pequeno,3304557,3,14,2020-12-13,2020-12-13,2026-12-23,8,,Ativo,Antes de 2024
+294,Supermercado Bom Jesus do Português,Mercadinho,Pequeno,3304557,4,14,2020-12-15,2020-12-15,2024-09-10,842,2024-12-09,Perdido,Antes de 2024
+296,Padaria Cantinho Express,Padaria,Pequeno,3304557,3,14,2021-01-04,2021-01-04,2025-05-08,602,2025-08-06,Perdido,Antes de 2024
+297,Cantina Estação do Carlinhos,Restaurante,Pequeno,3304557,2,14,2021-01-04,2021-01-04,2024-07-30,884,2024-10-28,Perdido,Antes de 2024
+298,Distribuidora de Bebidas da Família Point,Depósito de Bebidas,Grande,3302700,8,28,2021-01-26,2021-01-26,2024-04-12,993,2024-07-11,Perdido,Antes de 2024
+299,Supermercado São Jorge & Filhos,Mercadinho,Pequeno,3305109,7,14,2021-02-10,2021-02-10,2026-12-14,17,,Ativo,Antes de 2024
+300,Bar e Petiscaria Bom Preço Point,Bar e Lanchonete,Médio,3304904,9,21,2021-02-16,2021-02-16,2026-09-10,112,2026-12-09,Perdido,Antes de 2024
+301,Restaurante Sol Nascente,Restaurante,Pequeno,3302270,6,14,2021-02-21,2021-02-21,2026-10-06,86,,Em risco,Antes de 2024
+302,Restaurante Bom Preço Center,Restaurante,Médio,3300456,7,21,2021-02-28,2021-02-28,2024-07-24,890,2024-10-22,Perdido,Antes de 2024
+303,Depósito de Bebidas Estação da Dona Maria,Depósito de Bebidas,Médio,3302858,6,21,2021-03-18,2021-03-18,2026-12-24,7,,Ativo,Antes de 2024
+306,Self-Service Jardim & Filhos,Restaurante,Pequeno,3304904,9,14,2021-05-13,2021-05-13,2026-12-04,27,,Ativo,Antes de 2024
+307,Supermercado Paraíso & Filhos,Mercadinho,Médio,3303203,7,21,2021-05-27,2021-05-27,2026-12-29,2,,Ativo,Antes de 2024
+308,Depósito de Bebidas Dois Irmãos do Zé,Depósito de Bebidas,Pequeno,3304557,2,14,2021-05-30,2021-05-30,2026-12-23,8,,Ativo,Antes de 2024
+309,Adega Bela Vista do Português,Depósito de Bebidas,Médio,3300456,7,21,2021-06-07,2021-06-07,2026-06-24,190,2026-09-22,Perdido,Antes de 2024
+310,Quiosque Bela Vista do Zé,Bar e Lanchonete,Médio,3302007,6,21,2021-06-10,2021-06-10,2024-07-19,895,2024-10-17,Perdido,Antes de 2024
+311,Lanchonete Serra Pereira,Bar e Lanchonete,Pequeno,3304557,1,14,2021-06-14,2021-06-14,2026-12-31,0,,Ativo,Antes de 2024
+312,Restaurante e Pizzaria Aliança do Português,Restaurante,Pequeno,3304557,4,14,2021-06-17,2021-06-17,2026-05-18,227,2026-08-16,Perdido,Antes de 2024
+314,Supermercado Popular da Tia Rosa,Mercadinho,Pequeno,3304557,4,14,2021-06-25,2021-06-25,2025-07-14,535,2025-10-12,Perdido,Antes de 2024
+315,Panificadora União Santos,Padaria,Pequeno,3305109,7,14,2021-06-25,2021-06-25,2026-12-28,3,,Ativo,Antes de 2024
+317,Lanchonete Vitória da Tia Rosa,Bar e Lanchonete,Pequeno,3304557,2,14,2021-07-20,2021-07-20,2024-01-24,1072,2024-04-23,Perdido,Antes de 2024
+318,Quiosque Estrela da Dona Maria,Bar e Lanchonete,Médio,3304557,2,21,2021-07-24,2021-07-24,2026-12-23,8,,Ativo,Antes de 2024
+319,Cantina Nova Era Santos,Restaurante,Médio,3304904,9,21,2021-07-29,2021-07-29,2024-11-11,780,2025-02-09,Perdido,Antes de 2024
+323,Padaria e Confeitaria Morro Alto do Zé,Padaria,Pequeno,3304904,9,14,2021-09-13,2021-09-13,2026-01-08,357,2026-04-08,Perdido,Antes de 2024
+324,Padaria e Confeitaria Sol Nascente,Padaria,Pequeno,3300456,7,14,2021-09-24,2021-09-24,2026-01-15,350,2026-04-15,Perdido,Antes de 2024
+325,Self-Service Santa Luzia Pereira,Restaurante,Pequeno,3302700,8,14,2021-09-27,2021-09-27,2024-11-09,782,2025-02-07,Perdido,Antes de 2024
+326,Minimercado Real Irmãos Silva,Mercadinho,Grande,3303500,6,28,2021-10-01,2021-10-01,2026-12-28,3,,Ativo,Antes de 2024
+327,Minimercado Sol Nascente Center,Mercadinho,Médio,3300456,7,21,2021-10-07,2021-10-07,2024-09-02,850,2024-12-01,Perdido,Antes de 2024
+328,Quiosque do Bairro Pereira,Bar e Lanchonete,Médio,3302270,6,21,2021-10-10,2021-10-10,2025-06-12,567,2025-09-10,Perdido,Antes de 2024
+329,Minimercado Vitória Santos,Mercadinho,Médio,3303500,6,21,2021-10-15,2021-10-15,2026-12-22,9,,Ativo,Antes de 2024
+330,Supermercado Bom Preço Pereira,Mercadinho,Grande,3300456,7,28,2021-11-13,2021-11-13,2026-12-19,12,,Ativo,Antes de 2024
+331,Mercearia São Jorge Express,Mercadinho,Médio,3304557,2,21,2021-11-16,2021-11-16,2023-11-21,1136,2024-02-19,Perdido,Antes de 2024
+332,Self-Service Real da Tia Rosa,Restaurante,Médio,3304557,1,21,2021-11-16,2021-11-16,2026-12-16,15,,Ativo,Antes de 2024
+333,Padaria Avenida Point,Padaria,Pequeno,3304557,3,14,2021-11-26,2021-11-26,2025-01-30,700,2025-04-30,Perdido,Antes de 2024
+334,Panificadora Morro Alto do Carlinhos,Padaria,Pequeno,3303302,8,14,2021-12-16,2021-12-16,2025-02-10,689,2025-05-11,Perdido,Antes de 2024
+336,Panificadora Estrela do Português,Padaria,Pequeno,3303203,7,14,2022-01-01,2022-01-01,2026-12-31,0,,Ativo,Antes de 2024
+337,Self-Service Recanto,Restaurante,Pequeno,3304557,1,14,2022-01-12,2022-01-12,2025-01-10,720,2025-04-10,Perdido,Antes de 2024
+338,Bar e Petiscaria Serra do Português,Bar e Lanchonete,Médio,3302502,5,21,2022-01-13,2022-01-13,2025-10-31,426,2026-01-29,Perdido,Antes de 2024
+340,Quiosque do Bairro Express,Bar e Lanchonete,Médio,3302007,6,21,2022-01-21,2022-01-21,2026-05-05,240,2026-08-03,Perdido,Antes de 2024
+341,Cantina Praça do Carlinhos,Restaurante,Pequeno,3300456,7,14,2022-01-23,2022-01-23,2024-05-16,959,2024-08-14,Perdido,Antes de 2024
+342,Supermercado Tradição,Mercadinho,Pequeno,3304557,3,14,2022-01-27,2022-01-27,2026-11-04,57,,Ativo,Antes de 2024
+343,Panificadora Bela Vista Center,Padaria,Médio,3303500,6,21,2022-02-06,2022-02-06,2026-07-01,183,2026-09-29,Perdido,Antes de 2024
+344,Padaria Recanto Santos,Padaria,Pequeno,3301702,5,14,2022-02-10,2022-02-10,2026-01-12,353,2026-04-12,Perdido,Antes de 2024
+346,Distribuidora de Bebidas Jardim do Carlinhos,Depósito de Bebidas,Médio,3304557,1,21,2022-02-19,2022-02-19,2025-05-23,587,2025-08-21,Perdido,Antes de 2024
+347,Padaria Praça da Dona Maria,Padaria,Pequeno,3304557,1,14,2022-02-21,2022-02-21,2026-12-12,19,,Ativo,Antes de 2024
+348,Distribuidora de Bebidas Encontro Point,Depósito de Bebidas,Pequeno,3304557,1,14,2022-02-22,2022-02-22,2023-11-13,1144,2024-02-11,Perdido,Antes de 2024
+350,Panificadora Bom Jesus & Filhos,Padaria,Grande,3304557,3,28,2022-02-26,2022-02-26,2026-12-17,14,,Ativo,Antes de 2024
+352,Adega Nova Era Irmãos Silva,Depósito de Bebidas,Pequeno,3305554,6,14,2022-03-05,2022-03-05,2026-12-29,2,,Ativo,Antes de 2024
+353,Padaria Dois Irmãos Express,Padaria,Médio,3304904,9,21,2022-03-11,2022-03-11,2026-02-27,307,2026-05-28,Perdido,Antes de 2024
+354,Padaria Serra & Filhos,Padaria,Médio,3303500,6,21,2022-03-17,2022-03-17,2026-03-16,290,2026-06-14,Perdido,Antes de 2024
+355,Mercearia Ponto Certo,Mercadinho,Pequeno,3302858,6,14,2022-03-21,2022-03-21,2026-09-01,121,2026-11-30,Perdido,Antes de 2024
+356,Supermercado Santa Luzia,Mercadinho,Grande,3305109,7,28,2022-03-24,2022-03-24,2026-12-24,7,,Ativo,Antes de 2024
+357,Minimercado Progresso da Dona Maria,Mercadinho,Grande,3304557,2,28,2022-03-25,2022-03-25,2026-12-16,15,,Ativo,Antes de 2024
+358,Bar Bom Preço do Carlinhos,Bar e Lanchonete,Grande,3303500,6,28,2022-04-04,2022-04-04,2026-12-30,1,,Ativo,Antes de 2024
+359,Minimercado Esperança Center,Mercadinho,Pequeno,3304557,1,14,2022-04-08,2022-04-08,2026-09-08,114,2026-12-07,Perdido,Antes de 2024
+360,Restaurante e Pizzaria Dois Irmãos,Restaurante,Médio,3304557,2,21,2022-04-14,2022-04-14,2026-12-23,8,,Ativo,Antes de 2024
+362,Panificadora Feliz Santos,Padaria,Pequeno,3303500,6,14,2022-04-18,2022-04-18,2025-07-25,524,2025-10-23,Perdido,Antes de 2024
+364,Distribuidora de Bebidas Sol Nascente,Depósito de Bebidas,Médio,3304557,4,21,2022-04-21,2022-04-21,2026-05-06,239,2026-08-04,Perdido,Antes de 2024
+366,Padaria e Confeitaria Bom Preço do Carlinhos,Padaria,Grande,3304557,4,28,2022-05-02,2022-05-02,2025-06-06,573,2025-09-04,Perdido,Antes de 2024
+367,Cantina Dois Irmãos & Filhos,Restaurante,Grande,3303302,8,28,2022-05-11,2022-05-11,2026-12-18,13,,Ativo,Antes de 2024
+369,Lanchonete Estrela,Bar e Lanchonete,Grande,3303500,6,28,2022-05-16,2022-05-16,2026-05-25,220,2026-08-23,Perdido,Antes de 2024
+370,Mercadinho Ponto Certo Oliveira,Mercadinho,Grande,3304557,2,28,2022-05-29,2022-05-29,2026-12-28,3,,Ativo,Antes de 2024
+371,Distribuidora de Bebidas Bom Jesus Oliveira,Depósito de Bebidas,Pequeno,3304557,1,14,2022-06-11,2022-06-11,2026-12-28,3,,Ativo,Antes de 2024
+372,Minimercado Bom Preço Pereira,Mercadinho,Médio,3305109,7,21,2022-06-11,2022-06-11,2025-08-27,491,2025-11-25,Perdido,Antes de 2024
+373,Bar e Petiscaria Bom Preço Santos,Bar e Lanchonete,Pequeno,3304557,4,14,2022-06-12,2022-06-12,2026-12-30,1,,Ativo,Antes de 2024
+374,Padaria Praça Irmãos Silva,Padaria,Médio,3300456,7,21,2022-06-18,2022-06-18,2026-12-28,3,,Ativo,Antes de 2024
+375,Padaria Paraíso Point,Padaria,Pequeno,3305109,7,14,2022-06-30,2022-06-30,2026-11-10,51,,Ativo,Antes de 2024
+376,Mercadinho Estrela & Filhos,Mercadinho,Médio,3300456,7,21,2022-07-04,2022-07-04,2026-05-22,223,2026-08-20,Perdido,Antes de 2024
+377,Self-Service Tradição & Filhos,Restaurante,Grande,3304557,4,28,2022-07-07,2022-07-07,2026-12-30,1,,Ativo,Antes de 2024
+378,Mercadinho Universal Express,Mercadinho,Pequeno,3300456,7,14,2022-07-08,2022-07-08,2026-12-31,0,,Ativo,Antes de 2024
+379,Minimercado Cantinho Irmãos Silva,Mercadinho,Pequeno,3304557,1,14,2022-07-14,2022-07-14,2025-02-15,684,2025-05-16,Perdido,Antes de 2024
+380,Mercearia Real do Português,Mercadinho,Médio,3301900,9,21,2022-07-15,2022-07-15,2026-12-22,9,,Ativo,Antes de 2024
+381,Lanchonete Dois Irmãos do Carlinhos,Bar e Lanchonete,Pequeno,3302007,6,14,2022-07-27,2022-07-27,2025-07-28,521,2025-10-26,Perdido,Antes de 2024
+382,Padaria Real,Padaria,Médio,3305109,7,21,2022-08-01,2022-08-01,2026-11-03,58,,Ativo,Antes de 2024
+383,Mercearia Sabor Express,Mercadinho,Médio,3303500,6,21,2022-08-22,2022-08-22,2026-12-18,13,,Ativo,Antes de 2024
+386,Quiosque Litoral do Zé,Bar e Lanchonete,Pequeno,3303302,8,14,2022-08-31,2022-08-31,2026-12-23,8,,Ativo,Antes de 2024
+387,Quiosque Dois Irmãos do Carlinhos,Bar e Lanchonete,Pequeno,3301702,5,14,2022-09-03,2022-09-03,2026-12-18,13,,Ativo,Antes de 2024
+388,Panificadora Esperança,Padaria,Grande,3302700,8,28,2022-09-04,2022-09-04,2026-11-30,31,,Ativo,Antes de 2024
+389,Bar Sol Nascente do Português,Bar e Lanchonete,Médio,3300456,7,21,2022-09-06,2022-09-06,2026-12-30,1,,Ativo,Antes de 2024
+390,Mercadinho Vitória Express,Mercadinho,Grande,3303500,6,28,2022-09-13,2022-09-13,2026-07-20,164,2026-10-18,Perdido,Antes de 2024
+391,Padaria e Confeitaria Central Pereira,Padaria,Pequeno,3304557,3,14,2022-09-16,2022-09-16,2026-12-29,2,,Ativo,Antes de 2024
+392,Mercadinho Primavera do Carlinhos,Mercadinho,Médio,3304557,4,21,2022-10-12,2022-10-12,2026-12-11,20,,Ativo,Antes de 2024
+393,Lanchonete Bom Jesus,Bar e Lanchonete,Pequeno,3304557,2,14,2022-10-16,2022-10-16,2026-12-08,23,,Ativo,Antes de 2024
+394,Padaria Avenida,Padaria,Pequeno,3305109,7,14,2022-10-29,2022-10-29,2026-02-23,311,2026-05-24,Perdido,Antes de 2024
+395,Minimercado Dois Irmãos,Mercadinho,Pequeno,3304557,1,14,2022-10-30,2022-10-30,2025-04-10,630,2025-07-09,Perdido,Antes de 2024
+396,Minimercado Estação,Mercadinho,Pequeno,3303302,8,14,2022-10-30,2022-10-30,2026-11-26,35,,Ativo,Antes de 2024
+398,Minimercado Santa Luzia,Mercadinho,Pequeno,3304904,9,14,2022-11-23,2022-11-23,2026-12-26,5,,Ativo,Antes de 2024
+399,Adega União Center,Depósito de Bebidas,Médio,3305109,7,21,2022-12-19,2022-12-19,2025-12-02,394,2026-03-02,Perdido,Antes de 2024
+400,Lanchonete Vitória,Bar e Lanchonete,Grande,3303500,6,28,2022-12-23,2022-12-23,2026-12-21,10,,Ativo,Antes de 2024
+401,Restaurante Esperança,Restaurante,Pequeno,3304557,1,14,2023-01-05,2023-01-05,2025-08-19,499,2025-11-17,Perdido,Antes de 2024
+402,Supermercado Litoral do Carlinhos,Mercadinho,Pequeno,3303302,8,14,2023-01-06,2023-01-06,2025-02-13,686,2025-05-14,Perdido,Antes de 2024
+403,Supermercado Popular Santos,Mercadinho,Pequeno,3300456,7,14,2023-01-11,2023-01-11,2024-01-05,1091,2024-04-04,Perdido,Antes de 2024
+404,Depósito de Bebidas Praça Center,Depósito de Bebidas,Pequeno,3304904,9,14,2023-01-13,2023-01-13,2023-12-27,1100,2024-03-26,Perdido,Antes de 2024
+405,Mercadinho Sol Nascente Express,Mercadinho,Pequeno,3303500,6,14,2023-01-24,2023-01-24,2026-12-23,8,,Ativo,Antes de 2024
+406,Mercadinho Amigos do Zé,Mercadinho,Pequeno,3301702,5,14,2023-01-30,2023-01-30,2026-12-30,1,,Ativo,Antes de 2024
+408,Self-Service Estrela do Português,Restaurante,Médio,3300456,7,21,2023-01-31,2023-01-31,2026-12-24,7,,Ativo,Antes de 2024
+409,Padaria e Confeitaria Primavera Center,Padaria,Pequeno,3304557,3,14,2023-02-01,2023-02-01,2026-12-23,8,,Ativo,Antes de 2024
+410,Lanchonete Ponto Certo,Bar e Lanchonete,Pequeno,3304557,4,14,2023-02-03,2023-02-03,2026-12-21,10,,Ativo,Antes de 2024
+412,Mercearia Serra do Zé,Mercadinho,Médio,3302270,6,21,2023-02-08,2023-02-08,2024-12-18,743,2025-03-18,Perdido,Antes de 2024
+413,Mercearia Estrela,Mercadinho,Pequeno,3302502,5,14,2023-02-09,2023-02-09,2026-11-26,35,,Ativo,Antes de 2024
+415,Mercadinho Esperança Point,Mercadinho,Médio,3301850,5,21,2023-02-22,2023-02-22,2026-12-24,7,,Ativo,Antes de 2024
+416,Padaria e Confeitaria Estrela Express,Padaria,Pequeno,3304904,9,14,2023-02-23,2023-02-23,2026-12-30,1,,Ativo,Antes de 2024
+417,Distribuidora de Bebidas Jardim da Dona Maria,Depósito de Bebidas,Médio,3304904,9,21,2023-02-28,2023-02-28,2025-01-06,724,2025-04-06,Perdido,Antes de 2024
+419,Minimercado Primavera Center,Mercadinho,Pequeno,3304904,9,14,2023-03-22,2023-03-22,2026-03-05,301,2026-06-03,Perdido,Antes de 2024
+420,Supermercado Bela Vista Oliveira,Mercadinho,Grande,3304557,4,28,2023-03-29,2023-03-29,2026-12-22,9,,Ativo,Antes de 2024
+421,Mercearia Caminho Pereira,Mercadinho,Pequeno,3304557,1,14,2023-04-04,2023-04-04,2026-12-08,23,,Ativo,Antes de 2024
+422,Mercadinho Feliz Oliveira,Mercadinho,Pequeno,3304557,1,14,2023-04-10,2023-04-10,2026-04-30,245,2026-07-29,Perdido,Antes de 2024
+423,Panificadora Amigos do Português,Padaria,Médio,3304904,9,21,2023-04-14,2023-04-14,2026-12-28,3,,Ativo,Antes de 2024
+424,Quiosque Dois Irmãos do Zé,Bar e Lanchonete,Pequeno,3304557,1,14,2023-04-17,2023-04-17,2024-08-08,875,2024-11-06,Perdido,Antes de 2024
+425,Supermercado Sol Nascente Center,Mercadinho,Pequeno,3304557,1,14,2023-04-24,2023-04-24,2026-12-10,21,,Ativo,Antes de 2024
+426,Restaurante e Pizzaria do Bairro,Restaurante,Médio,3304557,3,21,2023-05-02,2023-05-02,2024-01-03,1093,2024-04-02,Perdido,Antes de 2024
+427,Bar e Petiscaria Morro Alto Oliveira,Bar e Lanchonete,Pequeno,3304557,4,14,2023-05-10,2023-05-10,2026-12-22,9,,Ativo,Antes de 2024
+429,Restaurante Feliz Point,Restaurante,Médio,3304557,2,21,2023-05-24,2023-05-24,2026-12-14,17,,Ativo,Antes de 2024
+430,Minimercado Bom Preço Express,Mercadinho,Pequeno,3304904,9,14,2023-06-05,2023-06-05,2024-06-19,925,2024-09-17,Perdido,Antes de 2024
+431,Supermercado Bom Jesus,Mercadinho,Pequeno,3304557,4,14,2023-06-07,2023-06-07,2026-08-04,149,2026-11-02,Perdido,Antes de 2024
+432,Lanchonete Jardim,Bar e Lanchonete,Pequeno,3304557,3,14,2023-06-08,2023-06-08,2023-10-05,1183,2024-01-03,Perdido,Antes de 2024
+433,Mercadinho Cantinho do Zé,Mercadinho,Pequeno,3303500,6,14,2023-06-09,2023-06-09,2024-06-26,918,2024-09-24,Perdido,Antes de 2024
+434,Bar Praça Irmãos Silva,Bar e Lanchonete,Pequeno,3303500,6,14,2023-06-14,2023-06-14,2025-06-11,568,2025-09-09,Perdido,Antes de 2024
+436,Padaria da Família,Padaria,Pequeno,3303500,6,14,2023-06-15,2023-06-15,2026-12-30,1,,Ativo,Antes de 2024
+437,Lanchonete Bom Preço da Dona Maria,Bar e Lanchonete,Médio,3303203,7,21,2023-06-15,2023-06-15,2025-12-26,370,2026-03-26,Perdido,Antes de 2024
+438,Bar e Petiscaria Dois Irmãos & Filhos,Bar e Lanchonete,Pequeno,3304557,1,14,2023-06-16,2023-06-16,2026-12-28,3,,Ativo,Antes de 2024
+439,Bar Sol Nascente Express,Bar e Lanchonete,Pequeno,3302858,6,14,2023-06-19,2023-06-19,2025-10-08,449,2026-01-06,Perdido,Antes de 2024
+440,Padaria Nossa Senhora Point,Padaria,Médio,3301900,9,21,2023-06-21,2023-06-21,2026-12-07,24,,Ativo,Antes de 2024
+441,Distribuidora de Bebidas Litoral Center,Depósito de Bebidas,Pequeno,3302858,6,14,2023-06-26,2023-06-26,2026-12-29,2,,Ativo,Antes de 2024
+442,Restaurante e Pizzaria Feliz do Carlinhos,Restaurante,Grande,3301702,5,28,2023-07-04,2023-07-04,2026-12-23,8,,Ativo,Antes de 2024
+443,Padaria Caminho da Tia Rosa,Padaria,Grande,3303302,8,28,2023-07-05,2023-07-05,2026-12-29,2,,Ativo,Antes de 2024
+444,Mercadinho Feliz da Tia Rosa,Mercadinho,Pequeno,3304557,1,14,2023-07-06,2023-07-06,2024-06-20,924,2024-09-18,Perdido,Antes de 2024
+445,Padaria do Bairro da Tia Rosa,Padaria,Médio,3304144,6,21,2023-07-18,2023-07-18,2026-12-24,7,,Ativo,Antes de 2024
+446,Depósito de Bebidas Bela Vista Oliveira,Depósito de Bebidas,Pequeno,3304557,1,14,2023-07-31,2023-07-31,2024-12-12,749,2025-03-12,Perdido,Antes de 2024
+447,Cantina Sol Nascente,Restaurante,Pequeno,3303203,7,14,2023-07-31,2023-07-31,2024-04-26,979,2024-07-25,Perdido,Antes de 2024
+448,Bar e Petiscaria Boa Vista Santos,Bar e Lanchonete,Grande,3301702,5,28,2023-08-07,2023-08-07,2026-12-28,3,,Ativo,Antes de 2024
+449,Quiosque Nossa Senhora Point,Bar e Lanchonete,Médio,3304557,2,21,2023-08-09,2023-08-09,2024-01-27,1069,2024-04-26,Perdido,Antes de 2024
+450,Padaria Morro Alto & Filhos,Padaria,Médio,3302858,6,21,2023-08-11,2023-08-11,2026-08-29,124,2026-11-27,Perdido,Antes de 2024
+451,Padaria e Confeitaria Bom Preço,Padaria,Pequeno,3304557,4,14,2023-08-15,2023-08-15,2024-04-08,997,2024-07-07,Perdido,Antes de 2024
+452,Bar Tradição,Bar e Lanchonete,Pequeno,3304904,9,14,2023-08-15,2023-08-15,2026-12-29,2,,Ativo,Antes de 2024
+453,Lanchonete Santa Luzia Express,Bar e Lanchonete,Médio,3304557,1,21,2023-08-24,2023-08-24,2026-06-02,212,2026-08-31,Perdido,Antes de 2024
+454,Supermercado Bom Preço da Dona Maria,Mercadinho,Pequeno,3304557,2,14,2023-08-29,2023-08-29,2024-01-22,1074,2024-04-21,Perdido,Antes de 2024
+455,Mercearia Nossa Senhora do Carlinhos,Mercadinho,Médio,3305554,6,21,2023-08-30,2023-08-30,2026-12-19,12,,Ativo,Antes de 2024
+456,Bar Amigos do Português,Bar e Lanchonete,Médio,3304557,3,21,2023-08-31,2023-08-31,2023-12-29,1098,2024-03-28,Perdido,Antes de 2024
+457,Padaria e Confeitaria Encontro Irmãos Silva,Padaria,Pequeno,3303500,6,14,2023-09-01,2023-09-01,2024-05-23,952,2024-08-21,Perdido,Antes de 2024
+458,Quiosque Estação Pereira,Bar e Lanchonete,Médio,3304904,9,21,2023-09-04,2023-09-04,2025-02-04,695,2025-05-05,Perdido,Antes de 2024
+459,Restaurante Paraíso,Restaurante,Pequeno,3304144,6,14,2023-09-08,2023-09-08,2023-12-21,1106,2024-03-20,Perdido,Antes de 2024
+460,Self-Service Boa Vista Oliveira,Restaurante,Pequeno,3304904,9,14,2023-09-14,2023-09-14,2026-08-20,133,2026-11-18,Perdido,Antes de 2024
+461,Supermercado Primavera da Tia Rosa,Mercadinho,Pequeno,3304904,9,14,2023-09-19,2023-09-19,2024-10-22,800,2025-01-20,Perdido,Antes de 2024
+462,Bar do Bairro Santos,Bar e Lanchonete,Pequeno,3300456,7,14,2023-09-20,2023-09-20,2026-08-17,136,2026-11-15,Perdido,Antes de 2024
+463,Restaurante Bom Preço Santos,Restaurante,Pequeno,3304557,4,14,2023-09-29,2023-09-29,2026-04-22,253,2026-07-21,Perdido,Antes de 2024
+464,Restaurante Paraíso da Dona Maria,Restaurante,Pequeno,3304557,2,14,2023-09-29,2023-09-29,2026-11-13,48,,Ativo,Antes de 2024
+465,Bar Universal,Bar e Lanchonete,Grande,3300456,7,28,2023-10-09,2023-10-09,2024-01-02,1094,2024-04-01,Perdido,Antes de 2024
+466,Minimercado Morro Alto Irmãos Silva,Mercadinho,Grande,3304904,9,28,2023-10-09,2023-10-09,2025-04-02,638,2025-07-01,Perdido,Antes de 2024
+467,Minimercado Aliança,Mercadinho,Pequeno,3304557,1,14,2023-10-13,2023-10-13,2026-12-24,7,,Ativo,Antes de 2024
+468,Supermercado do Bairro,Mercadinho,Grande,3305109,7,28,2023-10-16,2023-10-16,2024-07-31,883,2024-10-29,Perdido,Antes de 2024
+469,Lanchonete Estação Pereira,Bar e Lanchonete,Pequeno,3304557,1,14,2023-10-18,2023-10-18,2026-07-03,181,2026-10-01,Perdido,Antes de 2024
+470,Cantina Paraíso da Tia Rosa,Restaurante,Médio,3304557,3,21,2023-10-20,2023-10-20,2026-12-19,12,,Ativo,Antes de 2024
+471,Quiosque Esperança Santos,Bar e Lanchonete,Pequeno,3303302,8,14,2023-10-23,2023-10-23,2026-12-26,5,,Ativo,Antes de 2024
+472,Cantina Aliança,Restaurante,Pequeno,3304557,2,14,2023-10-25,2023-10-25,2023-12-27,1100,2024-03-26,Perdido,Antes de 2024
+473,Bar e Petiscaria Sabor do Português,Bar e Lanchonete,Médio,3304557,3,21,2023-10-26,2023-10-26,2025-03-27,644,2025-06-25,Perdido,Antes de 2024
+474,Quiosque Sabor Point,Bar e Lanchonete,Médio,3304557,3,21,2023-10-30,2023-10-30,2026-01-19,346,2026-04-19,Perdido,Antes de 2024
+475,Lanchonete São Jorge da Dona Maria,Bar e Lanchonete,Médio,3302502,5,21,2023-11-01,2023-11-01,2026-12-19,12,,Ativo,Antes de 2024
+476,Mercearia Morro Alto do Português,Mercadinho,Grande,3303302,8,28,2023-11-01,2023-11-01,2026-11-18,43,,Ativo,Antes de 2024
+477,Bar Litoral da Tia Rosa,Bar e Lanchonete,Pequeno,3304904,9,14,2023-11-07,2023-11-07,2026-12-30,1,,Ativo,Antes de 2024
+478,Mercearia Amigos do Zé,Mercadinho,Médio,3304557,2,21,2023-11-08,2023-11-08,2026-12-26,5,,Ativo,Antes de 2024
+479,Minimercado Recanto Irmãos Silva,Mercadinho,Médio,3304557,1,21,2023-11-10,2023-11-10,2025-03-14,657,2025-06-12,Perdido,Antes de 2024
+480,Mercearia da Família Santos,Mercadinho,Pequeno,3305109,7,14,2023-11-10,2023-11-10,2026-12-14,17,,Ativo,Antes de 2024
+481,Bar Recanto da Dona Maria,Bar e Lanchonete,Médio,3304557,1,21,2023-11-21,2023-11-21,2024-04-25,980,2024-07-24,Perdido,Antes de 2024
+482,Minimercado da Família,Mercadinho,Médio,3300456,7,21,2023-11-21,2023-11-21,2026-12-29,2,,Ativo,Antes de 2024
+483,Mercearia Dois Irmãos Pereira,Mercadinho,Médio,3300456,7,21,2023-12-01,2023-12-01,2026-12-17,14,,Ativo,Antes de 2024
+484,Quiosque Caminho do Zé,Bar e Lanchonete,Médio,3305109,7,21,2023-12-05,2023-12-05,2026-12-30,1,,Ativo,Antes de 2024
+485,Bar da Família Point,Bar e Lanchonete,Médio,3302007,6,21,2023-12-13,2023-12-13,2026-12-22,9,,Ativo,Antes de 2024
+486,Supermercado da Família Santos,Mercadinho,Pequeno,3302700,8,14,2023-12-20,2023-12-20,2024-09-05,847,2024-12-04,Perdido,Antes de 2024
+487,Bar do Bairro da Dona Maria,Bar e Lanchonete,Médio,3303302,8,21,2023-12-27,2023-12-27,2026-10-15,77,,Em risco,Antes de 2024
+488,Restaurante Recanto da Dona Maria,Restaurante,Pequeno,3304557,4,14,2023-12-28,2023-12-28,2025-04-07,633,2025-07-06,Perdido,Antes de 2024
+489,Distribuidora de Bebidas Praça Oliveira,Depósito de Bebidas,Médio,3301702,5,21,2023-12-28,2023-12-28,2024-02-28,1037,2024-05-28,Perdido,Antes de 2024
+490,Quiosque Cantinho,Bar e Lanchonete,Médio,3305109,7,21,2024-01-03,2024-01-03,2026-12-03,28,,Ativo,2024
+491,Supermercado Encontro da Dona Maria,Mercadinho,Grande,3302858,6,28,2024-01-03,2024-01-03,2026-12-30,1,,Ativo,2024
+492,Cantina União do Carlinhos,Restaurante,Pequeno,3303203,7,14,2024-01-12,2024-01-12,2026-12-23,8,,Ativo,2024
+493,Supermercado Morro Alto Point,Mercadinho,Médio,3304557,3,21,2024-01-17,2024-01-17,2026-12-16,15,,Ativo,2024
+494,Mercadinho Encontro da Dona Maria,Mercadinho,Médio,3302007,6,21,2024-01-22,2024-01-22,2026-09-25,97,2026-12-24,Perdido,2024
+495,Minimercado Estação da Dona Maria,Mercadinho,Médio,3304557,3,21,2024-01-24,2024-01-24,2026-12-22,9,,Ativo,2024
+496,Mercadinho Nossa Senhora do Zé,Mercadinho,Pequeno,3301702,5,14,2024-01-25,2024-01-25,2026-12-22,9,,Ativo,2024
+497,Mercadinho Litoral Irmãos Silva,Mercadinho,Médio,3304557,1,21,2024-02-01,2024-02-01,2026-12-31,0,,Ativo,2024
+498,Supermercado Avenida do Carlinhos,Mercadinho,Pequeno,3302007,6,14,2024-02-01,2024-02-01,2026-12-24,7,,Ativo,2024
+499,Bar Feliz Point,Bar e Lanchonete,Pequeno,3304557,4,14,2024-02-09,2024-02-09,2024-11-13,778,2025-02-11,Perdido,2024
+500,Padaria Bela Vista Center,Padaria,Médio,3304557,4,21,2024-02-15,2024-02-15,2024-08-09,874,2024-11-07,Perdido,2024
+501,Mercadinho Avenida Irmãos Silva,Mercadinho,Médio,3304557,1,21,2024-02-16,2024-02-16,2025-08-26,492,2025-11-24,Perdido,2024
+502,Padaria Estação da Dona Maria,Padaria,Pequeno,3304557,4,14,2024-02-20,2024-02-20,2026-12-23,8,,Ativo,2024
+503,Supermercado da Família da Dona Maria,Mercadinho,Pequeno,3303203,7,14,2024-02-20,2024-02-20,2026-12-15,16,,Ativo,2024
+504,Quiosque Progresso,Bar e Lanchonete,Pequeno,3304557,3,14,2024-02-23,2024-02-23,2026-08-11,142,2026-11-09,Perdido,2024
+505,Restaurante e Pizzaria União Pereira,Restaurante,Médio,3300456,7,21,2024-02-29,2024-02-29,2024-03-14,1022,2024-06-12,Perdido,2024
+506,Distribuidora de Bebidas Sabor Oliveira,Depósito de Bebidas,Pequeno,3301702,5,14,2024-03-01,2024-03-01,2026-12-30,1,,Ativo,2024
+507,Padaria Primavera da Dona Maria,Padaria,Grande,3304557,3,28,2024-03-05,2024-03-05,2026-12-28,3,,Ativo,2024
+508,Mercearia Universal da Dona Maria,Mercadinho,Médio,3305109,7,21,2024-03-05,2024-03-05,2026-12-11,20,,Ativo,2024
+509,Mercadinho Estrela,Mercadinho,Médio,3302858,6,21,2024-03-05,2024-03-05,2026-12-09,22,,Ativo,2024
+510,Restaurante Recanto Santos,Restaurante,Médio,3304557,4,21,2024-03-15,2024-03-15,2026-11-06,55,,Ativo,2024
+511,Bar e Petiscaria Morro Alto,Bar e Lanchonete,Pequeno,3304557,1,14,2024-03-20,2024-03-20,2026-12-11,20,,Ativo,2024
+512,Mercadinho Recanto,Mercadinho,Pequeno,3301702,5,14,2024-03-28,2024-03-28,2026-12-28,3,,Ativo,2024
+513,Mercadinho Paraíso Express,Mercadinho,Pequeno,3304557,4,14,2024-04-02,2024-04-02,2026-12-30,1,,Ativo,2024
+514,Padaria e Confeitaria Morro Alto,Padaria,Pequeno,3300456,7,14,2024-04-03,2024-04-03,2026-12-12,19,,Ativo,2024
+515,Lanchonete Tradição Oliveira,Bar e Lanchonete,Grande,3300456,7,28,2024-04-05,2024-04-05,2026-12-30,1,,Ativo,2024
+516,Padaria e Confeitaria Universal Santos,Padaria,Pequeno,3304557,4,14,2024-04-08,2024-04-08,2025-08-11,507,2025-11-09,Perdido,2024
+517,Mercadinho Universal do Zé,Mercadinho,Pequeno,3304557,1,14,2024-04-10,2024-04-10,2026-12-15,16,,Ativo,2024
+518,Padaria Sol Nascente Point,Padaria,Pequeno,3303500,6,14,2024-04-16,2024-04-16,2026-11-26,35,,Ativo,2024
+519,Mercadinho Bom Jesus do Zé,Mercadinho,Pequeno,3300456,7,14,2024-04-22,2024-04-22,2025-12-27,369,2026-03-27,Perdido,2024
+520,Mercearia Serra do Carlinhos,Mercadinho,Grande,3304557,1,28,2024-05-06,2024-05-06,2024-10-18,804,2025-01-16,Perdido,2024
+521,Supermercado Esperança da Dona Maria,Mercadinho,Pequeno,3301702,5,14,2024-05-10,2024-05-10,2025-04-16,624,2025-07-15,Perdido,2024
+522,Lanchonete Esperança do Português,Bar e Lanchonete,Pequeno,3303500,6,14,2024-05-10,2024-05-10,2024-05-10,965,2024-08-08,Perdido,2024
+523,Minimercado Primavera do Carlinhos,Mercadinho,Médio,3304904,9,21,2024-05-14,2024-05-14,2026-09-04,118,2026-12-03,Perdido,2024
+524,Supermercado Bom Preço Point,Mercadinho,Médio,3302700,8,21,2024-05-15,2024-05-15,2026-12-29,2,,Ativo,2024
+525,Panificadora Bom Preço Pereira,Padaria,Pequeno,3301702,5,14,2024-05-16,2024-05-16,2026-12-17,14,,Ativo,2024
+526,Restaurante Praça & Filhos,Restaurante,Médio,3304557,4,21,2024-05-28,2024-05-28,2026-12-24,7,,Ativo,2024
+527,Cantina Boa Vista,Restaurante,Médio,3304557,4,21,2024-06-04,2024-06-04,2026-12-26,5,,Ativo,2024
+528,Panificadora Avenida,Padaria,Grande,3304557,4,28,2024-06-18,2024-06-18,2025-11-18,408,2026-02-16,Perdido,2024
+529,Lanchonete Serra,Bar e Lanchonete,Pequeno,3304557,2,14,2024-06-20,2024-06-20,2026-12-31,0,,Ativo,2024
+530,Lanchonete Cantinho Pereira,Bar e Lanchonete,Pequeno,3304144,6,14,2024-06-20,2024-06-20,2025-08-13,505,2025-11-11,Perdido,2024
+531,Mercearia Santa Luzia Center,Mercadinho,Pequeno,3304557,2,14,2024-06-24,2024-06-24,2025-09-01,486,2025-11-30,Perdido,2024
+532,Mercearia Boa Vista Center,Mercadinho,Pequeno,3305109,7,14,2024-06-24,2024-06-24,2026-12-30,1,,Ativo,2024
+533,Lanchonete Bom Jesus Irmãos Silva,Bar e Lanchonete,Grande,3304557,1,28,2024-07-11,2024-07-11,2026-12-30,1,,Ativo,2024
+534,Quiosque Estrela do Português,Bar e Lanchonete,Pequeno,3304557,1,14,2024-07-11,2024-07-11,2024-11-08,783,2025-02-06,Perdido,2024
+535,Panificadora Universal Point,Padaria,Grande,3304557,2,28,2024-07-12,2024-07-12,2026-12-18,13,,Ativo,2024
+536,Lanchonete Litoral Center,Bar e Lanchonete,Médio,3301702,5,21,2024-07-12,2024-07-12,2026-12-14,17,,Ativo,2024
+537,Minimercado Morro Alto da Tia Rosa,Mercadinho,Médio,3305109,7,21,2024-07-26,2024-07-26,2026-12-11,20,,Ativo,2024
+538,Bar e Petiscaria Popular Express,Bar e Lanchonete,Médio,3300456,7,21,2024-08-12,2024-08-12,2026-11-18,43,,Ativo,2024
+539,Distribuidora de Bebidas Boa Vista & Filhos,Depósito de Bebidas,Médio,3301702,5,21,2024-08-14,2024-08-14,2026-12-31,0,,Ativo,2024
+540,Mercadinho Tradição Santos,Mercadinho,Médio,3304904,9,21,2024-08-15,2024-08-15,2025-06-04,575,2025-09-02,Perdido,2024
+541,Adega Recanto Oliveira,Depósito de Bebidas,Pequeno,3304557,1,14,2024-08-26,2024-08-26,2026-12-15,16,,Ativo,2024
+542,Bar Litoral Irmãos Silva,Bar e Lanchonete,Pequeno,3303302,8,14,2024-09-02,2024-09-02,2026-12-18,13,,Ativo,2024
+543,Supermercado Bela Vista Express,Mercadinho,Médio,3301702,5,21,2024-09-04,2024-09-04,2026-06-09,205,2026-09-07,Perdido,2024
+544,Supermercado Nossa Senhora do Zé,Mercadinho,Pequeno,3300456,7,14,2024-09-05,2024-09-05,2026-12-22,9,,Ativo,2024
+545,Restaurante e Pizzaria Esperança & Filhos,Restaurante,Pequeno,3302502,5,14,2024-09-12,2024-09-12,2026-12-24,7,,Ativo,2024
+546,Mercearia União Santos,Mercadinho,Médio,3304557,3,21,2024-09-18,2024-09-18,2024-12-27,734,2025-03-27,Perdido,2024
+547,Mercearia Central Oliveira,Mercadinho,Pequeno,3303302,8,14,2024-09-23,2024-09-23,2026-12-31,0,,Ativo,2024
+548,Mercearia Jardim do Português,Mercadinho,Pequeno,3304557,2,14,2024-09-24,2024-09-24,2026-12-24,7,,Ativo,2024
+549,Mercadinho Paraíso Point,Mercadinho,Grande,3304904,9,28,2024-09-24,2024-09-24,2026-12-23,8,,Ativo,2024
+550,Padaria e Confeitaria Feliz Center,Padaria,Médio,3304557,3,21,2024-09-25,2024-09-25,2026-02-13,321,2026-05-14,Perdido,2024
+551,Adega Bela Vista Irmãos Silva,Depósito de Bebidas,Médio,3303203,7,21,2024-10-07,2024-10-07,2026-08-11,142,2026-11-09,Perdido,2024
+552,Panificadora Serra do Português,Padaria,Médio,3302858,6,21,2024-10-08,2024-10-08,2026-12-28,3,,Ativo,2024
+553,Mercadinho do Bairro do Zé,Mercadinho,Médio,3302502,5,21,2024-10-11,2024-10-11,2026-12-11,20,,Ativo,2024
+554,Supermercado Avenida do Zé,Mercadinho,Médio,3304557,4,21,2024-10-16,2024-10-16,2026-07-25,159,2026-10-23,Perdido,2024
+555,Restaurante e Pizzaria Litoral Santos,Restaurante,Médio,3304904,9,21,2024-10-21,2024-10-21,2026-12-16,15,,Ativo,2024
+556,Minimercado Litoral Santos,Mercadinho,Pequeno,3304557,2,14,2024-10-29,2024-10-29,2025-02-07,692,2025-05-08,Perdido,2024
+557,Adega da Família Santos,Depósito de Bebidas,Médio,3303203,7,21,2024-10-31,2024-10-31,2026-12-22,9,,Ativo,2024
+558,Depósito de Bebidas Bom Preço,Depósito de Bebidas,Médio,3302700,8,21,2024-11-01,2024-11-01,2025-05-12,598,2025-08-10,Perdido,2024
+559,Bar Encontro Irmãos Silva,Bar e Lanchonete,Pequeno,3304904,9,14,2024-11-04,2024-11-04,2025-01-21,709,2025-04-21,Perdido,2024
+560,Bar e Petiscaria Feliz do Zé,Bar e Lanchonete,Médio,3304557,1,21,2024-11-06,2024-11-06,2025-03-25,646,2025-06-23,Perdido,2024
+561,Mercadinho Real & Filhos,Mercadinho,Pequeno,3304557,3,14,2024-11-18,2024-11-18,2026-12-15,16,,Ativo,2024
+562,Self-Service Jardim do Carlinhos,Restaurante,Médio,3304557,2,21,2024-12-02,2024-12-02,2024-12-24,737,2025-03-24,Perdido,2024
+563,Supermercado Paraíso Center,Mercadinho,Médio,3304557,1,21,2024-12-02,2024-12-02,2026-12-28,3,,Ativo,2024
+564,Supermercado Paraíso,Mercadinho,Pequeno,3303302,8,14,2024-12-04,2024-12-04,2026-02-26,308,2026-05-27,Perdido,2024
+565,Minimercado Litoral Point,Mercadinho,Pequeno,3304557,1,14,2024-12-05,2024-12-05,2026-12-16,15,,Ativo,2024
+566,Mercearia Jardim Pereira,Mercadinho,Pequeno,3302270,6,14,2024-12-05,2024-12-05,2026-12-24,7,,Ativo,2024
+567,Mercadinho União do Zé,Mercadinho,Médio,3304557,1,21,2024-12-17,2024-12-17,2026-12-30,1,,Ativo,2024
+568,Minimercado Estação do Português,Mercadinho,Pequeno,3304904,9,14,2024-12-20,2024-12-20,2026-12-23,8,,Ativo,2024
+569,Mercadinho Feliz Point,Mercadinho,Pequeno,3304904,9,14,2024-12-30,2024-12-30,2026-10-09,83,,Em risco,2024
+570,Bar e Petiscaria Dois Irmãos Point,Bar e Lanchonete,Pequeno,3304904,9,14,2024-12-30,2024-12-30,2026-12-22,9,,Ativo,2024
+571,Quiosque Vitória Santos,Bar e Lanchonete,Pequeno,3305109,7,14,2024-12-31,2024-12-31,2026-12-09,22,,Ativo,2024
+572,Depósito de Bebidas Vitória,Depósito de Bebidas,Grande,3303302,8,28,2024-12-31,2024-12-31,2026-12-28,3,,Ativo,2024
+573,Minimercado União do Português,Mercadinho,Médio,3301702,5,21,2025-01-06,2025-01-06,2026-12-22,9,,Ativo,2025
+574,Supermercado Paraíso do Português,Mercadinho,Pequeno,3302700,8,14,2025-01-10,2025-01-10,2026-12-31,0,,Ativo,2025
+575,Bar e Petiscaria Estação Center,Bar e Lanchonete,Grande,3301900,9,28,2025-01-13,2025-01-13,2026-12-28,3,,Ativo,2025
+576,Restaurante e Pizzaria Universal,Restaurante,Pequeno,3302007,6,14,2025-01-16,2025-01-16,2026-12-22,9,,Ativo,2025
+577,Minimercado da Família do Português,Mercadinho,Pequeno,3303302,8,14,2025-01-17,2025-01-17,2025-05-26,584,2025-08-24,Perdido,2025
+578,Mercadinho Praça Pereira,Mercadinho,Pequeno,3304557,3,14,2025-01-23,2025-01-23,2026-12-18,13,,Ativo,2025
+579,Padaria Caminho,Padaria,Pequeno,3303203,7,14,2025-01-27,2025-01-27,2025-03-05,666,2025-06-03,Perdido,2025
+580,Quiosque São Jorge Santos,Bar e Lanchonete,Pequeno,3301900,9,14,2025-01-28,2025-01-28,2025-06-18,561,2025-09-16,Perdido,2025
+581,Depósito de Bebidas Ponto Certo,Depósito de Bebidas,Médio,3304904,9,21,2025-01-31,2025-01-31,2026-12-17,14,,Ativo,2025
+582,Supermercado Universal & Filhos,Mercadinho,Pequeno,3304144,6,14,2025-02-04,2025-02-04,2026-12-10,21,,Ativo,2025
+583,Bar Tradição Pereira,Bar e Lanchonete,Pequeno,3304557,3,14,2025-02-05,2025-02-05,2026-12-29,2,,Ativo,2025
+584,Mercadinho Praça,Mercadinho,Pequeno,3302502,5,14,2025-02-05,2025-02-05,2026-12-17,14,,Ativo,2025
+585,Padaria e Confeitaria Avenida do Carlinhos,Padaria,Pequeno,3301702,5,14,2025-02-07,2025-02-07,2026-12-31,0,,Ativo,2025
+586,Mercearia Paraíso Santos,Mercadinho,Pequeno,3304904,9,14,2025-02-11,2025-02-11,2026-12-31,0,,Ativo,2025
+587,Supermercado Tradição & Filhos,Mercadinho,Pequeno,3304557,1,14,2025-02-13,2025-02-13,2026-12-19,12,,Ativo,2025
+588,Panificadora Jardim,Padaria,Médio,3304904,9,21,2025-02-13,2025-02-13,2026-12-31,0,,Ativo,2025
+589,Mercadinho Popular Santos,Mercadinho,Médio,3304557,1,21,2025-02-17,2025-02-17,2025-05-21,589,2025-08-19,Perdido,2025
+590,Self-Service Tradição do Carlinhos,Restaurante,Grande,3304557,2,28,2025-02-18,2025-02-18,2026-12-23,8,,Ativo,2025
+591,Lanchonete Caminho da Tia Rosa,Bar e Lanchonete,Pequeno,3301702,5,14,2025-02-26,2025-02-26,2026-12-28,3,,Ativo,2025
+592,Minimercado Boa Vista,Mercadinho,Médio,3304557,2,21,2025-02-27,2025-02-27,2025-06-02,577,2025-08-31,Perdido,2025
+593,Quiosque da Família do Carlinhos,Bar e Lanchonete,Pequeno,3303500,6,14,2025-02-27,2025-02-27,2026-06-18,196,2026-09-16,Perdido,2025
+594,Cantina Tradição da Dona Maria,Restaurante,Médio,3303302,8,21,2025-02-28,2025-02-28,2026-12-29,2,,Ativo,2025
+595,Bar e Petiscaria Sol Nascente Center,Bar e Lanchonete,Pequeno,3304557,2,14,2025-03-05,2025-03-05,2026-12-10,21,,Ativo,2025
+596,Restaurante e Pizzaria Primavera do Português,Restaurante,Pequeno,3302502,5,14,2025-03-05,2025-03-05,2026-12-12,19,,Ativo,2025
+597,Bar Sol Nascente do Zé,Bar e Lanchonete,Médio,3304904,9,21,2025-03-07,2025-03-07,2026-12-31,0,,Ativo,2025
+598,Cantina Vitória Pereira,Restaurante,Grande,3303203,7,28,2025-03-10,2025-03-10,2026-12-10,21,,Ativo,2025
+599,Mercadinho Dois Irmãos Pereira,Mercadinho,Pequeno,3304557,1,14,2025-03-12,2025-03-12,2026-12-22,9,,Ativo,2025
+600,Depósito de Bebidas do Bairro & Filhos,Depósito de Bebidas,Médio,3303500,6,21,2025-03-12,2025-03-12,2026-09-24,98,2026-12-23,Perdido,2025
+601,Mercadinho Paraíso Santos,Mercadinho,Pequeno,3304557,1,14,2025-03-14,2025-03-14,2026-07-23,161,2026-10-21,Perdido,2025
+602,Padaria Feliz,Padaria,Médio,3304557,1,21,2025-03-14,2025-03-14,2026-12-28,3,,Ativo,2025
+603,Padaria Sol Nascente Oliveira,Padaria,Pequeno,3304904,9,14,2025-03-26,2025-03-26,2026-04-17,258,2026-07-16,Perdido,2025
+604,Lanchonete Serra & Filhos,Bar e Lanchonete,Médio,3304557,3,21,2025-03-27,2025-03-27,2026-12-10,21,,Ativo,2025
+605,Restaurante Santa Luzia,Restaurante,Pequeno,3303500,6,14,2025-03-28,2025-03-28,2026-11-21,40,,Ativo,2025
+606,Padaria São Jorge Express,Padaria,Pequeno,3303906,10,14,2025-04-04,2025-04-04,2026-12-31,0,,Ativo,2025
+607,Self-Service Estação Point,Restaurante,Médio,3301850,5,21,2025-04-08,2025-04-08,2026-12-23,8,,Ativo,2025
+608,Bar e Petiscaria Sol Nascente,Bar e Lanchonete,Médio,3302270,6,21,2025-04-09,2025-04-09,2026-12-23,8,,Ativo,2025
+609,Supermercado Estrela Center,Mercadinho,Médio,3304904,9,21,2025-04-14,2025-04-14,2025-07-12,537,2025-10-10,Perdido,2025
+610,Cantina Recanto Oliveira,Restaurante,Pequeno,3304557,3,14,2025-04-16,2025-04-16,2026-12-09,22,,Ativo,2025
+611,Restaurante e Pizzaria Dois Irmãos & Filhos,Restaurante,Médio,3304557,2,21,2025-04-17,2025-04-17,2026-12-30,1,,Ativo,2025
+612,Bar Sabor,Bar e Lanchonete,Médio,3301900,9,21,2025-04-22,2025-04-22,2026-12-31,0,,Ativo,2025
+613,Padaria Recanto Point,Padaria,Médio,3301702,5,21,2025-04-24,2025-04-24,2026-12-26,5,,Ativo,2025
+614,Bar e Petiscaria Bom Jesus Express,Bar e Lanchonete,Médio,3304557,3,21,2025-04-25,2025-04-25,2025-10-09,448,2026-01-07,Perdido,2025
+615,Supermercado Estrela da Dona Maria,Mercadinho,Grande,3304557,1,28,2025-04-25,2025-04-25,2026-12-30,1,,Ativo,2025
+616,Lanchonete Progresso & Filhos,Bar e Lanchonete,Médio,3304904,9,21,2025-04-25,2025-04-25,2026-12-17,14,,Ativo,2025
+617,Mercearia Tradição,Mercadinho,Médio,3304904,9,21,2025-04-28,2025-04-28,2026-12-24,7,,Ativo,2025
+618,Mercearia do Bairro Irmãos Silva,Mercadinho,Médio,3304904,9,21,2025-04-29,2025-04-29,2026-03-10,296,2026-06-08,Perdido,2025
+619,Bar Vitória da Dona Maria,Bar e Lanchonete,Pequeno,3301702,5,14,2025-04-30,2025-04-30,2026-09-24,98,2026-12-23,Perdido,2025
+620,Padaria e Confeitaria Central & Filhos,Padaria,Médio,3303906,10,21,2025-04-30,2025-04-30,2025-09-10,477,2025-12-09,Perdido,2025
+621,Adega Nova Era Pereira,Depósito de Bebidas,Médio,3301702,5,21,2025-05-05,2025-05-05,2026-12-31,0,,Ativo,2025
+622,Mercearia Estação da Tia Rosa,Mercadinho,Pequeno,3303906,10,14,2025-05-05,2025-05-05,2026-08-27,126,2026-11-25,Perdido,2025
+623,Padaria e Confeitaria São Jorge Center,Padaria,Pequeno,3303906,10,14,2025-05-05,2025-05-05,2026-12-30,1,,Ativo,2025
+624,Quiosque Caminho,Bar e Lanchonete,Pequeno,3303302,8,14,2025-05-06,2025-05-06,2026-06-11,203,2026-09-09,Perdido,2025
+625,Restaurante e Pizzaria Bela Vista,Restaurante,Médio,3304557,3,21,2025-05-07,2025-05-07,2026-12-31,0,,Ativo,2025
+626,Restaurante São Jorge Irmãos Silva,Restaurante,Pequeno,3303302,8,14,2025-05-07,2025-05-07,2026-09-03,119,2026-12-02,Perdido,2025
+627,Bar e Petiscaria Progresso Oliveira,Bar e Lanchonete,Pequeno,3303203,7,14,2025-05-08,2025-05-08,2026-12-08,23,,Ativo,2025
+628,Minimercado Praça Point,Mercadinho,Grande,3303500,6,28,2025-05-15,2025-05-15,2026-12-23,8,,Ativo,2025
+629,Supermercado Litoral,Mercadinho,Grande,3300456,7,28,2025-05-22,2025-05-22,2026-12-08,23,,Ativo,2025
+630,Distribuidora de Bebidas do Bairro Santos,Depósito de Bebidas,Médio,3301702,5,21,2025-05-23,2025-05-23,2026-12-15,16,,Ativo,2025
+631,Panificadora do Bairro Irmãos Silva,Padaria,Pequeno,3303500,6,14,2025-05-28,2025-05-28,2026-12-22,9,,Ativo,2025
+632,Bar Sabor Irmãos Silva,Bar e Lanchonete,Grande,3303302,8,28,2025-05-28,2025-05-28,2026-12-30,1,,Ativo,2025
+633,Padaria Nova Era Oliveira,Padaria,Pequeno,3305802,10,14,2025-06-02,2025-06-02,2025-09-11,476,2025-12-10,Perdido,2025
+634,Padaria e Confeitaria do Bairro Pereira,Padaria,Pequeno,3301702,5,14,2025-06-05,2025-06-05,2026-04-01,274,2026-06-30,Perdido,2025
+635,Restaurante Boa Vista Pereira,Restaurante,Pequeno,3301702,5,14,2025-06-06,2025-06-06,2026-12-23,8,,Ativo,2025
+636,Panificadora Dois Irmãos da Dona Maria,Padaria,Pequeno,3303906,10,14,2025-06-09,2025-06-09,2026-12-15,16,,Ativo,2025
+637,Minimercado Universal Irmãos Silva,Mercadinho,Pequeno,3303500,6,14,2025-06-10,2025-06-10,2026-12-28,3,,Ativo,2025
+638,Cantina Estrela do Zé,Restaurante,Pequeno,3303906,10,14,2025-06-11,2025-06-11,2026-12-08,23,,Ativo,2025
+639,Padaria e Confeitaria Litoral da Dona Maria,Padaria,Pequeno,3304557,4,14,2025-06-12,2025-06-12,2026-12-26,5,,Ativo,2025
+640,Bar e Petiscaria Aliança,Bar e Lanchonete,Pequeno,3304904,9,14,2025-06-12,2025-06-12,2026-12-31,0,,Ativo,2025
+641,Panificadora Litoral Oliveira,Padaria,Médio,3303500,6,21,2025-06-13,2025-06-13,2026-08-21,132,2026-11-19,Perdido,2025
+642,Lanchonete Nova Era Oliveira,Bar e Lanchonete,Médio,3300456,7,21,2025-06-17,2025-06-17,2026-12-15,16,,Ativo,2025
+643,Restaurante Litoral,Restaurante,Pequeno,3304557,1,14,2025-06-20,2025-06-20,2026-12-28,3,,Ativo,2025
+644,Bar e Petiscaria do Bairro Oliveira,Bar e Lanchonete,Pequeno,3303906,10,14,2025-06-24,2025-06-24,2025-09-18,469,2025-12-17,Perdido,2025
+645,Bar e Petiscaria Estação do Carlinhos,Bar e Lanchonete,Médio,3303500,6,21,2025-06-26,2025-06-26,2026-12-26,5,,Ativo,2025
+646,Mercadinho Nossa Senhora Irmãos Silva,Mercadinho,Pequeno,3304557,4,14,2025-07-02,2025-07-02,2026-12-28,3,,Ativo,2025
+647,Minimercado Cantinho da Tia Rosa,Mercadinho,Médio,3304557,1,21,2025-07-11,2025-07-11,2026-12-23,8,,Ativo,2025
+648,Cantina Jardim do Carlinhos,Restaurante,Pequeno,3303906,10,14,2025-07-15,2025-07-15,2026-08-26,127,2026-11-24,Perdido,2025
+649,Lanchonete Universal Santos,Bar e Lanchonete,Pequeno,3304144,6,14,2025-07-16,2025-07-16,2026-12-14,17,,Ativo,2025
+650,Adega Jardim,Depósito de Bebidas,Pequeno,3304557,3,14,2025-07-17,2025-07-17,2026-12-17,14,,Ativo,2025
+651,Padaria e Confeitaria Esperança,Padaria,Pequeno,3305802,10,14,2025-07-24,2025-07-24,2026-12-30,1,,Ativo,2025
+652,Padaria Feliz do Carlinhos,Padaria,Médio,3304557,4,21,2025-07-30,2025-07-30,2026-12-22,9,,Ativo,2025
+653,Mercadinho União da Tia Rosa,Mercadinho,Médio,3305802,10,21,2025-08-11,2025-08-11,2026-12-08,23,,Ativo,2025
+654,Panificadora Estrela do Carlinhos,Padaria,Médio,3304557,4,21,2025-08-15,2025-08-15,2026-12-15,16,,Ativo,2025
+655,Restaurante e Pizzaria Jardim Pereira,Restaurante,Médio,3301702,5,21,2025-08-18,2025-08-18,2026-05-19,226,2026-08-17,Perdido,2025
+656,Bar e Petiscaria Nova Era,Bar e Lanchonete,Pequeno,3302502,5,14,2025-08-25,2025-08-25,2026-12-24,7,,Ativo,2025
+657,Restaurante e Pizzaria Encontro,Restaurante,Médio,3304557,2,21,2025-09-01,2025-09-01,2026-12-29,2,,Ativo,2025
+658,Padaria Progresso Irmãos Silva,Padaria,Pequeno,3302502,5,14,2025-09-02,2025-09-02,2026-12-18,13,,Ativo,2025
+659,Self-Service Jardim,Restaurante,Pequeno,3304557,2,14,2025-09-05,2025-09-05,2026-12-24,7,,Ativo,2025
+660,Minimercado Esperança Pereira,Mercadinho,Pequeno,3304557,2,14,2025-09-10,2025-09-10,2026-11-10,51,,Ativo,2025
+661,Supermercado Boa Vista Pereira,Mercadinho,Pequeno,3302858,6,14,2025-09-12,2025-09-12,2025-10-11,446,2026-01-09,Perdido,2025
+662,Mercearia Estação,Mercadinho,Pequeno,3303906,10,14,2025-09-16,2025-09-16,2026-10-09,83,,Em risco,2025
+663,Panificadora Tradição Irmãos Silva,Padaria,Pequeno,3303500,6,14,2025-09-18,2025-09-18,2026-12-31,0,,Ativo,2025
+664,Mercadinho do Bairro Santos,Mercadinho,Pequeno,3305802,10,14,2025-09-18,2025-09-18,2026-12-28,3,,Ativo,2025
+665,Restaurante Sol Nascente & Filhos,Restaurante,Pequeno,3303500,6,14,2025-09-22,2025-09-22,2026-12-02,29,,Ativo,2025
+666,Adega Praça do Português,Depósito de Bebidas,Médio,3305802,10,21,2025-09-23,2025-09-23,2026-12-16,15,,Ativo,2025
+667,Mercearia Encontro,Mercadinho,Pequeno,3302007,6,14,2025-09-24,2025-09-24,2026-12-23,8,,Ativo,2025
+668,Bar União Santos,Bar e Lanchonete,Pequeno,3302700,8,14,2025-09-30,2025-09-30,2026-12-29,2,,Ativo,2025
+669,Minimercado Aliança & Filhos,Mercadinho,Médio,3303203,7,21,2025-10-08,2025-10-08,2026-12-16,15,,Ativo,2025
+670,Lanchonete Cantinho Irmãos Silva,Bar e Lanchonete,Médio,3302007,6,21,2025-10-22,2025-10-22,2025-12-04,392,2026-03-04,Perdido,2025
+671,Minimercado Serra Center,Mercadinho,Pequeno,3304557,4,14,2025-10-23,2025-10-23,2026-12-31,0,,Ativo,2025
+672,Depósito de Bebidas Feliz,Depósito de Bebidas,Pequeno,3302700,8,14,2025-10-23,2025-10-23,2026-12-22,9,,Ativo,2025
+673,Padaria Nova Era,Padaria,Pequeno,3303906,10,14,2025-10-23,2025-10-23,2026-12-23,8,,Ativo,2025
+674,Padaria Popular,Padaria,Pequeno,3302700,8,14,2025-10-29,2025-10-29,2026-12-23,8,,Ativo,2025
+675,Padaria da Família & Filhos,Padaria,Pequeno,3303906,10,14,2025-10-29,2025-10-29,2026-12-22,9,,Ativo,2025
+676,Restaurante Recanto Oliveira,Restaurante,Médio,3303906,10,21,2025-10-30,2025-10-30,2026-12-31,0,,Ativo,2025
+677,Mercearia Dois Irmãos & Filhos,Mercadinho,Pequeno,3301702,5,14,2025-10-31,2025-10-31,2026-12-21,10,,Ativo,2025
+678,Adega Progresso Center,Depósito de Bebidas,Grande,3300456,7,28,2025-11-04,2025-11-04,2026-12-31,0,,Ativo,2025
+679,Mercadinho Dois Irmãos Santos,Mercadinho,Médio,3305109,7,21,2025-11-12,2025-11-12,2026-12-31,0,,Ativo,2025
+680,Mercadinho Estação Pereira,Mercadinho,Médio,3301850,5,21,2025-11-26,2025-11-26,2026-12-02,29,,Ativo,2025
+681,Padaria do Bairro & Filhos,Padaria,Pequeno,3304557,1,14,2025-12-01,2025-12-01,2026-12-08,23,,Ativo,2025
+682,Quiosque Feliz Santos,Bar e Lanchonete,Pequeno,3304557,3,14,2025-12-01,2025-12-01,2026-12-05,26,,Ativo,2025
+683,Supermercado União & Filhos,Mercadinho,Pequeno,3304557,1,14,2025-12-01,2025-12-01,2026-12-16,15,,Ativo,2025
+684,Lanchonete Amigos da Dona Maria,Bar e Lanchonete,Médio,3305109,7,21,2025-12-01,2025-12-01,2026-12-29,2,,Ativo,2025
+685,Bar Progresso Point,Bar e Lanchonete,Pequeno,3304904,9,14,2025-12-03,2025-12-03,2026-01-22,343,2026-04-22,Perdido,2025
+686,Adega Real do Português,Depósito de Bebidas,Pequeno,3305109,7,14,2025-12-05,2025-12-05,2026-12-31,0,,Ativo,2025
+687,Quiosque Bela Vista,Bar e Lanchonete,Pequeno,3303906,10,14,2025-12-09,2025-12-09,2026-11-07,54,,Ativo,2025
+688,Restaurante e Pizzaria Avenida da Dona Maria,Restaurante,Médio,3305109,7,21,2025-12-10,2025-12-10,2026-12-31,0,,Ativo,2025
+689,Distribuidora de Bebidas Serra Irmãos Silva,Depósito de Bebidas,Pequeno,3304904,9,14,2025-12-10,2025-12-10,2026-12-23,8,,Ativo,2025
+690,Mercadinho Real Center,Mercadinho,Pequeno,3303906,10,14,2025-12-12,2025-12-12,2026-12-04,27,,Ativo,2025
+691,Panificadora Santa Luzia da Tia Rosa,Padaria,Médio,3304557,1,21,2025-12-18,2025-12-18,2026-12-23,8,,Ativo,2025
+692,Minimercado da Família Center,Mercadinho,Médio,3303906,10,21,2025-12-19,2025-12-19,2026-12-28,3,,Ativo,2025
+693,Quiosque Cantinho Santos,Bar e Lanchonete,Pequeno,3304557,3,14,2025-12-22,2025-12-22,2026-05-15,230,2026-08-13,Perdido,2025
+694,Supermercado Estação,Mercadinho,Médio,3305109,7,21,2025-12-22,2025-12-22,2026-12-03,28,,Ativo,2025
+695,Panificadora Ponto Certo,Padaria,Médio,3302858,6,21,2025-12-26,2025-12-26,2026-12-28,3,,Ativo,2025
+696,Padaria Encontro Express,Padaria,Médio,3303906,10,21,2026-01-05,2026-01-05,2026-12-28,3,,Ativo,2026
+697,Distribuidora de Bebidas Avenida Pereira,Depósito de Bebidas,Pequeno,3304557,4,14,2026-01-07,2026-01-07,2026-12-23,8,,Ativo,2026
+698,Panificadora do Bairro Santos,Padaria,Pequeno,3302270,6,14,2026-01-15,2026-01-15,2026-11-28,33,,Ativo,2026
+699,Mercadinho Cantinho da Dona Maria,Mercadinho,Pequeno,3303906,10,14,2026-01-15,2026-01-15,2026-12-24,7,,Ativo,2026
+700,Padaria Primavera Oliveira,Padaria,Pequeno,3301702,5,14,2026-01-19,2026-01-19,2026-12-23,8,,Ativo,2026
+701,Mercearia Amigos do Carlinhos,Mercadinho,Médio,3304557,2,21,2026-01-21,2026-01-21,2026-12-17,14,,Ativo,2026
+702,Restaurante e Pizzaria Santa Luzia,Restaurante,Grande,3300456,7,28,2026-01-21,2026-01-21,2026-03-30,276,2026-06-28,Perdido,2026
+703,Panificadora Progresso & Filhos,Padaria,Pequeno,3304904,9,14,2026-01-22,2026-01-22,2026-12-09,22,,Ativo,2026
+704,Minimercado Avenida Pereira,Mercadinho,Médio,3304904,9,21,2026-01-26,2026-01-26,2026-12-24,7,,Ativo,2026
+705,Quiosque Vitória Oliveira,Bar e Lanchonete,Pequeno,3305802,10,14,2026-01-30,2026-01-30,2026-12-01,30,,Ativo,2026
+706,Mercadinho Esperança da Dona Maria,Mercadinho,Pequeno,3304557,3,14,2026-02-02,2026-02-02,2026-10-03,89,,Em risco,2026
+707,Mercadinho Serra da Tia Rosa,Mercadinho,Médio,3301702,5,21,2026-02-02,2026-02-02,2026-12-28,3,,Ativo,2026
+708,Minimercado Sol Nascente Express,Mercadinho,Pequeno,3300456,7,14,2026-02-03,2026-02-03,2026-12-15,16,,Ativo,2026
+709,Mercadinho Tradição Point,Mercadinho,Pequeno,3304557,2,14,2026-02-04,2026-02-04,2026-04-17,258,2026-07-16,Perdido,2026
+710,Bar e Petiscaria Sabor & Filhos,Bar e Lanchonete,Médio,3304557,3,21,2026-02-06,2026-02-06,2026-12-30,1,,Ativo,2026
+711,Distribuidora de Bebidas Ponto Certo do Carlinhos,Depósito de Bebidas,Grande,3304557,4,28,2026-02-24,2026-02-24,2026-12-21,10,,Ativo,2026
+712,Mercadinho Santa Luzia do Carlinhos,Mercadinho,Pequeno,3303906,10,14,2026-02-24,2026-02-24,2026-12-30,1,,Ativo,2026
+713,Padaria e Confeitaria União,Padaria,Médio,3305802,10,21,2026-02-25,2026-02-25,2026-12-17,14,,Ativo,2026
+714,Bar Popular Point,Bar e Lanchonete,Médio,3303906,10,21,2026-02-26,2026-02-26,2026-12-18,13,,Ativo,2026
+715,Mercadinho Caminho da Tia Rosa,Mercadinho,Médio,3304557,2,21,2026-02-27,2026-02-27,2026-12-26,5,,Ativo,2026
+716,Panificadora Feliz,Padaria,Médio,3304904,9,21,2026-03-06,2026-03-06,2026-12-24,7,,Ativo,2026
+717,Cantina Feliz Santos,Restaurante,Pequeno,3302700,8,14,2026-03-09,2026-03-09,2026-12-01,30,,Ativo,2026
+718,Depósito de Bebidas Progresso da Dona Maria,Depósito de Bebidas,Grande,3301850,5,28,2026-03-17,2026-03-17,2026-11-30,31,,Ativo,2026
+719,Supermercado Jardim Point,Mercadinho,Pequeno,3303906,10,14,2026-03-17,2026-03-17,2026-12-23,8,,Ativo,2026
+720,Minimercado Real Santos,Mercadinho,Pequeno,3302858,6,14,2026-03-18,2026-03-18,2026-12-28,3,,Ativo,2026
+721,Panificadora Universal Pereira,Padaria,Pequeno,3303302,8,14,2026-03-19,2026-03-19,2026-08-11,142,2026-11-09,Perdido,2026
+722,Quiosque Universal,Bar e Lanchonete,Médio,3304557,4,21,2026-03-20,2026-03-20,2026-03-20,286,2026-06-18,Perdido,2026
+723,Supermercado Central Pereira,Mercadinho,Pequeno,3301702,5,14,2026-03-20,2026-03-20,2026-12-24,7,,Ativo,2026
+724,Bar e Petiscaria Avenida Express,Bar e Lanchonete,Pequeno,3300456,7,14,2026-03-23,2026-03-23,2026-12-24,7,,Ativo,2026
+725,Adega Primavera Irmãos Silva,Depósito de Bebidas,Pequeno,3303302,8,14,2026-03-23,2026-03-23,2026-12-11,20,,Ativo,2026
+726,Restaurante Caminho do Português,Restaurante,Pequeno,3301900,9,14,2026-03-25,2026-03-25,2026-12-16,15,,Ativo,2026
+727,Supermercado Sol Nascente Irmãos Silva,Mercadinho,Médio,3304557,2,21,2026-03-27,2026-03-27,2026-12-31,0,,Ativo,2026
+728,Distribuidora de Bebidas Litoral Point,Depósito de Bebidas,Médio,3305802,10,21,2026-03-27,2026-03-27,2026-12-11,20,,Ativo,2026
+729,Restaurante Nova Era da Dona Maria,Restaurante,Pequeno,3304557,3,14,2026-04-02,2026-04-02,2026-12-09,22,,Ativo,2026
+730,Restaurante e Pizzaria Santa Luzia da Dona Maria,Restaurante,Grande,3304144,6,28,2026-04-06,2026-04-06,2026-12-30,1,,Ativo,2026
+731,Mercearia Feliz,Mercadinho,Médio,3301900,9,21,2026-04-10,2026-04-10,2026-12-28,3,,Ativo,2026
+732,Cantina Dois Irmãos da Dona Maria,Restaurante,Médio,3304557,2,21,2026-04-13,2026-04-13,2026-12-21,10,,Ativo,2026
+733,Minimercado União Pereira,Mercadinho,Pequeno,3303906,10,14,2026-04-13,2026-04-13,2026-12-08,23,,Ativo,2026
+734,Mercearia Popular Santos,Mercadinho,Pequeno,3304557,2,14,2026-04-15,2026-04-15,2026-12-26,5,,Ativo,2026
+735,Supermercado Recanto Point,Mercadinho,Pequeno,3304557,3,14,2026-04-15,2026-04-15,2026-12-29,2,,Ativo,2026
+736,Mercadinho Nossa Senhora & Filhos,Mercadinho,Pequeno,3303906,10,14,2026-04-15,2026-04-15,2026-07-02,182,2026-09-30,Perdido,2026
+737,Mercearia Paraíso,Mercadinho,Médio,3305802,10,21,2026-04-24,2026-04-24,2026-12-30,1,,Ativo,2026
+738,Minimercado Progresso do Português,Mercadinho,Pequeno,3300456,7,14,2026-04-27,2026-04-27,2026-12-14,17,,Ativo,2026
+739,Mercearia Sabor da Tia Rosa,Mercadinho,Pequeno,3304557,4,14,2026-04-29,2026-04-29,2026-12-15,16,,Ativo,2026
+740,Mercadinho Amigos Point,Mercadinho,Pequeno,3302502,5,14,2026-05-04,2026-05-04,2026-08-05,148,2026-11-03,Perdido,2026
+741,Distribuidora de Bebidas Progresso Pereira,Depósito de Bebidas,Grande,3300456,7,28,2026-05-06,2026-05-06,2026-12-15,16,,Ativo,2026
+742,Minimercado São Jorge Oliveira,Mercadinho,Pequeno,3305802,10,14,2026-05-06,2026-05-06,2026-08-11,142,2026-11-09,Perdido,2026
+743,Mercadinho Cantinho Express,Mercadinho,Médio,3303302,8,21,2026-05-08,2026-05-08,2026-12-08,23,,Ativo,2026
+744,Cantina Avenida,Restaurante,Grande,3303906,10,28,2026-05-11,2026-05-11,2026-10-10,82,,Em risco,2026
+745,Mercearia Aliança Point,Mercadinho,Médio,3304557,3,21,2026-05-13,2026-05-13,2026-12-11,20,,Ativo,2026
+746,Supermercado Jardim,Mercadinho,Pequeno,3303500,6,14,2026-05-13,2026-05-13,2026-12-28,3,,Ativo,2026
+747,Restaurante e Pizzaria Cantinho Center,Restaurante,Médio,3303500,6,21,2026-05-19,2026-05-19,2026-07-27,157,2026-10-25,Perdido,2026
+748,Minimercado Bom Jesus Oliveira,Mercadinho,Médio,3300456,7,21,2026-05-21,2026-05-21,2026-09-22,100,2026-12-21,Perdido,2026
+749,Minimercado Primavera & Filhos,Mercadinho,Pequeno,3305802,10,14,2026-05-26,2026-05-26,2026-12-09,22,,Ativo,2026
+750,Cantina Primavera do Zé,Restaurante,Pequeno,3301702,5,14,2026-05-29,2026-05-29,2026-11-05,56,,Ativo,2026
+751,Restaurante e Pizzaria Praça,Restaurante,Grande,3301702,5,28,2026-06-01,2026-06-01,2026-12-18,13,,Ativo,2026
+752,Cantina Sabor,Restaurante,Médio,3304557,1,21,2026-06-03,2026-06-03,2026-12-18,13,,Ativo,2026
+753,Minimercado Caminho da Tia Rosa,Mercadinho,Médio,3304557,2,21,2026-06-15,2026-06-15,2026-12-04,27,,Ativo,2026
+754,Lanchonete Santa Luzia,Bar e Lanchonete,Médio,3303500,6,21,2026-06-15,2026-06-15,2026-12-15,16,,Ativo,2026
+755,Restaurante Bela Vista,Restaurante,Pequeno,3304557,3,14,2026-06-18,2026-06-18,2026-12-29,2,,Ativo,2026
+756,Depósito de Bebidas Recanto Irmãos Silva,Depósito de Bebidas,Médio,3303906,10,21,2026-06-22,2026-06-22,2026-12-23,8,,Ativo,2026
+757,Bar e Petiscaria Avenida Center,Bar e Lanchonete,Pequeno,3303906,10,14,2026-06-24,2026-06-24,2026-11-23,38,,Ativo,2026
+758,Padaria e Confeitaria Ponto Certo & Filhos,Padaria,Médio,3303906,10,21,2026-06-25,2026-06-25,2026-12-30,1,,Ativo,2026
+759,Supermercado Praça Point,Mercadinho,Grande,3304557,1,28,2026-06-26,2026-06-26,2026-12-29,2,,Ativo,2026
+760,Bar Morro Alto Pereira,Bar e Lanchonete,Grande,3304557,1,28,2026-07-03,2026-07-03,2026-12-31,0,,Ativo,2026
+761,Minimercado da Família Irmãos Silva,Mercadinho,Pequeno,3305802,10,14,2026-07-08,2026-07-08,2026-12-29,2,,Ativo,2026
+762,Mercearia Progresso,Mercadinho,Pequeno,3304557,3,14,2026-07-09,2026-07-09,2026-09-28,94,2026-12-27,Perdido,2026
+763,Mercearia Nova Era & Filhos,Mercadinho,Pequeno,3303500,6,14,2026-07-10,2026-07-10,2026-12-31,0,,Ativo,2026
+764,Mercearia Tradição do Zé,Mercadinho,Médio,3302502,5,21,2026-07-10,2026-07-10,2026-12-31,0,,Ativo,2026
+765,Mercadinho Morro Alto Irmãos Silva,Mercadinho,Pequeno,3304557,1,14,2026-07-22,2026-07-22,2026-12-10,21,,Ativo,2026
+766,Bar e Petiscaria Estrela & Filhos,Bar e Lanchonete,Médio,3303203,7,21,2026-07-23,2026-07-23,2026-12-30,1,,Ativo,2026
+767,Mercadinho Encontro Express,Mercadinho,Médio,3304557,4,21,2026-07-24,2026-07-24,2026-12-31,0,,Ativo,2026
+768,Restaurante e Pizzaria Bom Preço do Zé,Restaurante,Médio,3305554,6,21,2026-07-27,2026-07-27,2026-12-28,3,,Ativo,2026
+769,Padaria Central & Filhos,Padaria,Grande,3304557,4,28,2026-07-28,2026-07-28,2026-08-07,146,2026-11-05,Perdido,2026
+770,Minimercado Tradição Pereira,Mercadinho,Pequeno,3303906,10,14,2026-07-28,2026-07-28,2026-12-14,17,,Ativo,2026
+771,Panificadora Real Center,Padaria,Pequeno,3303906,10,14,2026-07-28,2026-07-28,2026-12-30,1,,Ativo,2026
+772,Bar e Petiscaria Santa Luzia Center,Bar e Lanchonete,Médio,3304557,1,21,2026-07-29,2026-07-29,2026-12-15,16,,Ativo,2026
+773,Distribuidora de Bebidas Sol Nascente do Carlinhos,Depósito de Bebidas,Pequeno,3304557,1,14,2026-07-29,2026-07-29,2026-12-30,1,,Ativo,2026
+774,Cantina Cantinho da Tia Rosa,Restaurante,Pequeno,3303906,10,14,2026-07-29,2026-07-29,2026-08-25,128,2026-11-23,Perdido,2026
+775,Mercearia Feliz Center,Mercadinho,Grande,3304144,6,28,2026-08-04,2026-08-04,2026-12-31,0,,Ativo,2026
+776,Lanchonete Morro Alto Oliveira,Bar e Lanchonete,Médio,3304904,9,21,2026-08-07,2026-08-07,2026-12-10,21,,Ativo,2026
+777,Padaria e Confeitaria Santa Luzia Pereira,Padaria,Pequeno,3305802,10,14,2026-08-17,2026-08-17,2026-12-29,2,,Ativo,2026
+778,Panificadora Boa Vista da Tia Rosa,Padaria,Médio,3301850,5,21,2026-08-21,2026-08-21,2026-12-22,9,,Ativo,2026
+779,Minimercado União do Zé,Mercadinho,Médio,3304557,3,21,2026-08-25,2026-08-25,2026-11-12,49,,Ativo,2026
+780,Mercearia Encontro do Carlinhos,Mercadinho,Médio,3301702,5,21,2026-08-25,2026-08-25,2026-12-28,3,,Ativo,2026
+781,Restaurante e Pizzaria Boa Vista Center,Restaurante,Médio,3304557,2,21,2026-08-26,2026-08-26,2026-12-10,21,,Ativo,2026
+782,Restaurante Nova Era Pereira,Restaurante,Pequeno,3305802,10,14,2026-08-26,2026-08-26,2026-12-09,22,,Ativo,2026
+783,Adega Primavera do Zé,Depósito de Bebidas,Médio,3304557,3,21,2026-09-01,2026-09-01,2026-12-28,3,,Ativo,2026
+784,Mercearia Bela Vista do Zé,Mercadinho,Médio,3304144,6,21,2026-09-04,2026-09-04,2026-12-19,12,,Ativo,2026
+785,Minimercado Avenida,Mercadinho,Grande,3304557,3,28,2026-09-10,2026-09-10,2026-12-28,3,,Ativo,2026
+786,Depósito de Bebidas Bela Vista Point,Depósito de Bebidas,Médio,3305554,6,21,2026-09-14,2026-09-14,2026-12-29,2,,Ativo,2026
+787,Panificadora Avenida Express,Padaria,Pequeno,3304557,2,14,2026-09-16,2026-09-16,2026-11-25,36,,Ativo,2026
+788,Mercadinho Boa Vista Irmãos Silva,Mercadinho,Pequeno,3305802,10,14,2026-09-16,2026-09-16,2026-12-15,16,,Ativo,2026
+789,Panificadora Central Center,Padaria,Pequeno,3304557,3,14,2026-09-21,2026-09-21,2026-12-09,22,,Ativo,2026
+790,Bar e Petiscaria Ponto Certo Center,Bar e Lanchonete,Médio,3304557,3,21,2026-09-25,2026-09-25,2026-12-01,30,,Ativo,2026
+791,Panificadora Serra Express,Padaria,Pequeno,3304557,1,14,2026-09-29,2026-09-29,2026-12-29,2,,Ativo,2026
+792,Bar e Petiscaria Ponto Certo Oliveira,Bar e Lanchonete,Médio,3303302,8,21,2026-10-05,2026-10-05,2026-11-30,31,,Ativo,2026
+793,Padaria e Confeitaria Estação Express,Padaria,Grande,3304144,6,28,2026-10-09,2026-10-09,2026-12-30,1,,Ativo,2026
+794,Bar e Petiscaria Praça Point,Bar e Lanchonete,Pequeno,3305802,10,14,2026-10-09,2026-10-09,2026-12-31,0,,Ativo,2026
+795,Supermercado Santa Luzia do Carlinhos,Mercadinho,Pequeno,3305802,10,14,2026-10-09,2026-10-09,2026-12-29,2,,Ativo,2026
+796,Mercearia União do Zé,Mercadinho,Pequeno,3302858,6,14,2026-10-13,2026-10-13,2026-12-22,9,,Ativo,2026
+797,Restaurante e Pizzaria Estrela do Português,Restaurante,Pequeno,3305802,10,14,2026-10-13,2026-10-13,2026-12-30,1,,Ativo,2026
+798,Restaurante e Pizzaria Sol Nascente,Restaurante,Pequeno,3304557,2,14,2026-10-20,2026-10-20,2026-11-30,31,,Ativo,2026
+799,Mercearia Popular,Mercadinho,Pequeno,3305109,7,14,2026-10-23,2026-10-23,2026-12-26,5,,Ativo,2026
+800,Bar e Petiscaria Bela Vista do Carlinhos,Bar e Lanchonete,Pequeno,3303203,7,14,2026-10-26,2026-10-26,2026-12-14,17,,Ativo,2026
+801,Mercearia Bela Vista,Mercadinho,Pequeno,3305802,10,14,2026-10-28,2026-10-28,2026-12-29,2,,Ativo,2026
+802,Padaria Estação do Carlinhos,Padaria,Médio,3303500,6,21,2026-10-29,2026-10-29,2026-12-30,1,,Ativo,2026
+803,Bar União Center,Bar e Lanchonete,Pequeno,3303500,6,14,2026-10-29,2026-10-29,2026-12-28,3,,Ativo,2026
+804,Padaria Esperança Santos,Padaria,Pequeno,3303906,10,14,2026-10-29,2026-10-29,2026-12-21,10,,Ativo,2026
+805,Bar e Petiscaria Avenida Oliveira,Bar e Lanchonete,Médio,3304904,9,21,2026-10-30,2026-10-30,2026-12-15,16,,Ativo,2026
+806,Panificadora Boa Vista Santos,Padaria,Pequeno,3304557,3,14,2026-11-03,2026-11-03,2026-11-03,58,,Ativo,2026
+807,Lanchonete Central do Carlinhos,Bar e Lanchonete,Pequeno,3304557,3,14,2026-11-03,2026-11-03,2026-12-24,7,,Ativo,2026
+808,Supermercado Ponto Certo da Tia Rosa,Mercadinho,Pequeno,3303906,10,14,2026-11-06,2026-11-06,2026-12-24,7,,Ativo,2026
+809,Restaurante e Pizzaria Boa Vista do Carlinhos,Restaurante,Médio,3303500,6,21,2026-11-10,2026-11-10,2026-12-24,7,,Ativo,2026
+810,Mercadinho Boa Vista,Mercadinho,Pequeno,3300456,7,14,2026-11-12,2026-11-12,2026-12-22,9,,Ativo,2026
+811,Quiosque Nova Era Point,Bar e Lanchonete,Pequeno,3302502,5,14,2026-11-13,2026-11-13,2026-12-10,21,,Ativo,2026
+812,Quiosque Recanto da Tia Rosa,Bar e Lanchonete,Pequeno,3302007,6,14,2026-11-13,2026-11-13,2026-12-24,7,,Ativo,2026
+813,Restaurante da Família,Restaurante,Pequeno,3304557,1,14,2026-11-18,2026-11-18,2026-12-31,0,,Ativo,2026
+814,Distribuidora de Bebidas Sol Nascente & Filhos,Depósito de Bebidas,Pequeno,3304557,2,14,2026-11-19,2026-11-19,2026-12-31,0,,Ativo,2026
+815,Padaria e Confeitaria Praça Point,Padaria,Médio,3304557,3,21,2026-11-25,2026-11-25,2026-12-29,2,,Ativo,2026
+816,Bar e Petiscaria Morro Alto Center,Bar e Lanchonete,Médio,3305802,10,21,2026-11-26,2026-11-26,2026-12-22,9,,Ativo,2026
+817,Restaurante e Pizzaria Bom Preço Santos,Restaurante,Pequeno,3303906,10,14,2026-12-01,2026-12-01,2026-12-01,30,,Ativo,2026
+818,Mercadinho Aliança Point,Mercadinho,Médio,3302270,6,21,2026-12-02,2026-12-02,2026-12-02,29,,Ativo,2026
+819,Padaria Encontro,Padaria,Médio,3303906,10,21,2026-12-07,2026-12-07,2026-12-31,0,,Ativo,2026
+820,Quiosque Bom Jesus Pereira,Bar e Lanchonete,Grande,3300456,7,28,2026-12-08,2026-12-08,2026-12-22,9,,Ativo,2026
+821,Mercearia São Jorge Point,Mercadinho,Grande,3305802,10,28,2026-12-08,2026-12-08,2026-12-31,0,,Ativo,2026
+822,Mercadinho Esperança Center,Mercadinho,Pequeno,3304557,1,14,2026-12-09,2026-12-09,2026-12-17,14,,Ativo,2026
+823,Padaria Dois Irmãos,Padaria,Pequeno,3303906,10,14,2026-12-10,2026-12-10,2026-12-23,8,,Ativo,2026
+824,Bar União do Português,Bar e Lanchonete,Grande,3303302,8,28,2026-12-14,2026-12-14,2026-12-14,17,,Ativo,2026
+825,Padaria Bom Jesus Irmãos Silva,Padaria,Grande,3305802,10,28,2026-12-15,2026-12-15,2026-12-15,16,,Ativo,2026
+826,Supermercado Tradição Point,Mercadinho,Médio,3305802,10,21,2026-12-23,2026-12-23,2026-12-31,0,,Ativo,2026
+827,Distribuidora de Bebidas Dois Irmãos Center,Depósito de Bebidas,Pequeno,3304557,3,14,2026-12-24,2026-12-24,2026-12-24,7,,Ativo,2026
+828,Restaurante Boa Vista Express,Restaurante,Pequeno,3305802,10,14,2026-12-24,2026-12-24,2026-12-24,7,,Ativo,2026
+829,Bar e Petiscaria Encontro,Bar e Lanchonete,Pequeno,3304557,2,14,2026-12-28,2026-12-28,2026-12-28,3,,Ativo,2026
+830,Restaurante Progresso,Restaurante,Pequeno,3304557,1,14,2026-12-29,2026-12-29,2026-12-29,2,,Ativo,2026
+831,Bar da Família Pereira,Bar e Lanchonete,Médio,3305802,10,21,2026-12-29,2026-12-29,2026-12-29,2,,Ativo,2026
+832,Lanchonete Amigos Express,Bar e Lanchonete,Médio,3301702,5,21,2026-12-30,2026-12-30,2026-12-31,0,,Ativo,2026

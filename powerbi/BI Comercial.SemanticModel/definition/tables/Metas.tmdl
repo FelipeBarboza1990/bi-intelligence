@@ -1,0 +1,47 @@
+/// Meta mensal de receita líquida por vendedor (primeiro dia do mês).
+table Metas
+	lineageTag: c3156a45-f072-50b6-ab28-79b2c3476557
+
+	column id_vendedor
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 19d97ccc-52ac-5b8f-9f57-47edd4e4620c
+		summarizeBy: none
+		sourceColumn: id_vendedor
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Mês'
+		dataType: dateTime
+		isHidden
+		formatString: dd/mm/yyyy
+		lineageTag: ade2ae41-e17d-5654-b0e5-1f0d2a67ddee
+		summarizeBy: none
+		sourceColumn: data_mes
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Valor da Meta'
+		dataType: decimal
+		isHidden
+		formatString: R$ #,0
+		lineageTag: 9297d988-b652-5cb2-b972-1e77a8928cf6
+		summarizeBy: sum
+		sourceColumn: valor_meta
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Metas = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaDados & "fato_metas.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Cabecalhos = Table.PromoteHeaders(Fonte, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Cabecalhos, {{"id_vendedor", Int64.Type}, {"data_mes", type date}, {"valor_meta", Currency.Type}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

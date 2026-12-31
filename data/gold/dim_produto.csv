@@ -1,0 +1,105 @@
+id_produto,sku,produto,marca,categoria,subcategoria,embalagem,preco_tabela_atual,custo_unitario_atual,receita_liquida_total,pct_acumulado,ranking_receita,classe_abc
+1,ALI-011,Arroz Tipo 1 Grãobom,Grãobom,Alimentos,Grãos,Fardo 6x5kg,209.89,176.89,52318.48,0.9361,61,B
+2,ALI-012,Arroz Tipo 1 Serrazul,Serrazul,Alimentos,Grãos,Fardo 6x5kg,181.57,162.25,1385911.65,0.0753,1,A
+3,ALI-013,Arroz Tipo 1 Pratamar,Pratamar,Alimentos,Grãos,Fardo 6x5kg,162.07,138.94,271951.13,0.6264,20,A
+4,ALI-014,Arroz Tipo 1 Recantinho,Recantinho,Alimentos,Grãos,Fardo 6x5kg,172.05,153.78,157634.46,0.8078,36,B
+5,ALI-021,Feijão Carioca Grãobom,Grãobom,Alimentos,Grãos,Fardo 10x1kg,97.54,83.29,98463.17,0.8722,45,B
+6,ALI-022,Feijão Carioca Serrazul,Serrazul,Alimentos,Grãos,Fardo 10x1kg,85.48,73.01,301813.3,0.581,17,A
+7,ALI-023,Feijão Carioca Pratamar,Pratamar,Alimentos,Grãos,Fardo 10x1kg,72.5,63.91,223154.85,0.7193,27,A
+8,ALI-024,Feijão Carioca Recantinho,Recantinho,Alimentos,Grãos,Fardo 10x1kg,80.95,67.23,436213.13,0.4799,12,A
+9,ALI-031,Açúcar Cristal Grãobom,Grãobom,Alimentos,Mercearia,Fardo 10x1kg,55.5,49.55,78987.57,0.8955,50,B
+10,ALI-032,Açúcar Cristal Serrazul,Serrazul,Alimentos,Mercearia,Fardo 10x1kg,49.52,42.2,45880.03,0.9544,68,C
+11,ALI-033,Açúcar Cristal Pratamar,Pratamar,Alimentos,Mercearia,Fardo 10x1kg,44.99,37.93,49722.6,0.9415,63,B
+12,ALI-034,Açúcar Cristal Recantinho,Recantinho,Alimentos,Mercearia,Fardo 10x1kg,47.18,41.97,13734.48,0.9955,95,C
+13,ALI-041,Óleo de Soja Grãobom,Grãobom,Alimentos,Mercearia,Caixa 20x900ml,188.47,163.27,281597.39,0.6116,19,A
+14,ALI-042,Óleo de Soja Serrazul,Serrazul,Alimentos,Mercearia,Caixa 20x900ml,167.93,141.16,372613.15,0.5456,15,A
+15,ALI-043,Óleo de Soja Pratamar,Pratamar,Alimentos,Mercearia,Caixa 20x900ml,142.37,123.83,473796.74,0.4071,9,A
+16,ALI-044,Óleo de Soja Recantinho,Recantinho,Alimentos,Mercearia,Caixa 20x900ml,154.79,131.26,61536.34,0.9269,58,B
+17,ALI-051,Café Torrado e Moído Grãobom,Grãobom,Alimentos,Mercearia,Caixa 10x500g,204.07,158.78,140873.3,0.8401,40,B
+18,ALI-052,Café Torrado e Moído Serrazul,Serrazul,Alimentos,Mercearia,Caixa 10x500g,177.65,143.82,169137.88,0.7816,33,A
+19,ALI-053,Café Torrado e Moído Pratamar,Pratamar,Alimentos,Mercearia,Caixa 10x500g,162.15,127.48,139452.1,0.8477,41,B
+20,ALI-054,Café Torrado e Moído Recantinho,Recantinho,Alimentos,Mercearia,Caixa 10x500g,166.6,133.47,90001.27,0.8824,47,B
+21,ALI-061,Macarrão Espaguete Grãobom,Grãobom,Alimentos,Massas,Fardo 20x500g,87.87,70.55,132637.57,0.8549,42,B
+22,ALI-062,Macarrão Espaguete Serrazul,Serrazul,Alimentos,Massas,Fardo 20x500g,77.2,62.01,249456.85,0.6678,23,A
+23,ALI-063,Macarrão Espaguete Pratamar,Pratamar,Alimentos,Massas,Fardo 20x500g,71.52,52.95,258313.8,0.6405,21,A
+24,ALI-064,Macarrão Espaguete Recantinho,Recantinho,Alimentos,Massas,Fardo 20x500g,72.21,58.62,23830.39,0.9839,84,C
+25,ALI-071,Farinha de Trigo Grãobom,Grãobom,Alimentos,Mercearia,Fardo 10x1kg,65.13,54.25,41512.38,0.9614,71,C
+26,ALI-072,Farinha de Trigo Serrazul,Serrazul,Alimentos,Mercearia,Fardo 10x1kg,56.17,47.55,6854.06,0.9994,102,C
+27,ALI-073,Farinha de Trigo Pratamar,Pratamar,Alimentos,Mercearia,Fardo 10x1kg,49.79,41.0,20711.38,0.9886,88,C
+28,ALI-074,Farinha de Trigo Recantinho,Recantinho,Alimentos,Mercearia,Fardo 10x1kg,54.68,45.95,25569.56,0.9826,83,C
+29,ALI-081,Biscoito Recheado Grãobom,Grãobom,Alimentos,Biscoitos,Caixa 40un,80.49,57.23,29922.96,0.9751,78,C
+30,ALI-082,Biscoito Recheado Serrazul,Serrazul,Alimentos,Biscoitos,Caixa 40un,75.14,52.04,117734.73,0.8613,43,B
+31,ALI-083,Biscoito Recheado Pratamar,Pratamar,Alimentos,Biscoitos,Caixa 40un,64.57,45.47,49269.71,0.9442,64,B
+32,ALI-084,Biscoito Recheado Recantinho,Recantinho,Alimentos,Biscoitos,Caixa 40un,69.67,49.97,101502.35,0.8668,44,B
+33,ALI-091,Molho de Tomate Grãobom,Grãobom,Alimentos,Mercearia,Caixa 24 sachês,61.93,42.81,41262.07,0.9636,72,C
+34,ALI-092,Molho de Tomate Serrazul,Serrazul,Alimentos,Mercearia,Caixa 24 sachês,53.05,40.08,348507.39,0.5646,16,A
+35,ALI-093,Molho de Tomate Pratamar,Pratamar,Alimentos,Mercearia,Caixa 24 sachês,46.7,33.61,61019.78,0.9302,59,B
+36,ALI-094,Molho de Tomate Recantinho,Recantinho,Alimentos,Mercearia,Caixa 24 sachês,50.57,35.94,12629.69,0.9969,97,C
+37,ALI-101,Leite UHT Integral Grãobom,Grãobom,Alimentos,Laticínios,Caixa 12x1L,79.21,65.4,81542.12,0.8868,48,B
+38,ALI-102,Leite UHT Integral Serrazul,Serrazul,Alimentos,Laticínios,Caixa 12x1L,69.73,60.92,202834.57,0.7527,30,A
+39,ALI-103,Leite UHT Integral Pratamar,Pratamar,Alimentos,Laticínios,Caixa 12x1L,61.88,52.33,635749.68,0.3233,6,A
+40,ALI-104,Leite UHT Integral Recantinho,Recantinho,Alimentos,Laticínios,Caixa 12x1L,65.51,57.24,188690.74,0.763,31,A
+41,BEB-111,Refrigerante Cola 2L Tropicalle,Tropicalle,Bebidas,Refrigerantes,Fardo 6un,58.82,44.03,534501.85,0.3523,7,A
+42,BEB-112,Refrigerante Cola 2L Fonte Serena,Fonte Serena,Bebidas,Refrigerantes,Fardo 6un,53.95,39.34,241371.23,0.6943,25,A
+43,BEB-113,Refrigerante Cola 2L Maresia,Maresia,Bebidas,Refrigerantes,Fardo 6un,50.53,34.56,424210.5,0.5029,13,A
+44,BEB-114,Refrigerante Cola 2L Ipanemix,Ipanemix,Bebidas,Refrigerantes,Fardo 6un,57.25,41.39,206885.36,0.7306,28,A
+45,BEB-121,Refrigerante Guaraná 2L Tropicalle,Tropicalle,Bebidas,Refrigerantes,Fardo 6un,51.33,37.02,282079.47,0.5963,18,A
+46,BEB-122,Refrigerante Guaraná 2L Fonte Serena,Fonte Serena,Bebidas,Refrigerantes,Fardo 6un,46.75,33.53,785198.5,0.2515,4,A
+47,BEB-123,Refrigerante Guaraná 2L Maresia,Maresia,Bebidas,Refrigerantes,Fardo 6un,41.57,30.12,78562.44,0.8998,51,B
+48,BEB-124,Refrigerante Guaraná 2L Ipanemix,Ipanemix,Bebidas,Refrigerantes,Fardo 6un,49.72,35.66,62549.35,0.9236,57,B
+49,BEB-131,Refrigerante Lata 350ml Tropicalle,Tropicalle,Bebidas,Refrigerantes,Pack 12un,46.88,33.45,48164.75,0.9468,65,B
+50,BEB-132,Refrigerante Lata 350ml Fonte Serena,Fonte Serena,Bebidas,Refrigerantes,Pack 12un,42.55,31.53,165823.13,0.7906,34,A
+51,BEB-133,Refrigerante Lata 350ml Maresia,Maresia,Bebidas,Refrigerantes,Pack 12un,38.78,27.76,81102.13,0.8912,49,B
+52,BEB-134,Refrigerante Lata 350ml Ipanemix,Ipanemix,Bebidas,Refrigerantes,Pack 12un,45.63,32.43,19274.96,0.9908,90,C
+53,BEB-141,Água Mineral 500ml Tropicalle,Tropicalle,Bebidas,Águas,Fardo 12un,17.71,11.32,172209.39,0.7724,32,A
+54,BEB-142,Água Mineral 500ml Fonte Serena,Fonte Serena,Bebidas,Águas,Fardo 12un,16.15,10.02,72773.87,0.9163,55,B
+55,BEB-143,Água Mineral 500ml Maresia,Maresia,Bebidas,Águas,Fardo 12un,14.32,9.12,9455.42,0.9985,100,C
+56,BEB-144,Água Mineral 500ml Ipanemix,Ipanemix,Bebidas,Águas,Fardo 12un,16.22,10.18,253680.17,0.6543,22,A
+57,BEB-151,"Água Mineral 1,5L Tropicalle",Tropicalle,Bebidas,Águas,Fardo 6un,18.71,11.73,51223.45,0.9388,62,B
+58,BEB-152,"Água Mineral 1,5L Fonte Serena",Fonte Serena,Bebidas,Águas,Fardo 6un,16.79,10.65,43508.01,0.9591,70,C
+59,BEB-153,"Água Mineral 1,5L Maresia",Maresia,Bebidas,Águas,Fardo 6un,15.85,10.07,43700.37,0.9567,69,C
+60,BEB-154,"Água Mineral 1,5L Ipanemix",Ipanemix,Bebidas,Águas,Fardo 6un,17.44,11.06,9473.23,0.998,99,C
+61,BEB-161,Suco Néctar 1L Tropicalle,Tropicalle,Bebidas,Sucos,Caixa 12un,90.09,62.33,533084.71,0.3813,8,A
+62,BEB-162,Suco Néctar 1L Fonte Serena,Fonte Serena,Bebidas,Sucos,Caixa 12un,80.26,58.86,20812.48,0.9875,87,C
+63,BEB-163,Suco Néctar 1L Maresia,Maresia,Bebidas,Sucos,Caixa 12un,73.73,53.34,71255.84,0.9202,56,B
+64,BEB-164,Suco Néctar 1L Ipanemix,Ipanemix,Bebidas,Sucos,Caixa 12un,85.73,60.82,30633.99,0.9735,77,C
+65,BEB-171,Cerveja Pilsen Lata 350ml Tropicalle,Tropicalle,Bebidas,Cervejas,Pack 12un,52.9,39.26,447152.74,0.4562,11,A
+66,BEB-172,Cerveja Pilsen Lata 350ml Fonte Serena,Fonte Serena,Bebidas,Cervejas,Pack 12un,48.51,36.82,1114414.0,0.2088,3,A
+67,BEB-173,Cerveja Pilsen Lata 350ml Maresia,Maresia,Bebidas,Cervejas,Pack 12un,41.83,32.7,684356.7,0.2887,5,A
+68,BEB-174,Cerveja Pilsen Lata 350ml Ipanemix,Ipanemix,Bebidas,Cervejas,Pack 12un,48.1,38.13,12985.15,0.9962,96,C
+69,BEB-181,Cerveja Long Neck 330ml Tropicalle,Tropicalle,Bebidas,Cervejas,Caixa 24un,147.84,115.58,455569.69,0.4318,10,A
+70,BEB-182,Cerveja Long Neck 330ml Fonte Serena,Fonte Serena,Bebidas,Cervejas,Caixa 24un,138.36,100.12,46450.82,0.9494,66,B
+71,BEB-183,Cerveja Long Neck 330ml Maresia,Maresia,Bebidas,Cervejas,Caixa 24un,119.27,93.75,245256.09,0.6812,24,A
+72,BEB-184,Cerveja Long Neck 330ml Ipanemix,Ipanemix,Bebidas,Cervejas,Caixa 24un,143.45,104.91,160112.47,0.7993,35,A
+73,BEB-191,Energético 250ml Tropicalle,Tropicalle,Bebidas,Energéticos e Isotônicos,Pack 6un,43.12,28.36,98424.32,0.8775,46,B
+74,BEB-192,Energético 250ml Fonte Serena,Fonte Serena,Bebidas,Energéticos e Isotônicos,Pack 6un,40.94,26.42,143439.15,0.8324,39,B
+75,BEB-193,Energético 250ml Maresia,Maresia,Bebidas,Energéticos e Isotônicos,Pack 6un,35.6,24.1,29453.9,0.9768,79,C
+76,BEB-194,Energético 250ml Ipanemix,Ipanemix,Bebidas,Energéticos e Isotônicos,Pack 6un,41.61,26.61,26511.55,0.9797,81,C
+77,BEB-201,Isotônico 500ml Tropicalle,Tropicalle,Bebidas,Energéticos e Isotônicos,Pack 6un,33.01,21.91,28593.2,0.9783,80,C
+78,BEB-202,Isotônico 500ml Fonte Serena,Fonte Serena,Bebidas,Energéticos e Isotônicos,Pack 6un,30.12,19.84,40592.24,0.9658,73,C
+79,BEB-203,Isotônico 500ml Maresia,Maresia,Bebidas,Energéticos e Isotônicos,Pack 6un,28.26,17.84,17495.7,0.9938,93,C
+80,BEB-204,Isotônico 500ml Ipanemix,Ipanemix,Bebidas,Energéticos e Isotônicos,Pack 6un,31.52,20.04,5570.15,1.0,104,C
+81,LIM-211,Detergente Líquido 500ml Brilharte,Brilharte,Limpeza,Lava-louças,Caixa 24un,55.03,37.61,237796.78,0.7072,26,A
+82,LIM-212,Detergente Líquido 500ml Limpamar,Limpamar,Limpeza,Lava-louças,Caixa 24un,50.81,34.99,412957.19,0.5254,14,A
+83,LIM-213,Detergente Líquido 500ml Lavanda Sul,Lavanda Sul,Limpeza,Lava-louças,Caixa 24un,45.87,30.41,6251.0,0.9997,103,C
+84,LIM-221,Sabão em Pó 1kg Brilharte,Brilharte,Limpeza,Lavanderia,Caixa 20un,248.27,190.26,154869.49,0.8163,37,B
+85,LIM-222,Sabão em Pó 1kg Limpamar,Limpamar,Limpeza,Lavanderia,Caixa 20un,228.72,169.25,1340871.55,0.1482,2,A
+86,LIM-223,Sabão em Pó 1kg Lavanda Sul,Lavanda Sul,Limpeza,Lavanderia,Caixa 20un,202.96,152.2,76717.46,0.9082,53,B
+87,LIM-231,Água Sanitária 2L Brilharte,Brilharte,Limpeza,Lavanderia,Caixa 6un,38.72,26.39,46017.61,0.9519,67,C
+88,LIM-232,Água Sanitária 2L Limpamar,Limpamar,Limpeza,Lavanderia,Caixa 6un,35.62,23.38,153809.83,0.8246,38,B
+89,LIM-233,Água Sanitária 2L Lavanda Sul,Lavanda Sul,Limpeza,Lavanderia,Caixa 6un,30.72,19.94,16353.82,0.9947,94,C
+90,LIM-241,Desinfetante 2L Brilharte,Brilharte,Limpeza,Desinfecção,Caixa 6un,55.08,35.11,34312.99,0.9719,76,C
+91,LIM-242,Desinfetante 2L Limpamar,Limpamar,Limpeza,Desinfecção,Caixa 6un,50.11,31.35,78188.67,0.9041,52,B
+92,LIM-243,Desinfetante 2L Lavanda Sul,Lavanda Sul,Limpeza,Desinfecção,Caixa 6un,44.6,27.69,11270.59,0.9975,98,C
+93,LIM-251,Amaciante 2L Brilharte,Brilharte,Limpeza,Lavanderia,Caixa 6un,72.49,50.94,22685.6,0.9864,86,C
+94,LIM-252,Amaciante 2L Limpamar,Limpamar,Limpeza,Lavanderia,Caixa 6un,63.58,44.03,204828.0,0.7417,29,A
+95,LIM-253,Amaciante 2L Lavanda Sul,Lavanda Sul,Limpeza,Lavanderia,Caixa 6un,58.78,40.11,18923.39,0.9929,92,C
+96,LIM-261,Esponja Multiuso Brilharte,Brilharte,Limpeza,Utilidades,Pack 40un,45.43,28.87,38376.59,0.97,75,C
+97,LIM-262,Esponja Multiuso Limpamar,Limpamar,Limpeza,Utilidades,Pack 40un,41.81,25.88,19253.66,0.9919,91,C
+98,LIM-263,Esponja Multiuso Lavanda Sul,Lavanda Sul,Limpeza,Utilidades,Pack 40un,36.84,22.54,8743.49,0.999,101,C
+99,LIM-271,Limpador Multiuso 500ml Brilharte,Brilharte,Limpeza,Desinfecção,Caixa 12un,63.61,40.35,26219.04,0.9812,82,C
+100,LIM-272,Limpador Multiuso 500ml Limpamar,Limpamar,Limpeza,Desinfecção,Caixa 12un,57.51,37.16,54621.11,0.9332,60,B
+101,LIM-273,Limpador Multiuso 500ml Lavanda Sul,Lavanda Sul,Limpeza,Desinfecção,Caixa 12un,51.06,32.4,20652.19,0.9898,89,C
+102,LIM-281,Sabão em Barra Brilharte,Brilharte,Limpeza,Lavanderia,Fardo 40un,82.19,61.02,38454.83,0.9679,74,C
+103,LIM-282,Sabão em Barra Limpamar,Limpamar,Limpeza,Lavanderia,Fardo 40un,76.85,54.98,23801.49,0.9852,85,C
+104,LIM-283,Sabão em Barra Lavanda Sul,Lavanda Sul,Limpeza,Lavanderia,Fardo 40un,67.03,49.67,75987.2,0.9124,54,B

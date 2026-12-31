@@ -1,0 +1,129 @@
+/// Catálogo de produtos (marcas inventadas).
+table Produto
+	lineageTag: f35c3096-d39d-5724-be4b-c164581f367e
+
+	column id_produto
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: cf176c52-220c-5fa4-bbab-e3ca5936fec2
+		summarizeBy: none
+		sourceColumn: id_produto
+
+		annotation SummarizationSetBy = Automatic
+
+	column SKU
+		dataType: string
+		lineageTag: 1e207f99-75f3-51a3-9343-dc592abfdac4
+		summarizeBy: none
+		sourceColumn: sku
+
+		annotation SummarizationSetBy = Automatic
+
+	column Produto
+		dataType: string
+		lineageTag: 22a28214-3059-5ade-ac3a-caca948e178d
+		summarizeBy: none
+		sourceColumn: produto
+
+		annotation SummarizationSetBy = Automatic
+
+	column Marca
+		dataType: string
+		lineageTag: fc247168-d3ea-573f-9e1e-e7fa4288ea75
+		summarizeBy: none
+		sourceColumn: marca
+
+		annotation SummarizationSetBy = Automatic
+
+	column Categoria
+		dataType: string
+		lineageTag: 78bf454e-1617-56b7-90ea-cf52549e0c1f
+		summarizeBy: none
+		sourceColumn: categoria
+
+		annotation SummarizationSetBy = Automatic
+
+	column Subcategoria
+		dataType: string
+		lineageTag: 81f3b774-815b-516e-8465-642e1b2a1267
+		summarizeBy: none
+		sourceColumn: subcategoria
+
+		annotation SummarizationSetBy = Automatic
+
+	column Embalagem
+		dataType: string
+		lineageTag: 6403bae5-a297-5fcf-9ff8-316ad9591ac4
+		summarizeBy: none
+		sourceColumn: embalagem
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Preço de Tabela Atual'
+		dataType: decimal
+		formatString: R$ #,0.00
+		lineageTag: b615a2fd-589f-5df0-bd22-cc7eb4421d4d
+		summarizeBy: none
+		sourceColumn: preco_tabela_atual
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Custo Unitário Atual'
+		dataType: decimal
+		formatString: R$ #,0.00
+		lineageTag: 236b5a1f-ecad-5fc7-bf2d-19712f6c5c94
+		summarizeBy: none
+		sourceColumn: custo_unitario_atual
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Receita Líquida Total'
+		dataType: decimal
+		isHidden
+		formatString: R$ #,0
+		lineageTag: fb50dac2-29cf-57d5-a833-dfec939ca3bb
+		summarizeBy: none
+		sourceColumn: receita_liquida_total
+
+		annotation SummarizationSetBy = Automatic
+
+	column '% Acumulado (período total)'
+		dataType: double
+		isHidden
+		formatString: 0.00%
+		lineageTag: 4b74f35c-49d8-51b1-859f-47a7d3ddb801
+		summarizeBy: none
+		sourceColumn: pct_acumulado
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Ranking de Receita'
+		dataType: int64
+		formatString: 0
+		lineageTag: 15125009-8d81-5497-9990-74f232a18df6
+		summarizeBy: none
+		sourceColumn: ranking_receita
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Classe ABC calculada no pipeline sobre jan/2024 a dez/2026. Para a classe dinâmica, que respeita os filtros, use a medida Classe ABC.
+	column 'Classe ABC (período total)'
+		dataType: string
+		lineageTag: 18af482e-5229-583f-942d-088fc469b2e8
+		summarizeBy: none
+		sourceColumn: classe_abc
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Produto = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaDados & "dim_produto.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Cabecalhos = Table.PromoteHeaders(Fonte, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Cabecalhos, {{"id_produto", Int64.Type}, {"sku", type text}, {"produto", type text}, {"marca", type text}, {"categoria", type text}, {"subcategoria", type text}, {"embalagem", type text}, {"preco_tabela_atual", Currency.Type}, {"custo_unitario_atual", Currency.Type}, {"receita_liquida_total", Currency.Type}, {"pct_acumulado", type number}, {"ranking_receita", Int64.Type}, {"classe_abc", type text}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

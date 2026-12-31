@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.pdf binary
+*.pbix binary
+powerbi/schemas/** linguist-vendored
+powerbi/theme/CY24SU10.json linguist-vendored
+data/gold/*.csv linguist-generated

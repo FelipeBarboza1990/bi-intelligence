@@ -1,0 +1,137 @@
+/// Títulos a receber (um por pedido), pela data de emissão.
+table Recebimentos
+	lineageTag: 13e9a081-7180-5a7e-a6d4-34cfd488e04c
+
+	column id_titulo
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: a9faedb3-258c-5e20-9e23-2f94697d08b0
+		summarizeBy: none
+		sourceColumn: id_titulo
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_pedido
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 1da14e6c-41ad-55cc-b54e-64dab2017597
+		summarizeBy: none
+		sourceColumn: id_pedido
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_cliente
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 4c1ef661-7126-57c5-9268-729045bfeb28
+		summarizeBy: none
+		sourceColumn: id_cliente
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_vendedor
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 694eb219-047d-5627-854e-bcd3df56edc2
+		summarizeBy: none
+		sourceColumn: id_vendedor
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_municipio
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 00496c0c-80df-5cc8-b8ef-abab62cb149a
+		summarizeBy: none
+		sourceColumn: id_municipio
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Data de Emissão'
+		dataType: dateTime
+		isHidden
+		formatString: dd/mm/yyyy
+		lineageTag: 9654501c-9181-5598-a0ee-5001beff6f24
+		summarizeBy: none
+		sourceColumn: data_emissao
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Data de Vencimento'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 37221eb7-8e6c-51b5-ac85-f7d37ab311dd
+		summarizeBy: none
+		sourceColumn: data_vencimento
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Data de Pagamento'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 72fdf32a-b6c9-5018-a4ff-14f4f1064594
+		summarizeBy: none
+		sourceColumn: data_pagamento
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Prazo (dias)'
+		dataType: int64
+		formatString: 0
+		lineageTag: f78ac85c-04fd-515b-a7d9-6c02c86b0d48
+		summarizeBy: none
+		sourceColumn: prazo_dias
+
+		annotation SummarizationSetBy = Automatic
+
+	column Valor
+		dataType: decimal
+		isHidden
+		formatString: R$ #,0.00
+		lineageTag: ebc2c4f0-4d36-5084-92ec-c818b7fccf66
+		summarizeBy: sum
+		sourceColumn: valor
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Dias de Atraso'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: ef37ec46-8ceb-585e-9e09-01f9f76a2e74
+		summarizeBy: none
+		sourceColumn: dias_atraso
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Situação'
+		dataType: string
+		lineageTag: 28b93943-1128-5ca4-b07c-43c3eeec66e8
+		summarizeBy: none
+		sourceColumn: situacao
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Recebimentos = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaDados & "fato_recebimentos.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Cabecalhos = Table.PromoteHeaders(Fonte, [PromoteAllScalars = true]),
+				    VaziosComoNulo = Table.ReplaceValue(Cabecalhos, "", null, Replacer.ReplaceValue, {"data_pagamento"}),
+				    Tipos = Table.TransformColumnTypes(VaziosComoNulo, {{"id_titulo", Int64.Type}, {"id_pedido", Int64.Type}, {"id_cliente", Int64.Type}, {"id_vendedor", Int64.Type}, {"id_municipio", Int64.Type}, {"data_emissao", type date}, {"data_vencimento", type date}, {"data_pagamento", type date}, {"prazo_dias", Int64.Type}, {"valor", Currency.Type}, {"dias_atraso", Int64.Type}, {"situacao", type text}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

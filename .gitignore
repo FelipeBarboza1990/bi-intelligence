@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.env
+data/raw/
+# Power BI Desktop: configurações locais e cache de dados do PBIP
+**/.pbi/localSettings.json
+**/.pbi/cache.abf

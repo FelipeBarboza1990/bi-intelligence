@@ -1,0 +1,149 @@
+/// Clientes varejistas (nomes fictícios). Status calculado na data de corte (31/12/2026).
+table Cliente
+	lineageTag: 7b95e83b-11a1-5813-967f-d7f3f23c8e0c
+
+	column id_cliente
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 9e203749-fc99-5e0c-a24f-9c94cc684773
+		summarizeBy: none
+		sourceColumn: id_cliente
+
+		annotation SummarizationSetBy = Automatic
+
+	column Cliente
+		dataType: string
+		lineageTag: 21ac8154-59f3-5564-918f-061ba48f16e0
+		summarizeBy: none
+		sourceColumn: cliente
+
+		annotation SummarizationSetBy = Automatic
+
+	column Segmento
+		dataType: string
+		lineageTag: 84ef4217-7d5a-50c2-8681-97b62b46411d
+		summarizeBy: none
+		sourceColumn: segmento
+
+		annotation SummarizationSetBy = Automatic
+
+	column Porte
+		dataType: string
+		lineageTag: 2c2637b4-ad08-5008-980e-0aaf4b3b0c91
+		summarizeBy: none
+		sourceColumn: porte
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_municipio
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: eab3744f-a499-558d-8127-023451308a40
+		summarizeBy: none
+		sourceColumn: id_municipio
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_vendedor
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: df2f8a07-35bd-504c-b625-7129cfdacd4d
+		summarizeBy: none
+		sourceColumn: id_vendedor
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Prazo de Pagamento (dias)'
+		dataType: int64
+		formatString: 0
+		lineageTag: 287a4ca3-c94f-5b56-a9ed-250214525c24
+		summarizeBy: none
+		sourceColumn: prazo_pagamento_dias
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Data de Cadastro'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 4fe89a84-c6e0-592e-abb8-3e03c883b0ba
+		summarizeBy: none
+		sourceColumn: data_cadastro
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Data da Primeira Compra'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 8838c375-39b3-53e7-86fd-12a1287df9d9
+		summarizeBy: none
+		sourceColumn: data_primeira_compra
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Data da Última Compra'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 4a6af48a-c65a-5a18-a19f-03ee8abd0f0d
+		summarizeBy: none
+		sourceColumn: data_ultima_compra
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Dias sem Comprar'
+		dataType: int64
+		formatString: 0
+		lineageTag: 29662710-a637-5e67-8225-a21951dab81f
+		summarizeBy: none
+		sourceColumn: dias_sem_comprar
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Última compra + 90 dias, quando essa data já passou (cliente perdido).
+	column 'Data do Churn'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 75cb6ec1-892e-57a3-84e3-ca5d063c3a8c
+		summarizeBy: none
+		sourceColumn: data_churn
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Status do Cliente'
+		dataType: string
+		lineageTag: b041f370-095d-5cf4-b188-f6a5b33161a8
+		summarizeBy: none
+		sourceColumn: status_cliente
+
+		annotation SummarizationSetBy = Automatic
+
+	column Safra
+		dataType: string
+		lineageTag: 4f834eea-77a8-50a8-a0d2-d397f65f3598
+		summarizeBy: none
+		sourceColumn: safra
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Cliente = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaDados & "dim_cliente.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Cabecalhos = Table.PromoteHeaders(Fonte, [PromoteAllScalars = true]),
+				    VaziosComoNulo = Table.ReplaceValue(Cabecalhos, "", null, Replacer.ReplaceValue, {"data_churn"}),
+				    Tipos = Table.TransformColumnTypes(VaziosComoNulo, {{"id_cliente", Int64.Type}, {"cliente", type text}, {"segmento", type text}, {"porte", type text}, {"id_municipio", Int64.Type}, {"id_vendedor", Int64.Type}, {"prazo_pagamento_dias", Int64.Type}, {"data_cadastro", type date}, {"data_primeira_compra", type date}, {"data_ultima_compra", type date}, {"dias_sem_comprar", Int64.Type}, {"data_churn", type date}, {"status_cliente", type text}, {"safra", type text}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

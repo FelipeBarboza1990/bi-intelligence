@@ -1,0 +1,39 @@
+[project]
+name = "bi-intelligence"
+version = "1.0.0"
+description = "BI comercial de uma distribuidora fictícia do RJ: pipeline Python (dados de demonstração), modelo estrela, PostgreSQL com SQL analítico e relatório Power BI (PBIP/TMDL/PBIR)."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [{ name = "Felipe Barboza" }]
+dependencies = [
+    "numpy==2.6.0",
+    "pandas==3.1.2",
+    "psycopg[binary]==3.3.11",
+]
+
+[dependency-groups]
+dev = [
+    "jsonschema==4.26.0",
+    "pytest==9.2.0",
+    "referencing==0.37.0",
+    "ruff==0.17.8",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+extend-exclude = ["powerbi/schemas"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S", "SIM"]
+ignore = ["S101"]
+
+[tool.ruff.lint.per-file-ignores]
+"scripts/*" = ["S603", "S607"]
+"tests/*" = ["S603", "S607"]

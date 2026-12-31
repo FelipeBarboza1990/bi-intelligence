@@ -1,0 +1,52 @@
+/// Equipe comercial (nomes fictícios).
+table Vendedor
+	lineageTag: e5552054-ebdc-572a-a70e-55bcf60728a8
+
+	column id_vendedor
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: ee9d4efe-f167-57a2-8fdf-36d20f5e2ff6
+		summarizeBy: none
+		sourceColumn: id_vendedor
+
+		annotation SummarizationSetBy = Automatic
+
+	column Vendedor
+		dataType: string
+		lineageTag: fad3887a-2caa-5195-9370-2bc226b92c2d
+		summarizeBy: none
+		sourceColumn: vendedor
+
+		annotation SummarizationSetBy = Automatic
+
+	column Equipe
+		dataType: string
+		lineageTag: 2474ca77-fe3a-5058-8a16-6406d3c1cfeb
+		summarizeBy: none
+		sourceColumn: equipe
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Data de Admissão'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 39f321c1-093d-56f5-a571-92e75f687fce
+		summarizeBy: none
+		sourceColumn: data_admissao
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition Vendedor = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaDados & "dim_vendedor.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Cabecalhos = Table.PromoteHeaders(Fonte, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Cabecalhos, {{"id_vendedor", Int64.Type}, {"vendedor", type text}, {"equipe", type text}, {"data_admissao", type date}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

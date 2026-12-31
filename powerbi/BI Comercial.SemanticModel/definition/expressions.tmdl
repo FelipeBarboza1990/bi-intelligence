@@ -1,0 +1,8 @@
+/// Pasta com os CSV da camada gold, terminando com barra invertida. Altere em Transformar dados >
+/// Editar parâmetros (ou aqui) para o caminho do seu clone: ...\bi-intelligence\data\gold\
+expression PastaDados = "C:\bi-intelligence\data\gold\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: bd4e8fdf-a2eb-5c1c-81db-d256532a1d46
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Text

@@ -1,0 +1,155 @@
+/// Calendário diário de jan/2024 a dez/2026, marcado como tabela de datas.
+table 'Calendário'
+	lineageTag: 35fa061c-c365-5b8c-8591-58d0fd10f301
+	dataCategory: Time
+
+	column Data
+		dataType: dateTime
+		isKey
+		formatString: dd/mm/yyyy
+		lineageTag: 7acbedcd-9ab3-5bb3-a37b-effc3e751973
+		summarizeBy: none
+		sourceColumn: data
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Ano
+		dataType: int64
+		formatString: 0
+		lineageTag: 05e344c9-4420-5246-8a71-697781f1b90d
+		summarizeBy: none
+		sourceColumn: ano
+
+		annotation SummarizationSetBy = Automatic
+
+	column Trimestre
+		dataType: string
+		lineageTag: 8d75e4f6-50f5-5c27-813c-5be2c8cce21a
+		summarizeBy: none
+		sourceColumn: trimestre
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Mês Nº'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 13177960-9228-5de8-8183-a23676a0893f
+		summarizeBy: none
+		sourceColumn: mes_num
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Mês'
+		dataType: string
+		lineageTag: 0e2b5a93-e994-559e-a857-054bad999918
+		summarizeBy: none
+		sourceColumn: mes_nome
+		sortByColumn: 'Mês Nº'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Mês Abrev'
+		dataType: string
+		lineageTag: 0bf1bff5-902f-5de0-80dc-8d612bc8b159
+		summarizeBy: none
+		sourceColumn: mes_abrev
+		sortByColumn: 'Mês Nº'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Ano-Mês'
+		dataType: string
+		lineageTag: 58cfcae4-ec57-51aa-9b6d-6796aa71fc22
+		summarizeBy: none
+		sourceColumn: ano_mes
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Mês/Ano'
+		dataType: string
+		lineageTag: 295e535f-b580-5344-a5ff-ed902e5367a4
+		summarizeBy: none
+		sourceColumn: mes_ano
+		sortByColumn: 'Ano Mês Nº'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Ano Mês Nº'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 056d902f-6543-5af7-8fc2-e98a48eef848
+		summarizeBy: none
+		sourceColumn: ano_mes_num
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Início do Mês'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 017b268e-d12e-5087-ad13-2140c1bea7d0
+		summarizeBy: none
+		sourceColumn: inicio_mes
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Dia
+		dataType: int64
+		formatString: 0
+		lineageTag: ea45f792-2fad-5129-b1d6-61289fa84d77
+		summarizeBy: none
+		sourceColumn: dia
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Dia da Semana Nº'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: eb67ae9e-b799-5e94-8397-29f3fe679033
+		summarizeBy: none
+		sourceColumn: dia_semana_num
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Dia da Semana'
+		dataType: string
+		lineageTag: 29b89dc4-f07d-5a4e-a870-2f39d0c2628e
+		summarizeBy: none
+		sourceColumn: dia_semana
+		sortByColumn: 'Dia da Semana Nº'
+
+		annotation SummarizationSetBy = Automatic
+
+	column Feriado
+		dataType: string
+		lineageTag: 681f3583-0e06-5984-9dd4-2ee757a7c6b5
+		summarizeBy: none
+		sourceColumn: feriado
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Dia Útil'
+		dataType: string
+		lineageTag: c483b4c3-75d6-589b-a096-689d5ff4e4f7
+		summarizeBy: none
+		sourceColumn: dia_util
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Calendário' = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaDados & "dim_calendario.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Cabecalhos = Table.PromoteHeaders(Fonte, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Cabecalhos, {{"data", type date}, {"ano", Int64.Type}, {"trimestre", type text}, {"mes_num", Int64.Type}, {"mes_nome", type text}, {"mes_abrev", type text}, {"ano_mes", type text}, {"mes_ano", type text}, {"ano_mes_num", Int64.Type}, {"inicio_mes", type date}, {"dia", Int64.Type}, {"dia_semana_num", Int64.Type}, {"dia_semana", type text}, {"feriado", type text}, {"dia_util", type text}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

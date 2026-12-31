@@ -1,0 +1,63 @@
+relationship 4256c806-be60-5448-96c4-78b46e78c5fa
+	fromColumn: Vendas.Data
+	toColumn: 'Calendário'.Data
+
+relationship 262ccb42-b5ee-5a76-bee8-159f188647a4
+	fromColumn: Vendas.id_produto
+	toColumn: Produto.id_produto
+
+relationship 7a759be1-17d6-540e-9267-f2e44d6167d8
+	fromColumn: Vendas.id_cliente
+	toColumn: Cliente.id_cliente
+
+relationship ad17ea6c-be52-5040-833f-b53c7331bfbf
+	fromColumn: Vendas.id_vendedor
+	toColumn: Vendedor.id_vendedor
+
+relationship 536bfaf2-2b3a-52c2-a242-015681c8b333
+	fromColumn: Vendas.id_municipio
+	toColumn: 'Município'.'Código IBGE'
+
+relationship d19b1e34-ef52-586d-ba95-81d593641fb8
+	fromColumn: 'Devoluções'.'Data da Devolução'
+	toColumn: 'Calendário'.Data
+
+relationship 4aa98879-c487-51b7-90f5-b00ace6ee357
+	fromColumn: 'Devoluções'.id_produto
+	toColumn: Produto.id_produto
+
+relationship eef908ad-3bf0-5e16-bcef-5023e8733b20
+	fromColumn: 'Devoluções'.id_cliente
+	toColumn: Cliente.id_cliente
+
+relationship c8bf30e4-9ade-5cf3-b8d1-341508f2424e
+	fromColumn: 'Devoluções'.id_vendedor
+	toColumn: Vendedor.id_vendedor
+
+relationship 788b8058-2d54-5b1d-b7be-7a8a60cf81dc
+	fromColumn: 'Devoluções'.id_municipio
+	toColumn: 'Município'.'Código IBGE'
+
+relationship e1f24b15-6e83-5162-9502-3fa75dc8b116
+	fromColumn: Metas.'Mês'
+	toColumn: 'Calendário'.Data
+
+relationship dc53cccf-1766-56f0-b814-2bd2492b00df
+	fromColumn: Metas.id_vendedor
+	toColumn: Vendedor.id_vendedor
+
+relationship 7a57d33c-6847-5e8d-a296-0ae28da995ac
+	fromColumn: Recebimentos.'Data de Emissão'
+	toColumn: 'Calendário'.Data
+
+relationship 86127528-ca30-5bfd-802b-fc194c3e7121
+	fromColumn: Recebimentos.id_cliente
+	toColumn: Cliente.id_cliente
+
+relationship d4a893b8-3ac7-5414-87c8-ba8397c68424
+	fromColumn: Recebimentos.id_vendedor
+	toColumn: Vendedor.id_vendedor
+
+relationship 84002700-ddab-5377-9c20-0dab434b2f5e
+	fromColumn: Recebimentos.id_municipio
+	toColumn: 'Município'.'Código IBGE'

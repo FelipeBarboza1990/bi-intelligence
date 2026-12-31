@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BI Intelligence · BI comercial em Power BI (dados de demonstração)</title>
+  <meta name="description" content="Dashboard comercial em Power BI de uma distribuidora fictícia do Rio de Janeiro: receita, margem, curva ABC, clientes, metas, regiões, devoluções e atrasos. Projeto de portfólio de Felipe Barboza.">
+  <style>
+    :root { --navy: #1B3A5C; --teal: #1F8A70; --amber: #F2A541; --coral: #D1495B; --bg: #F3F5F8; --text: #1F2933; --muted: #5C6B7A; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; color: var(--text); background: var(--bg); line-height: 1.55; }
+    header { background: var(--navy); color: #fff; padding: 48px 24px 40px; }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+    header .wrap { padding: 0; }
+    h1 { margin: 0 0 8px; font-size: clamp(1.7rem, 3vw, 2.4rem); }
+    header p { margin: 0; max-width: 820px; color: #D6E2EE; font-size: 1.05rem; }
+    .badge { display: inline-block; margin-top: 18px; padding: 6px 12px; border-radius: 999px; background: var(--amber); color: #1F2933; font-weight: 600; font-size: .9rem; }
+    .actions { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn { display: inline-block; padding: 10px 18px; border-radius: 8px; text-decoration: none; font-weight: 600; }
+    .btn.primary { background: #fff; color: var(--navy); }
+    .btn.ghost { border: 1px solid #9DB4CC; color: #fff; }
+    main { padding: 32px 0 48px; }
+    section { margin-bottom: 40px; }
+    h2 { font-size: 1.4rem; margin: 0 0 14px; color: var(--navy); }
+    .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+    .kpi { background: #fff; border: 1px solid #DDE3EA; border-radius: 10px; padding: 16px 18px; }
+    .kpi strong { display: block; font-size: 1.6rem; color: var(--navy); }
+    .kpi span { color: var(--muted); font-size: .92rem; }
+    ul.insights { background: #fff; border: 1px solid #DDE3EA; border-radius: 10px; padding: 18px 22px 18px 40px; margin: 0; }
+    ul.insights li { margin: 6px 0; }
+    figure { margin: 0 0 26px; background: #fff; border: 1px solid #DDE3EA; border-radius: 10px; overflow: hidden; }
+    figure img { display: block; width: 100%; height: auto; }
+    figcaption { padding: 12px 16px; color: var(--muted); font-size: .95rem; }
+    figcaption b { color: var(--text); }
+    .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 14px; }
+    .card { background: #fff; border: 1px solid #DDE3EA; border-radius: 10px; padding: 16px 18px; }
+    .card h3 { margin: 0 0 6px; font-size: 1.02rem; color: var(--navy); }
+    .card p { margin: 0; color: var(--muted); font-size: .95rem; }
+    code { background: #EEF1F5; padding: 1px 5px; border-radius: 4px; font-size: .9em; }
+    footer { border-top: 1px solid #DDE3EA; padding: 22px 0 36px; color: var(--muted); font-size: .92rem; }
+    a { color: var(--navy); }
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>BI Intelligence</h1>
+    <p>BI comercial em <b>Power BI</b> para uma distribuidora de alimentos, bebidas e limpeza que atende pequenos
+      varejistas da Capital, da Baixada Fluminense, do Leste Fluminense e da Região Serrana do RJ. Pipeline em Python,
+      modelo estrela em PostgreSQL com SQL analítico e relatório Power BI versionado em texto (PBIP, TMDL e PBIR).</p>
+    <span class="badge">Dados de demonstração: empresa, clientes, vendedores e números são fictícios</span>
+    <div class="actions">
+      <a class="btn primary" href="bi-comercial.pdf">Baixar o relatório em PDF</a>
+      <a class="btn ghost" href="https://github.com/FelipeBarboza1990/bi-intelligence">Código no GitHub</a>
+      <a class="btn ghost" href="https://github.com/FelipeBarboza1990/bi-intelligence/raw/main/powerbi/BI%20Comercial.pbix">Arquivo .pbix</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section>
+    <h2>2026 em números</h2>
+    <div class="kpis">
+      <div class="kpi"><strong>R$ 6,95 mi</strong><span>receita líquida, +16,1% sobre 2025</span></div>
+      <div class="kpi"><strong>20,4%</strong><span>margem bruta (+0,7 p.p.)</span></div>
+      <div class="kpi"><strong>12.806</strong><span>pedidos · ticket médio R$ 550,71</span></div>
+      <div class="kpi"><strong>576</strong><span>clientes ativos · 137 novos e 102 perdidos</span></div>
+      <div class="kpi"><strong>101,4%</strong><span>da meta anual · 55% das metas mensais batidas</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Principais achados</h2>
+    <ul class="insights">
+      <li><b>Sazonalidade:</b> dezembro é o pico de todos os anos; bebidas faturam de 60% a 100% mais em janeiro e fevereiro do que em junho e julho.</li>
+      <li><b>Margem:</b> em 2025 a margem de Alimentos caiu 2,0 p.p. (14,1% para 12,1%) porque o custo subiu 9,5% e a tabela só 7%.</li>
+      <li><b>Curva ABC:</b> 35 dos 104 produtos (34%) concentram 80% da receita.</li>
+      <li><b>Clientes:</b> a base cresce devagar (saldo de +35 em 2026); mercadinhos geram a maior receita por cliente.</li>
+      <li><b>Metas:</b> a equipe passou a meta de 2026, mas 4 dos 10 vendedores ficaram abaixo da meta anual; em 2025 a equipe fechou em 94,8%.</li>
+      <li><b>Regiões:</b> a Baixada Fluminense faz 45% da receita e cresceu 19%; o Leste Fluminense caiu 2,8%; a Região Serrana, aberta em abril/2025, já soma R$ 0,44 mi.</li>
+      <li><b>Recebimentos e devoluções:</b> títulos pagos com atraso subiram de 12,7% (2024) para 15,0% (2026); devoluções ficam em ~1,5% da receita bruta, 43% por avaria no transporte.</li>
+    </ul>
+    <p style="color: var(--muted); font-size: .92rem;">Os padrões foram programados no gerador de dados fictícios: os achados mostram o que o BI detecta, não fatos de mercado.</p>
+  </section>
+
+  <section>
+    <h2>As 5 páginas do relatório (capturadas no Power BI Desktop)</h2>
+    <figure>
+      <img src="img/01-visao-executiva.png" alt="Página Visão Executiva: cartões de receita líquida, variação sobre o ano anterior, margem, pedidos e ticket; receita mensal contra o ano anterior; receita por categoria e por região" loading="lazy">
+      <figcaption><b>Visão Executiva.</b> Receita, margem e pedidos de 2026 contra 2025, com filtros de ano, região e categoria.</figcaption>
+    </figure>
+    <figure>
+      <img src="img/02-produtos-curva-abc.png" alt="Página Produtos e Curva ABC: gráfico de Pareto da receita por produto com percentual acumulado, participação por categoria, ranking de produtos e margem por subcategoria" loading="lazy">
+      <figcaption><b>Produtos &amp; Curva ABC.</b> Pareto com a receita acumulada, classe ABC dinâmica e margem por subcategoria.</figcaption>
+    </figure>
+    <figure>
+      <img src="img/03-clientes.png" alt="Página Clientes: clientes ativos, novos, perdidos, saldo e receita por cliente; novos contra perdidos por mês; receita por cliente por segmento e tabela de clientes" loading="lazy">
+      <figcaption><b>Clientes.</b> Aquisição contra churn (90 dias sem comprar), recorrência, ticket e clientes em risco.</figcaption>
+    </figure>
+    <figure>
+      <img src="img/04-equipe-comercial.png" alt="Página Equipe Comercial: matriz de percentual de atingimento da meta por vendedor e mês com cores, meta contra realizado por vendedor e da equipe" loading="lazy">
+      <figcaption><b>Equipe Comercial.</b> Meta × realizado por vendedor e mês, com formatação condicional (verde: meta batida).</figcaption>
+    </figure>
+    <figure>
+      <img src="img/05-regional-devolucoes-recebimentos.png" alt="Página Regional, Devoluções e Recebimentos: tabela por município, receita por região contra o ano anterior, devoluções por mês e por motivo, atraso médio de pagamento" loading="lazy">
+      <figcaption><b>Regional, Devoluções &amp; Recebimentos.</b> Desempenho por município e região, devoluções e atrasos de pagamento.</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2>Como foi feito</h2>
+    <div class="grid2">
+      <div class="card"><h3>Pipeline em Python</h3><p>Gerador determinístico (semente fixa) com sazonalidade, reajustes, promoções, churn e metas; pandas monta o modelo estrela em CSV.</p></div>
+      <div class="card"><h3>PostgreSQL e SQL analítico</h3><p>Schema com chaves e <code>CHECK</code>; 11 views com CTEs e funções de janela respondem às perguntas de negócio.</p></div>
+      <div class="card"><h3>Power BI (PBIP)</h3><p>Modelo em TMDL com 51 medidas DAX em pastas, tabela de datas e parâmetro de pasta; relatório PBIR gerado por script e validado contra os JSON Schemas oficiais.</p></div>
+      <div class="card"><h3>Conferência DAX × SQL</h3><p>As medidas foram consultadas no modelo aberto no Desktop e comparadas com as views do PostgreSQL: 25 de 25 comparações iguais.</p></div>
+      <div class="card"><h3>Testes e CI</h3><p>180 testes (pytest): invariantes do gerador, qualidade de dados, SQL e validação do PBIP, no GitHub Actions com PostgreSQL 16.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    Projeto de portfólio de <a href="https://github.com/FelipeBarboza1990">Felipe Barboza</a> · Licença MIT ·
+    Municípios e códigos IBGE reais; todo o resto é dado de demonstração.
+  </div>
+</footer>
+</body>
+</html>

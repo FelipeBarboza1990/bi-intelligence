@@ -1,0 +1,147 @@
+/// Devoluções de itens vendidos, pela data da devolução.
+table 'Devoluções'
+	lineageTag: 5ebe6125-0490-502b-adff-5d356c37b070
+
+	column id_devolucao
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 2873fd71-6473-5b58-9d55-b5be3fd99a0f
+		summarizeBy: none
+		sourceColumn: id_devolucao
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_item
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 34617c35-ae33-5d7c-909b-6004db7385a0
+		summarizeBy: none
+		sourceColumn: id_item
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_pedido
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 7e6c72c8-606e-5153-9f8e-402ee87760a4
+		summarizeBy: none
+		sourceColumn: id_pedido
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Data da Devolução'
+		dataType: dateTime
+		isHidden
+		formatString: dd/mm/yyyy
+		lineageTag: 5979a75c-78f3-51fc-a2ad-aa3c1f5cedc3
+		summarizeBy: none
+		sourceColumn: data_devolucao
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Data da Venda'
+		dataType: dateTime
+		isHidden
+		formatString: dd/mm/yyyy
+		lineageTag: 0509a59f-d4af-53e0-b19e-26c8a8a9009f
+		summarizeBy: none
+		sourceColumn: data_venda
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column id_cliente
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: acd364b3-a640-5e1b-8a3a-fe2e1be9d982
+		summarizeBy: none
+		sourceColumn: id_cliente
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_produto
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: a2eff422-3001-52fa-9dac-1847ee2630cc
+		summarizeBy: none
+		sourceColumn: id_produto
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_vendedor
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: d9bd34ba-e904-5ae4-8f43-8f78ced82c80
+		summarizeBy: none
+		sourceColumn: id_vendedor
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_municipio
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: e32529b5-dfa7-574d-86e9-f51dcfedb6bd
+		summarizeBy: none
+		sourceColumn: id_municipio
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Quantidade Devolvida'
+		dataType: int64
+		isHidden
+		formatString: #,0
+		lineageTag: e698e4f0-cb6c-5e87-8996-65f4342732e3
+		summarizeBy: sum
+		sourceColumn: quantidade
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Valor Devolvido'
+		dataType: decimal
+		isHidden
+		formatString: R$ #,0.00
+		lineageTag: 4c9d8da1-b0ae-5905-8383-b20024585e78
+		summarizeBy: sum
+		sourceColumn: valor_devolvido
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Custo Devolvido'
+		dataType: decimal
+		isHidden
+		formatString: R$ #,0.00
+		lineageTag: d6085de8-550a-5766-bf74-fac4b462d403
+		summarizeBy: sum
+		sourceColumn: custo_devolvido
+
+		annotation SummarizationSetBy = Automatic
+
+	column Motivo
+		dataType: string
+		lineageTag: ed7f4706-2d26-5768-b6f8-a7734f66680b
+		summarizeBy: none
+		sourceColumn: motivo
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Devoluções' = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaDados & "fato_devolucoes.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Cabecalhos = Table.PromoteHeaders(Fonte, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Cabecalhos, {{"id_devolucao", Int64.Type}, {"id_item", Int64.Type}, {"id_pedido", Int64.Type}, {"data_devolucao", type date}, {"data_venda", type date}, {"id_cliente", Int64.Type}, {"id_produto", Int64.Type}, {"id_vendedor", Int64.Type}, {"id_municipio", Int64.Type}, {"quantidade", Int64.Type}, {"valor_devolvido", Currency.Type}, {"custo_devolvido", Currency.Type}, {"motivo", type text}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

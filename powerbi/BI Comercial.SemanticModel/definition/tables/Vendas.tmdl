@@ -1,0 +1,185 @@
+/// Fato de vendas no grão de item do pedido.
+table Vendas
+	lineageTag: 72e2c226-7f5d-5961-b65f-ca732f47a745
+
+	column id_item
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: f18d3221-7ede-5a3c-9c46-80bd0303eaa3
+		summarizeBy: none
+		sourceColumn: id_item
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_pedido
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 4ec063a7-e99a-5ac4-9090-9bc28ec8bb5e
+		summarizeBy: none
+		sourceColumn: id_pedido
+
+		annotation SummarizationSetBy = Automatic
+
+	column Data
+		dataType: dateTime
+		isHidden
+		formatString: dd/mm/yyyy
+		lineageTag: dfec89e1-3ee9-55eb-a8c1-48ea5030adf2
+		summarizeBy: none
+		sourceColumn: data
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column id_cliente
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 5edca562-086d-566d-a410-3b26759f10de
+		summarizeBy: none
+		sourceColumn: id_cliente
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_produto
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: b6aa9873-8f07-5e6d-bfae-a4c765b675b3
+		summarizeBy: none
+		sourceColumn: id_produto
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_vendedor
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: b45f95d3-28e8-5258-a4c2-1ea874c4977b
+		summarizeBy: none
+		sourceColumn: id_vendedor
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_municipio
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: c2aa301b-e6e1-5098-a592-ce01fd05f75b
+		summarizeBy: none
+		sourceColumn: id_municipio
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quantidade
+		dataType: int64
+		isHidden
+		formatString: #,0
+		lineageTag: 878ecc29-244e-575b-a3f3-774ab0af0c04
+		summarizeBy: sum
+		sourceColumn: quantidade
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Preço de Tabela'
+		dataType: decimal
+		isHidden
+		formatString: R$ #,0.00
+		lineageTag: 347cdc63-b6cc-56f6-9133-18f7561435a3
+		summarizeBy: none
+		sourceColumn: preco_tabela
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Desconto %'
+		dataType: double
+		isHidden
+		formatString: 0.0%
+		lineageTag: 98002e82-c70b-5bf7-9764-9d9b92c1363a
+		summarizeBy: none
+		sourceColumn: desconto_pct
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Preço Unitário'
+		dataType: decimal
+		isHidden
+		formatString: R$ #,0.00
+		lineageTag: 3c982eb9-a818-5460-8bb3-0145a6afabc0
+		summarizeBy: none
+		sourceColumn: preco_unitario
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Valor de Tabela'
+		dataType: decimal
+		isHidden
+		formatString: R$ #,0.00
+		lineageTag: 21b7021a-fd58-556b-9d37-6c36dfab3054
+		summarizeBy: sum
+		sourceColumn: valor_tabela
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Receita Bruta'
+		dataType: decimal
+		isHidden
+		formatString: R$ #,0.00
+		lineageTag: 1788669b-d7c6-5509-ac93-e93dbdfedf10
+		summarizeBy: sum
+		sourceColumn: receita_bruta
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Custo Unitário'
+		dataType: decimal
+		isHidden
+		formatString: R$ #,0.00
+		lineageTag: 42b964c6-d485-5680-85ce-e941b196fc38
+		summarizeBy: none
+		sourceColumn: custo_unitario
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Custo Total'
+		dataType: decimal
+		isHidden
+		formatString: R$ #,0.00
+		lineageTag: 18aa851f-76fb-50b3-ad9c-a35cd6cdb0d2
+		summarizeBy: sum
+		sourceColumn: custo_total
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Em Promoção'
+		dataType: string
+		lineageTag: a8fd634d-63f1-57e1-99e1-b03918b06cc7
+		summarizeBy: none
+		sourceColumn: em_promocao
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Valor do Desconto'
+		dataType: decimal
+		isHidden
+		formatString: R$ #,0.00
+		lineageTag: 61c34da8-a487-593c-8efd-4a84b99a52b1
+		summarizeBy: sum
+		sourceColumn: valor_desconto
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Vendas = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaDados & "fato_vendas.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Cabecalhos = Table.PromoteHeaders(Fonte, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Cabecalhos, {{"id_item", Int64.Type}, {"id_pedido", Int64.Type}, {"data", type date}, {"id_cliente", Int64.Type}, {"id_produto", Int64.Type}, {"id_vendedor", Int64.Type}, {"id_municipio", Int64.Type}, {"quantidade", Int64.Type}, {"preco_tabela", Currency.Type}, {"desconto_pct", type number}, {"preco_unitario", Currency.Type}, {"valor_tabela", Currency.Type}, {"receita_bruta", Currency.Type}, {"custo_unitario", Currency.Type}, {"custo_total", Currency.Type}, {"em_promocao", type text}, {"valor_desconto", Currency.Type}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

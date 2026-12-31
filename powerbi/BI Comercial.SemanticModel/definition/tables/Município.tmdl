@@ -1,0 +1,49 @@
+/// Municípios atendidos (nomes e códigos IBGE reais) agrupados em regiões comerciais.
+table 'Município'
+	lineageTag: 2c562ad0-acb0-5234-9279-3e63fd5cc5ad
+
+	/// Código IBGE de 7 dígitos (real).
+	column 'Código IBGE'
+		dataType: int64
+		formatString: 0
+		lineageTag: 0d8c68d6-d806-51e4-a6f7-a89b578fbbdf
+		summarizeBy: none
+		sourceColumn: id_municipio
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Município'
+		dataType: string
+		lineageTag: d6ed9cc7-7d44-545d-abdb-7dda6092d76e
+		summarizeBy: none
+		sourceColumn: municipio
+
+		annotation SummarizationSetBy = Automatic
+
+	column UF
+		dataType: string
+		lineageTag: 6d5cd297-b5bb-5402-b9e1-1a1f5c08cd34
+		summarizeBy: none
+		sourceColumn: uf
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Região'
+		dataType: string
+		lineageTag: cba0a5c7-a5dc-5bca-b5a9-ff59284a6d84
+		summarizeBy: none
+		sourceColumn: regiao
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Município' = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaDados & "dim_municipio.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Cabecalhos = Table.PromoteHeaders(Fonte, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Cabecalhos, {{"id_municipio", Int64.Type}, {"municipio", type text}, {"uf", type text}, {"regiao", type text}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

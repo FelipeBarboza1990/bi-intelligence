@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "BI Comercial"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "c87f7390-20ff-5ad4-8923-7f248c544b59"
+  }
+}
