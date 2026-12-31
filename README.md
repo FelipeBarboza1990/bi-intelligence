@@ -77,7 +77,7 @@ O projeto aberto no Power BI Desktop, com as medidas organizadas em pastas:
 ## Arquitetura
 
 ```mermaid
-flowchart LR
+flowchart TB
     G[Gerador Python<br>semente fixa] --> R[(data/raw<br>CSV do ERP)]
     R --> T[Transformação<br>pandas] --> GD[(data/gold<br>modelo estrela em CSV)]
     GD --> PQ[Power Query<br>parâmetro PastaDados]
